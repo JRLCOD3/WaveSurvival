@@ -5,6 +5,7 @@
 local Players = game:GetService("Players")
 local Workspace = game:GetService("Workspace")
 local RunService = game:GetService("RunService")
+local PathfindingService = game:GetService("PathfindingService")
 
 local zombiesFolder = Workspace:WaitForChild("Zombies")
 local spawnsFolder = Workspace:WaitForChild("ZombieSpawns")
@@ -36,6 +37,51 @@ local defeatedValue = Instance.new("IntValue")
 defeatedValue.Name = "ZombiesDefeated"
 defeatedValue.Value = 0
 defeatedValue.Parent = Workspace
+
+-- ===== PATHFINDING DATA =====
+local zombiePathData = {}
+
+-- ===== LINE OF SIGHT CHECK =====
+local function hasLineOfSight(fromPosition, toPosition)
+	local direction = toPosition - fromPosition
+	if direction.Magnitude < 0.1 then return true end
+
+	local params = RaycastParams.new()
+	params.FilterType = Enum.RaycastFilterType.Exclude
+	params.FilterDescendantsInstances = {
+		Workspace.Zombies,
+		Workspace.Allies,
+		Workspace.ZombieSpawns
+	}
+
+	local result = Workspace:Raycast(fromPosition, direction, params)
+	return not result
+end
+
+-- ===== COMPUTE PATH TO TARGET =====
+local function computePathToTarget(zombie, targetPosition)
+	local zombieRoot = zombie:FindFirstChild("HumanoidRootPart")
+	if not zombieRoot then return nil end
+
+	local startPos = zombieRoot.Position
+	local endPos = targetPosition
+
+	local path = PathfindingService:CreatePath({
+		WaypointSpacing = 6,
+		Aggressiveness = 1
+	})
+
+	local success, errorMessage = pcall(function()
+		path:ComputeAsync(startPos, endPos)
+	end)
+
+	if success and path.Status == Enum.PathStatus.Success then
+		local waypoints = path:GetWaypoints()
+		return waypoints
+	end
+
+	return nil
+end
 
 -- ===== SAFE SPAWN POSITIONING =====
 local function getSafeSpawnCFrame(spawnPoint)
@@ -304,14 +350,64 @@ local function updateZombieAI(zombie, deltaTime)
 			local flatDistance = (targetFlat - currentPosition).Magnitude
 
 			if flatDistance > DAMAGE_RANGE then
-				-- CHASE state: move entire zombie model toward player
-				local direction = (targetFlat - currentPosition)
+				-- CHASE state: use pathfinding to avoid walls
 
-				if direction.Magnitude > 0.1 then
-					local moveStep = math.min(CHASE_SPEED * deltaTime, direction.Magnitude)
-					local newPosition = currentPosition + direction.Unit * moveStep
-					local newCFrame = CFrame.lookAt(newPosition, targetFlat)
-					zombie:PivotTo(newCFrame)
+				-- Initialize pathfinding data if needed
+				if not zombiePathData[zombie] then
+					zombiePathData[zombie] = {
+						waypoints = nil,
+						currentWaypointIndex = 1,
+						lastPathTime = 0,
+						lastTargetPosition = playerRoot.Position
+					}
+				end
+
+				local pathData = zombiePathData[zombie]
+				local now = tick()
+
+				-- Recompute path every 0.75 seconds or if player moved significantly
+				local playerMoved = (playerRoot.Position - pathData.lastTargetPosition).Magnitude > 10
+				if now - pathData.lastPathTime > 0.75 or playerMoved then
+					pathData.lastPathTime = now
+					pathData.lastTargetPosition = playerRoot.Position
+					pathData.currentWaypointIndex = 1
+
+					-- Try to compute path
+					local waypoints = computePathToTarget(zombie, playerRoot.Position)
+					if waypoints then
+						pathData.waypoints = waypoints
+					end
+				end
+
+				-- Follow waypoints if path exists
+				if pathData.waypoints and #pathData.waypoints > 0 and pathData.currentWaypointIndex <= #pathData.waypoints then
+					local waypoint = pathData.waypoints[pathData.currentWaypointIndex]
+					local waypointPos = waypoint.Position
+
+					local direction = (waypointPos - currentPosition)
+					local distToWaypoint = direction.Magnitude
+
+					-- Move toward waypoint
+					if distToWaypoint > 0.5 then
+						local moveStep = math.min(CHASE_SPEED * deltaTime, distToWaypoint)
+						local newPosition = currentPosition + direction.Unit * moveStep
+						local newCFrame = CFrame.lookAt(newPosition, waypointPos)
+						zombie:PivotTo(newCFrame)
+					else
+						-- Close to waypoint, advance to next
+						pathData.currentWaypointIndex = pathData.currentWaypointIndex + 1
+					end
+				else
+					-- No path; check line of sight and move only if clear
+					if hasLineOfSight(currentPosition, playerRoot.Position) then
+						local direction = (targetFlat - currentPosition)
+						if direction.Magnitude > 0.1 then
+							local moveStep = math.min(CHASE_SPEED * deltaTime, direction.Magnitude)
+							local newPosition = currentPosition + direction.Unit * moveStep
+							local newCFrame = CFrame.lookAt(newPosition, targetFlat)
+							zombie:PivotTo(newCFrame)
+						end
+					end
 				end
 			else
 				-- ATTACK state: stay near player and damage
@@ -477,6 +573,11 @@ end
 
 -- Listen to zombie folder changes (cured zombies removed from active zombie list)
 zombiesFolder.ChildRemoved:Connect(function(child)
+	-- Clean up pathfinding data for removed zombie
+	if zombiePathData[child] then
+		zombiePathData[child] = nil
+	end
+
 	if waveActive then
 		zombiesDefeated = zombiesDefeated + 1
 		if zombiesDefeated >= zombiesInWave then

@@ -11,6 +11,8 @@ if oldMap then
 end
 
 -- Create main Map folder
+local SHOW_SPAWN_DEBUG = false -- Set to true to see spawn markers during Play Mode
+
 local map = Instance.new("Folder")
 map.Name = "Map"
 map.Parent = Workspace
@@ -63,6 +65,8 @@ local function createWall(name, size, cframe)
 	wall.Color = Color3.fromRGB(200, 200, 0) -- Yellow
 	wall.Material = Enum.Material.SmoothPlastic
 	wall.CanCollide = true
+	wall.CanQuery = true -- For pathfinding
+	wall.Anchored = true
 	wall.CFrame = cframe
 	wall.Parent = folders.SafeZone
 	return wall
@@ -139,6 +143,8 @@ local function createBuilding(name, size, cframe, color, signText)
 	building.Color = color
 	building.Material = Enum.Material.Brick
 	building.CanCollide = true
+	building.CanQuery = true -- For pathfinding
+	building.Anchored = true
 	building.CFrame = cframe
 	building.Parent = folders.Buildings
 	return building
@@ -204,6 +210,8 @@ local function createBoundary(name, size, cframe)
 	boundary.Color = Color3.fromRGB(50, 50, 50)
 	boundary.Material = Enum.Material.Concrete
 	boundary.CanCollide = true
+	boundary.CanQuery = true -- For pathfinding
+	boundary.Anchored = true
 	boundary.CFrame = cframe
 	boundary.CanTouch = false
 	boundary.Parent = folders.Boundaries
@@ -247,33 +255,37 @@ for _, spawnData in pairs(spawnPoints) do
 	spawn.Name = spawnData.name
 	spawn.Shape = Enum.PartType.Block
 	spawn.Size = Vector3.new(4, 1, 4)
-	spawn.Color = Color3.fromRGB(200, 0, 255) -- Bright purple for visibility
+	spawn.Color = Color3.fromRGB(200, 0, 255)
 	spawn.Material = Enum.Material.SmoothPlastic
 	spawn.CanCollide = false
+	spawn.CanTouch = false
+	spawn.CanQuery = false
 	spawn.Anchored = true
-	spawn.Transparency = 0.3 -- More visible
+	spawn.Transparency = SHOW_SPAWN_DEBUG and 0.3 or 1 -- Hidden by default
 	spawn.CFrame = CFrame.new(spawnData.position)
 	spawn.Parent = spawnsFolder
 
-	-- Add label above spawn point
-	local label = Instance.new("BillboardGui")
-	label.Name = "SpawnLabel"
-	label.Size = UDim2.new(0, 120, 0, 30)
-	label.MaxDistance = 200
-	label.StudsOffset = Vector3.new(0, 3, 0)
-	label.Parent = spawn
+	-- Add label (only visible if debug is enabled)
+	if SHOW_SPAWN_DEBUG then
+		local label = Instance.new("BillboardGui")
+		label.Name = "SpawnLabel"
+		label.Size = UDim2.new(0, 120, 0, 30)
+		label.MaxDistance = 200
+		label.StudsOffset = Vector3.new(0, 3, 0)
+		label.Parent = spawn
 
-	local textLabel = Instance.new("TextLabel")
-	textLabel.Name = "Text"
-	textLabel.Size = UDim2.new(1, 0, 1, 0)
-	textLabel.BackgroundColor3 = Color3.fromRGB(200, 0, 255)
-	textLabel.BackgroundTransparency = 0.3
-	textLabel.BorderSizePixel = 0
-	textLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
-	textLabel.TextSize = 12
-	textLabel.Font = Enum.Font.GothamBold
-	textLabel.Text = "ZOMBIE SPAWN"
-	textLabel.Parent = label
+		local textLabel = Instance.new("TextLabel")
+		textLabel.Name = "Text"
+		textLabel.Size = UDim2.new(1, 0, 1, 0)
+		textLabel.BackgroundColor3 = Color3.fromRGB(200, 0, 255)
+		textLabel.BackgroundTransparency = 0.3
+		textLabel.BorderSizePixel = 0
+		textLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+		textLabel.TextSize = 12
+		textLabel.Font = Enum.Font.GothamBold
+		textLabel.Text = "ZOMBIE SPAWN"
+		textLabel.Parent = label
+	end
 end
 
 -- ===== LIGHTING =====
