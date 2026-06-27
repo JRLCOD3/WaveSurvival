@@ -1,64 +1,91 @@
 local Workspace = game:GetService("Workspace")
+local PlayersService = game:GetService("Players")
+local RunService = game:GetService("RunService")
+
 local zombiesFolder = Workspace:WaitForChild("Zombies")
 
-local ZOMBIE_DAMAGE = 10
-local ZOMBIE_COOLDOWN = 1.5
-local BOSS_DAMAGE = 25
-local BOSS_COOLDOWN = 2
+local DAMAGE_RANGE = 6  -- Distance in studs for proximity damage
+local DAMAGE_AMOUNT = 10
+local DAMAGE_COOLDOWN = 1.5  -- Seconds between hits per zombie
 
-local lastDamageTime = {}
+-- Track last damage time per zombie per player
+-- Key format: zombie:GetDebugId() .. "_" .. player.UserId
+local lastDamageTimes = {}
 
-local function onPlayerTouched(player, zombie)
+local function damagePlayer(player, zombie)
 	if not zombie:FindFirstChild("Humanoid") then return end
-	
+
+	-- Skip cured allies
 	local isCured = zombie:FindFirstChild("IsCured")
 	if isCured and isCured.Value then
-		return -- Don't damage from cured allies
-	end
-	
-	local key = player.UserId .. ":" .. zombie:GetFullName()
-	local now = tick()
-	
-	if lastDamageTime[key] and (now - lastDamageTime[key]) < ZOMBIE_COOLDOWN then
+		print("⊘ Skipped cured ally: " .. zombie.Name)
 		return
 	end
-	
-	lastDamageTime[key] = now
-	
-	local humanoid = player.Character:FindFirstChild("Humanoid")
-	if humanoid then
-		humanoid:TakeDamage(ZOMBIE_DAMAGE)
-		print("⚠ Zombie damaged " .. player.Name .. " for " .. ZOMBIE_DAMAGE .. " HP (Health: " .. humanoid.Health .. ")")
+
+	-- Get player humanoid
+	local playerChar = player.Character
+	if not playerChar then return end
+
+	local humanoid = playerChar:FindFirstChild("Humanoid")
+	if not humanoid then return end
+
+	-- Check cooldown
+	local key = zombie:GetFullName() .. "_" .. player.UserId
+	local currentTime = os.clock()
+
+	if lastDamageTimes[key] and (currentTime - lastDamageTimes[key]) < DAMAGE_COOLDOWN then
+		return
+	end
+
+	-- Apply damage
+	lastDamageTimes[key] = currentTime
+	humanoid:TakeDamage(DAMAGE_AMOUNT)
+	print("💥 Damaged player: " .. player.Name .. " for " .. DAMAGE_AMOUNT .. " HP (Health: " .. humanoid.Health .. ")")
+
+	-- Check if player died
+	if humanoid.Health <= 0 then
+		print("☠ Player was overwhelmed by infected.")
 	end
 end
 
-local function setupZombie(zombie)
-	local humanoidRootPart = zombie:FindFirstChild("HumanoidRootPart")
-	if not humanoidRootPart then return end
-	
-	humanoidRootPart.Touched:Connect(function(hit)
-		if hit.Parent:FindFirstChild("Humanoid") and not hit.Parent:FindFirstChild("leaderstats") then
-			return
-		end
-		
-		local player = game:GetService("Players"):FindFirstChild(hit.Parent.Name)
-		if player then
-			onPlayerTouched(player, zombie)
-		end
-	end)
-end
+-- Distance-based proximity damage system
+RunService.Heartbeat:Connect(function()
+	local players = PlayersService:GetPlayers()
+	local zombies = zombiesFolder:GetChildren()
 
-zombiesFolder.ChildAdded:Connect(function(child)
-	if child:IsA("Model") then
-		task.wait(0.1)
-		setupZombie(child)
+	for _, player in pairs(players) do
+		if not player.Character then continue end
+
+		local playerRoot = player.Character:FindFirstChild("HumanoidRootPart")
+		if not playerRoot then continue end
+
+		for _, zombie in pairs(zombies) do
+			if not zombie:IsA("Model") then continue end
+
+			-- Find zombie root part (try HumanoidRootPart, then PrimaryPart, then Head, then Body)
+			local zombieRoot = zombie:FindFirstChild("HumanoidRootPart")
+			if not zombieRoot then
+				zombieRoot = zombie:FindFirstChild("Head")
+			end
+			if not zombieRoot then
+				zombieRoot = zombie:FindFirstChild("Body")
+			end
+			if not zombieRoot then
+				zombieRoot = zombie.PrimaryPart
+			end
+
+			if not zombieRoot then continue end
+
+			-- Calculate distance
+			local distance = (playerRoot.Position - zombieRoot.Position).Magnitude
+
+			-- Apply damage if in range
+			if distance <= DAMAGE_RANGE then
+				print("🧟 Zombie near player: " .. player.Name .. " distance: " .. math.floor(distance) .. " studs")
+				damagePlayer(player, zombie)
+			end
+		end
 	end
 end)
-
-for _, zombie in pairs(zombiesFolder:GetChildren()) do
-	if zombie:IsA("Model") then
-		setupZombie(zombie)
-	end
-end
 
 print("✓ DamageSystem loaded")
