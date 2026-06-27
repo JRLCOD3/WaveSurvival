@@ -37,10 +37,35 @@ defeatedValue.Name = "ZombiesDefeated"
 defeatedValue.Value = 0
 defeatedValue.Parent = Workspace
 
+-- ===== SAFE SPAWN POSITIONING =====
+local function getSafeSpawnCFrame(spawnPoint)
+	local origin = spawnPoint.Position + Vector3.new(0, 100, 0)
+	local direction = Vector3.new(0, -300, 0)
+
+	local raycastParams = RaycastParams.new()
+	raycastParams.FilterType = Enum.RaycastFilterType.Exclude
+	raycastParams.FilterDescendantsInstances = {
+		Workspace.Zombies,
+		Workspace.Allies,
+		Workspace.ZombieSpawns
+	}
+
+	local result = Workspace:Raycast(origin, direction, raycastParams)
+
+	if result then
+		local groundPosition = result.Position
+		return CFrame.new(groundPosition + Vector3.new(0, 4, 0))
+	else
+		return spawnPoint.CFrame + Vector3.new(0, 4, 0)
+	end
+end
+
 local function createNormalZombie(spawnPoint)
 	local zombie = Instance.new("Model")
 	zombie.Name = "Zombie"
 	zombie.Parent = zombiesFolder
+
+	local spawnCFrame = getSafeSpawnCFrame(spawnPoint)
 
 	local head = Instance.new("Part")
 	head.Name = "Head"
@@ -49,7 +74,7 @@ local function createNormalZombie(spawnPoint)
 	head.Color = Color3.fromRGB(200, 0, 0)
 	head.CanCollide = false
 	head.Anchored = true
-	head.CFrame = spawnPoint.CFrame + Vector3.new(0, 6, 0)
+	head.CFrame = spawnCFrame + Vector3.new(0, 6, 0)
 	head.Parent = zombie
 
 	local body = Instance.new("Part")
@@ -59,7 +84,7 @@ local function createNormalZombie(spawnPoint)
 	body.Color = Color3.fromRGB(0, 150, 0)
 	body.CanCollide = false
 	body.Anchored = true
-	body.CFrame = spawnPoint.CFrame + Vector3.new(0, 1.5, 0)
+	body.CFrame = spawnCFrame + Vector3.new(0, 1.5, 0)
 	body.Parent = zombie
 
 	local humanoid = Instance.new("Humanoid")
@@ -80,7 +105,7 @@ local function createNormalZombie(spawnPoint)
 	humanoidRootPart.Transparency = 1
 	humanoidRootPart.CanCollide = false
 	humanoidRootPart.Anchored = true
-	humanoidRootPart.CFrame = spawnPoint.CFrame + Vector3.new(0, 1.5, 0)
+	humanoidRootPart.CFrame = spawnCFrame + Vector3.new(0, 1.5, 0)
 	humanoidRootPart.Parent = zombie
 
 	local infection = Instance.new("IntValue")
@@ -102,7 +127,7 @@ local function createNormalZombie(spawnPoint)
 	hitbox.Transparency = 1
 	hitbox.CanCollide = false
 	hitbox.Anchored = true
-	hitbox.CFrame = spawnPoint.CFrame + Vector3.new(0, 4, 0)
+	hitbox.CFrame = spawnCFrame + Vector3.new(0, 4, 0)
 	hitbox.Parent = zombie
 
 	-- Set HumanoidRootPart as the primary part for model movement
@@ -116,6 +141,8 @@ local function createBossZombie(spawnPoint)
 	zombie.Name = "BossZombie"
 	zombie.Parent = zombiesFolder
 
+	local spawnCFrame = getSafeSpawnCFrame(spawnPoint)
+
 	local head = Instance.new("Part")
 	head.Name = "Head"
 	head.Shape = Enum.PartType.Ball
@@ -123,7 +150,7 @@ local function createBossZombie(spawnPoint)
 	head.Color = Color3.fromRGB(255, 100, 0) -- Orange boss color
 	head.CanCollide = false
 	head.Anchored = true
-	head.CFrame = spawnPoint.CFrame + Vector3.new(0, 8, 0)
+	head.CFrame = spawnCFrame + Vector3.new(0, 8, 0)
 	head.Parent = zombie
 
 	local body = Instance.new("Part")
@@ -133,7 +160,7 @@ local function createBossZombie(spawnPoint)
 	body.Color = Color3.fromRGB(100, 100, 0)
 	body.CanCollide = false
 	body.Anchored = true
-	body.CFrame = spawnPoint.CFrame + Vector3.new(0, 2, 0)
+	body.CFrame = spawnCFrame + Vector3.new(0, 2, 0)
 	body.Parent = zombie
 
 	local humanoid = Instance.new("Humanoid")
@@ -154,7 +181,7 @@ local function createBossZombie(spawnPoint)
 	humanoidRootPart.Transparency = 1
 	humanoidRootPart.CanCollide = false
 	humanoidRootPart.Anchored = true
-	humanoidRootPart.CFrame = spawnPoint.CFrame + Vector3.new(0, 2, 0)
+	humanoidRootPart.CFrame = spawnCFrame + Vector3.new(0, 2, 0)
 	humanoidRootPart.Parent = zombie
 
 	local infection = Instance.new("IntValue")
@@ -176,7 +203,7 @@ local function createBossZombie(spawnPoint)
 	hitbox.Transparency = 1
 	hitbox.CanCollide = false
 	hitbox.Anchored = true
-	hitbox.CFrame = spawnPoint.CFrame + Vector3.new(0, 5, 0)
+	hitbox.CFrame = spawnCFrame + Vector3.new(0, 5, 0)
 	hitbox.Parent = zombie
 
 	-- Set HumanoidRootPart as the primary part for model movement

@@ -246,14 +246,34 @@ for _, spawnData in pairs(spawnPoints) do
 	local spawn = Instance.new("Part")
 	spawn.Name = spawnData.name
 	spawn.Shape = Enum.PartType.Block
-	spawn.Size = Vector3.new(8, 0.5, 8)
-	spawn.Color = Color3.fromRGB(255, 100, 255) -- Magenta (visible in Studio, invisible at distance)
+	spawn.Size = Vector3.new(4, 1, 4)
+	spawn.Color = Color3.fromRGB(200, 0, 255) -- Bright purple for visibility
 	spawn.Material = Enum.Material.SmoothPlastic
 	spawn.CanCollide = false
-	spawn.Anchored = true -- Keep spawn points in place
-	spawn.Transparency = 0.5 -- Semi-visible in Studio
+	spawn.Anchored = true
+	spawn.Transparency = 0.3 -- More visible
 	spawn.CFrame = CFrame.new(spawnData.position)
 	spawn.Parent = spawnsFolder
+
+	-- Add label above spawn point
+	local label = Instance.new("BillboardGui")
+	label.Name = "SpawnLabel"
+	label.Size = UDim2.new(0, 120, 0, 30)
+	label.MaxDistance = 200
+	label.StudsOffset = Vector3.new(0, 3, 0)
+	label.Parent = spawn
+
+	local textLabel = Instance.new("TextLabel")
+	textLabel.Name = "Text"
+	textLabel.Size = UDim2.new(1, 0, 1, 0)
+	textLabel.BackgroundColor3 = Color3.fromRGB(200, 0, 255)
+	textLabel.BackgroundTransparency = 0.3
+	textLabel.BorderSizePixel = 0
+	textLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+	textLabel.TextSize = 12
+	textLabel.Font = Enum.Font.GothamBold
+	textLabel.Text = "ZOMBIE SPAWN"
+	textLabel.Parent = label
 end
 
 -- ===== LIGHTING =====

@@ -1,5 +1,5 @@
 -- ZombieVisibilityDebug
--- DISABLED - spawn points are now fixed and visible
+-- DISABLED - raycast safe spawning is working
 -- Location: ServerScriptService/Systems/ZombieVisibilityDebug
 
 if true then return end
