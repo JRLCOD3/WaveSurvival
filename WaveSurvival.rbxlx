@@ -1,0 +1,4654 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Workspace" referent="RBX4376fcf2803946319bc7fc116a5744de">
+		<Properties>
+			<float name="AirDensity">0.00120000006</float>
+			<float name="AirTurbulenceIntensity">0</float>
+			<bool name="AllowThirdPartySales">false</bool>
+			<token name="AuthorityMode">1</token>
+			<token name="AvatarUnificationMode">0</token>
+			<token name="ClientAnimatorThrottling">0</token>
+			<BinaryString name="CollisionGroupData">AQEABP////8HRGVmYXVsdA==</BinaryString>
+			<Ref name="CurrentCamera">RBX0fc62898cff34947924887e6cb63a311</Ref>
+			<double name="DistributedGameTime">0</double>
+			<token name="EnableSLIMAvatars">0</token>
+			<bool name="ExplicitAutoJoints">true</bool>
+			<bool name="FallHeightEnabled">true</bool>
+			<float name="FallenPartsDestroyHeight">-500</float>
+			<token name="FluidForces">0</token>
+			<Vector3 name="GlobalWind">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+			</Vector3>
+			<float name="Gravity">196.199997</float>
+			<token name="IKControlConstraintSupport">0</token>
+			<token name="ImprovedAnimationConstraint">0</token>
+			<token name="ImprovedPhysicsReplication">0</token>
+			<token name="LayeredClothingCacheOptimizations">0</token>
+			<token name="LuauTypeCheckMode">0</token>
+			<token name="MeshPartHeadsAndAccessories">0</token>
+			<token name="MeshStreamingAndImprovedLods">0</token>
+			<token name="ModelStreamingBehavior">0</token>
+			<token name="NextGenerationReplication">0</token>
+			<token name="PathfindingUseImprovedSearch">0</token>
+			<token name="PhysicsImprovedSleep">0</token>
+			<token name="PhysicsSteppingMethod">0</token>
+			<token name="PlayerCharacterDestroyBehavior">0</token>
+			<token name="PlayerScriptsUseInputActionSystem">0</token>
+			<token name="PrimalPhysicsSolver">0</token>
+			<token name="RejectCharacterDeletions">0</token>
+			<token name="RenderingCacheOptimizations">0</token>
+			<token name="ReplicateInstanceDestroySetting">0</token>
+			<token name="Retargeting">0</token>
+			<token name="SandboxedInstanceMode">0</token>
+			<token name="SignalBehavior2">2</token>
+			<token name="StreamOutBehavior">2</token>
+			<bool name="StreamingEnabled">true</bool>
+			<token name="StreamingIntegrityMode">3</token>
+			<int name="StreamingMinRadius">64</int>
+			<int name="StreamingTargetRadius">1024</int>
+			<bool name="TerrainWeldsFixed">true</bool>
+			<token name="TouchEventsUseCollisionGroups">0</token>
+			<bool name="TouchesUseCollisionGroups">false</bool>
+			<token name="UseFixedSimulation">0</token>
+			<token name="UseNewLuauTypeSolver">2</token>
+			<token name="ValidateEnabledProximityPrompt">0</token>
+			<token name="LevelOfDetail">0</token>
+			<CoordinateFrame name="ModelMeshCFrame">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+				<R00>1</R00>
+				<R01>0</R01>
+				<R02>0</R02>
+				<R10>0</R10>
+				<R11>1</R11>
+				<R12>0</R12>
+				<R20>0</R20>
+				<R21>0</R21>
+				<R22>1</R22>
+			</CoordinateFrame>
+			<SharedString name="ModelMeshData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<Vector3 name="ModelMeshSize">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+			</Vector3>
+			<token name="ModelStreamingMode">0</token>
+			<bool name="NeedsPivotMigration">false</bool>
+			<Ref name="PrimaryPart">null</Ref>
+			<float name="ScaleFactor">1</float>
+			<SharedString name="SlimHash">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<OptionalCoordinateFrame name="WorldPivotData">
+				<CFrame>
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CFrame>
+			</OptionalCoordinateFrame>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Workspace</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000002</UniqueId>
+		</Properties>
+		<Item class="Camera" referent="RBX0fc62898cff34947924887e6cb63a311">
+			<Properties>
+				<CoordinateFrame name="CFrame">
+					<X>62.0196304</X>
+					<Y>37.0141983</Y>
+					<Z>33.3434486</Z>
+					<R00>0.00911886338</R00>
+					<R01>-0.33596167</R01>
+					<R02>0.941831589</R02>
+					<R10>-0</R10>
+					<R11>0.941870749</R11>
+					<R12>0.335975647</R12>
+					<R20>-0.999958396</R20>
+					<R21>-0.00306371599</R21>
+					<R22>0.00858879089</R22>
+				</CoordinateFrame>
+				<Ref name="CameraSubject">null</Ref>
+				<token name="CameraType">0</token>
+				<float name="FieldOfView">70</float>
+				<token name="FieldOfViewMode">0</token>
+				<CoordinateFrame name="Focus">
+					<X>60.1359673</X>
+					<Y>36.342247</Y>
+					<Z>33.3262711</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="HeadLocked">true</bool>
+				<float name="HeadScale">1</float>
+				<bool name="VRTiltAndRollEnabled">false</bool>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Camera</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">626f531afbc2158b0a508969000003b8</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="Part" referent="RBXd21d0aa919e1452da5104f4ad52ed6dd">
+			<Properties>
+				<token name="shape">1</token>
+				<token name="formFactorRaw">0</token>
+				<bool name="Anchored">true</bool>
+				<bool name="AudioCanCollide">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<CoordinateFrame name="CFrame">
+					<X>0</X>
+					<Y>-8</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">true</bool>
+				<bool name="CanQuery">true</bool>
+				<bool name="CanTouch">true</bool>
+				<bool name="CastShadow">true</bool>
+				<string name="CollisionGroup">Default</string>
+				<int name="CollisionGroupId">0</int>
+				<Color3uint8 name="Color3uint8">4284177243</Color3uint8>
+				<PhysicalProperties name="CustomPhysicalProperties">
+					<CustomPhysics>false</CustomPhysics>
+				</PhysicalProperties>
+				<bool name="EnableFluidForces">true</bool>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">true</bool>
+				<bool name="Massless">false</bool>
+				<token name="Material">256</token>
+				<string name="MaterialVariantSerialized"></string>
+				<CoordinateFrame name="PivotOffset">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<int name="RootPriority">0</int>
+				<Vector3 name="RotVelocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<Vector3 name="size">
+					<X>2048</X>
+					<Y>16</Y>
+					<Z>2048</Z>
+				</Vector3>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Baseplate</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">626f531afbc2158b0a508969000003b9</UniqueId>
+			</Properties>
+			<Item class="Texture" referent="RBXd9ad2ea333f74ad885f7ad18066f3cf6">
+				<Properties>
+					<float name="OffsetStudsU">0</float>
+					<float name="OffsetStudsV">0</float>
+					<float name="StudsPerTileU">8</float>
+					<float name="StudsPerTileV">8</float>
+					<Color3 name="Color3">
+						<R>0</R>
+						<G>0</G>
+						<B>0</B>
+					</Color3>
+					<Content name="MetalnessMap"><null></null></Content>
+					<Content name="NormalMap"><null></null></Content>
+					<float name="Rotation">0</float>
+					<Content name="RoughnessMap"><null></null></Content>
+					<Content name="Texture"><url>rbxassetid://6372755229</url></Content>
+					<Content name="TexturePack"><null></null></Content>
+					<string name="TexturePackMetadata"></string>
+					<float name="Transparency">0.800000012</float>
+					<Vector2 name="UVOffset">
+						<X>0</X>
+						<Y>0</Y>
+					</Vector2>
+					<Vector2 name="UVScale">
+						<X>1</X>
+						<Y>1</Y>
+					</Vector2>
+					<int name="ZIndex">1</int>
+					<token name="Face">1</token>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">Texture</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">626f531afbc2158b0a508969000003ba</UniqueId>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Terrain" referent="RBX27bb3dba102548b096fa4bd8c736756f">
+			<Properties>
+				<token name="AcquisitionMethod">0</token>
+				<bool name="Decoration">true</bool>
+				<float name="GrassLength">0.699999988</float>
+				<BinaryString name="MaterialColors"><![CDATA[AAAAAAAAb34+WFlWmJiYimFJz8unrJRsY2Rm3eTl6/3/lHxfeXBiS0pKjIJo/xhDUFRUhoZ2
+zNLfaoZA///+//PAj5CH]]></BinaryString>
+				<SharedString name="Materials">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<BinaryString name="PhysicsGrid">AgMAAAAAAAAAAAAAAAA=</BinaryString>
+				<BinaryString name="SmoothGrid">AQU=</BinaryString>
+				<bool name="SmoothVoxelsUpgraded">false</bool>
+				<Color3 name="WaterColor">
+					<R>0.0470588282</R>
+					<G>0.329411775</G>
+					<B>0.360784322</B>
+				</Color3>
+				<float name="WaterReflectance">1</float>
+				<float name="WaterTransparency">0.300000012</float>
+				<float name="WaterWaveSize">0.150000006</float>
+				<float name="WaterWaveSpeed">10</float>
+				<bool name="Anchored">true</bool>
+				<bool name="AudioCanCollide">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">4</token>
+				<token name="BottomSurfaceInput">0</token>
+				<CoordinateFrame name="CFrame">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">true</bool>
+				<bool name="CanQuery">true</bool>
+				<bool name="CanTouch">true</bool>
+				<bool name="CastShadow">true</bool>
+				<string name="CollisionGroup">Default</string>
+				<int name="CollisionGroupId">0</int>
+				<Color3uint8 name="Color3uint8">4288914085</Color3uint8>
+				<PhysicalProperties name="CustomPhysicalProperties">
+					<CustomPhysics>false</CustomPhysics>
+				</PhysicalProperties>
+				<bool name="EnableFluidForces">true</bool>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">true</bool>
+				<bool name="Massless">false</bool>
+				<token name="Material">256</token>
+				<string name="MaterialVariantSerialized"></string>
+				<CoordinateFrame name="PivotOffset">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<int name="RootPriority">0</int>
+				<Vector3 name="RotVelocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">3</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<Vector3 name="size">
+					<X>2044</X>
+					<Y>252</Y>
+					<Z>2044</Z>
+				</Vector3>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Terrain</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">626f531afbc2158b0a508969000003bb</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="SpawnLocation" referent="RBX5c93c6f97e1045b9817f6b694743d1d2">
+			<Properties>
+				<bool name="AllowTeamChangeOnTouch">false</bool>
+				<int name="Duration">0</int>
+				<bool name="Enabled">true</bool>
+				<bool name="Neutral">true</bool>
+				<int name="TeamColor">194</int>
+				<token name="shape">1</token>
+				<token name="formFactorRaw">1</token>
+				<bool name="Anchored">true</bool>
+				<bool name="AudioCanCollide">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">0</token>
+				<token name="BottomSurfaceInput">0</token>
+				<CoordinateFrame name="CFrame">
+					<X>0</X>
+					<Y>0.5</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">true</bool>
+				<bool name="CanQuery">true</bool>
+				<bool name="CanTouch">true</bool>
+				<bool name="CastShadow">true</bool>
+				<string name="CollisionGroup">Default</string>
+				<int name="CollisionGroupId">0</int>
+				<Color3uint8 name="Color3uint8">4288914085</Color3uint8>
+				<PhysicalProperties name="CustomPhysicalProperties">
+					<CustomPhysics>false</CustomPhysics>
+				</PhysicalProperties>
+				<bool name="EnableFluidForces">true</bool>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">false</bool>
+				<bool name="Massless">false</bool>
+				<token name="Material">256</token>
+				<string name="MaterialVariantSerialized"></string>
+				<CoordinateFrame name="PivotOffset">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<int name="RootPriority">0</int>
+				<Vector3 name="RotVelocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">0</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<Vector3 name="size">
+					<X>12</X>
+					<Y>1</Y>
+					<Z>12</Z>
+				</Vector3>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">SpawnLocation</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">626f531afbc2158b0a508969000003bc</UniqueId>
+			</Properties>
+			<Item class="Decal" referent="RBXb4c52135ea6c454993798732fc36a2a7">
+				<Properties>
+					<Color3 name="Color3">
+						<R>1</R>
+						<G>1</G>
+						<B>1</B>
+					</Color3>
+					<Content name="MetalnessMap"><null></null></Content>
+					<Content name="NormalMap"><null></null></Content>
+					<float name="Rotation">0</float>
+					<Content name="RoughnessMap"><null></null></Content>
+					<Content name="Texture"><url>rbxasset://textures/SpawnLocation.png</url></Content>
+					<Content name="TexturePack"><null></null></Content>
+					<string name="TexturePackMetadata"></string>
+					<float name="Transparency">0</float>
+					<Vector2 name="UVOffset">
+						<X>0</X>
+						<Y>0</Y>
+					</Vector2>
+					<Vector2 name="UVScale">
+						<X>1</X>
+						<Y>1</Y>
+					</Vector2>
+					<int name="ZIndex">1</int>
+					<token name="Face">1</token>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">Decal</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">626f531afbc2158b0a508969000003bd</UniqueId>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Folder" referent="RBXca95eeb50e3541d6838a3906db66058b">
+			<Properties>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Zombies</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00000777</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="Folder" referent="RBX6a39822d300f419c839497e1105e640b">
+			<Properties>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Allies</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00000778</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="Folder" referent="RBX9e90a3b7e8984a3491c50ef5ab712736">
+			<Properties>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">ZombieSpawns</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00000779</UniqueId>
+			</Properties>
+			<Item class="Part" referent="RBX40b1dbe501454c4196b3f683c23a508c">
+				<Properties>
+					<token name="shape">0</token>
+					<token name="formFactorRaw">1</token>
+					<bool name="Anchored">true</bool>
+					<bool name="AudioCanCollide">true</bool>
+					<float name="BackParamA">-0.5</float>
+					<float name="BackParamB">0.5</float>
+					<token name="BackSurface">0</token>
+					<token name="BackSurfaceInput">0</token>
+					<float name="BottomParamA">-0.5</float>
+					<float name="BottomParamB">0.5</float>
+					<token name="BottomSurface">4</token>
+					<token name="BottomSurfaceInput">0</token>
+					<CoordinateFrame name="CFrame">
+						<X>-30</X>
+						<Y>5</Y>
+						<Z>0</Z>
+						<R00>1</R00>
+						<R01>0</R01>
+						<R02>0</R02>
+						<R10>0</R10>
+						<R11>1</R11>
+						<R12>0</R12>
+						<R20>0</R20>
+						<R21>0</R21>
+						<R22>1</R22>
+					</CoordinateFrame>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanQuery">true</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="CastShadow">true</bool>
+					<string name="CollisionGroup">Default</string>
+					<int name="CollisionGroupId">0</int>
+					<Color3uint8 name="Color3uint8">4294901760</Color3uint8>
+					<PhysicalProperties name="CustomPhysicalProperties">
+						<CustomPhysics>false</CustomPhysics>
+					</PhysicalProperties>
+					<bool name="EnableFluidForces">true</bool>
+					<float name="FrontParamA">-0.5</float>
+					<float name="FrontParamB">0.5</float>
+					<token name="FrontSurface">0</token>
+					<token name="FrontSurfaceInput">0</token>
+					<float name="LeftParamA">-0.5</float>
+					<float name="LeftParamB">0.5</float>
+					<token name="LeftSurface">0</token>
+					<token name="LeftSurfaceInput">0</token>
+					<bool name="Locked">false</bool>
+					<bool name="Massless">false</bool>
+					<token name="Material">256</token>
+					<string name="MaterialVariantSerialized"></string>
+					<CoordinateFrame name="PivotOffset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+						<R00>1</R00>
+						<R01>0</R01>
+						<R02>0</R02>
+						<R10>0</R10>
+						<R11>1</R11>
+						<R12>0</R12>
+						<R20>0</R20>
+						<R21>0</R21>
+						<R22>1</R22>
+					</CoordinateFrame>
+					<float name="Reflectance">0</float>
+					<float name="RightParamA">-0.5</float>
+					<float name="RightParamB">0.5</float>
+					<token name="RightSurface">0</token>
+					<token name="RightSurfaceInput">0</token>
+					<int name="RootPriority">0</int>
+					<Vector3 name="RotVelocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<float name="TopParamA">-0.5</float>
+					<float name="TopParamB">0.5</float>
+					<token name="TopSurface">3</token>
+					<token name="TopSurfaceInput">0</token>
+					<float name="Transparency">0.5</float>
+					<Vector3 name="Velocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="size">
+						<X>2</X>
+						<Y>2</Y>
+						<Z>2</Z>
+					</Vector3>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">Spawn1</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00000781</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX3498153dad79431aa6f5d2461bba97a1">
+				<Properties>
+					<token name="shape">0</token>
+					<token name="formFactorRaw">1</token>
+					<bool name="Anchored">true</bool>
+					<bool name="AudioCanCollide">true</bool>
+					<float name="BackParamA">-0.5</float>
+					<float name="BackParamB">0.5</float>
+					<token name="BackSurface">0</token>
+					<token name="BackSurfaceInput">0</token>
+					<float name="BottomParamA">-0.5</float>
+					<float name="BottomParamB">0.5</float>
+					<token name="BottomSurface">4</token>
+					<token name="BottomSurfaceInput">0</token>
+					<CoordinateFrame name="CFrame">
+						<X>30</X>
+						<Y>5</Y>
+						<Z>0</Z>
+						<R00>1</R00>
+						<R01>0</R01>
+						<R02>0</R02>
+						<R10>0</R10>
+						<R11>1</R11>
+						<R12>0</R12>
+						<R20>0</R20>
+						<R21>0</R21>
+						<R22>1</R22>
+					</CoordinateFrame>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanQuery">true</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="CastShadow">true</bool>
+					<string name="CollisionGroup">Default</string>
+					<int name="CollisionGroupId">0</int>
+					<Color3uint8 name="Color3uint8">4294901760</Color3uint8>
+					<PhysicalProperties name="CustomPhysicalProperties">
+						<CustomPhysics>false</CustomPhysics>
+					</PhysicalProperties>
+					<bool name="EnableFluidForces">true</bool>
+					<float name="FrontParamA">-0.5</float>
+					<float name="FrontParamB">0.5</float>
+					<token name="FrontSurface">0</token>
+					<token name="FrontSurfaceInput">0</token>
+					<float name="LeftParamA">-0.5</float>
+					<float name="LeftParamB">0.5</float>
+					<token name="LeftSurface">0</token>
+					<token name="LeftSurfaceInput">0</token>
+					<bool name="Locked">false</bool>
+					<bool name="Massless">false</bool>
+					<token name="Material">256</token>
+					<string name="MaterialVariantSerialized"></string>
+					<CoordinateFrame name="PivotOffset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+						<R00>1</R00>
+						<R01>0</R01>
+						<R02>0</R02>
+						<R10>0</R10>
+						<R11>1</R11>
+						<R12>0</R12>
+						<R20>0</R20>
+						<R21>0</R21>
+						<R22>1</R22>
+					</CoordinateFrame>
+					<float name="Reflectance">0</float>
+					<float name="RightParamA">-0.5</float>
+					<float name="RightParamB">0.5</float>
+					<token name="RightSurface">0</token>
+					<token name="RightSurfaceInput">0</token>
+					<int name="RootPriority">0</int>
+					<Vector3 name="RotVelocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<float name="TopParamA">-0.5</float>
+					<float name="TopParamB">0.5</float>
+					<token name="TopSurface">3</token>
+					<token name="TopSurfaceInput">0</token>
+					<float name="Transparency">0.5</float>
+					<Vector3 name="Velocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="size">
+						<X>2</X>
+						<Y>2</Y>
+						<Z>2</Z>
+					</Vector3>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">Spawn2</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00000782</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX8c8c5f4c9c2c41bfbfc72bc6c6387520">
+				<Properties>
+					<token name="shape">0</token>
+					<token name="formFactorRaw">1</token>
+					<bool name="Anchored">true</bool>
+					<bool name="AudioCanCollide">true</bool>
+					<float name="BackParamA">-0.5</float>
+					<float name="BackParamB">0.5</float>
+					<token name="BackSurface">0</token>
+					<token name="BackSurfaceInput">0</token>
+					<float name="BottomParamA">-0.5</float>
+					<float name="BottomParamB">0.5</float>
+					<token name="BottomSurface">4</token>
+					<token name="BottomSurfaceInput">0</token>
+					<CoordinateFrame name="CFrame">
+						<X>0</X>
+						<Y>5</Y>
+						<Z>-30</Z>
+						<R00>1</R00>
+						<R01>0</R01>
+						<R02>0</R02>
+						<R10>0</R10>
+						<R11>1</R11>
+						<R12>0</R12>
+						<R20>0</R20>
+						<R21>0</R21>
+						<R22>1</R22>
+					</CoordinateFrame>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanQuery">true</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="CastShadow">true</bool>
+					<string name="CollisionGroup">Default</string>
+					<int name="CollisionGroupId">0</int>
+					<Color3uint8 name="Color3uint8">4294901760</Color3uint8>
+					<PhysicalProperties name="CustomPhysicalProperties">
+						<CustomPhysics>false</CustomPhysics>
+					</PhysicalProperties>
+					<bool name="EnableFluidForces">true</bool>
+					<float name="FrontParamA">-0.5</float>
+					<float name="FrontParamB">0.5</float>
+					<token name="FrontSurface">0</token>
+					<token name="FrontSurfaceInput">0</token>
+					<float name="LeftParamA">-0.5</float>
+					<float name="LeftParamB">0.5</float>
+					<token name="LeftSurface">0</token>
+					<token name="LeftSurfaceInput">0</token>
+					<bool name="Locked">false</bool>
+					<bool name="Massless">false</bool>
+					<token name="Material">256</token>
+					<string name="MaterialVariantSerialized"></string>
+					<CoordinateFrame name="PivotOffset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+						<R00>1</R00>
+						<R01>0</R01>
+						<R02>0</R02>
+						<R10>0</R10>
+						<R11>1</R11>
+						<R12>0</R12>
+						<R20>0</R20>
+						<R21>0</R21>
+						<R22>1</R22>
+					</CoordinateFrame>
+					<float name="Reflectance">0</float>
+					<float name="RightParamA">-0.5</float>
+					<float name="RightParamB">0.5</float>
+					<token name="RightSurface">0</token>
+					<token name="RightSurfaceInput">0</token>
+					<int name="RootPriority">0</int>
+					<Vector3 name="RotVelocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<float name="TopParamA">-0.5</float>
+					<float name="TopParamB">0.5</float>
+					<token name="TopSurface">3</token>
+					<token name="TopSurfaceInput">0</token>
+					<float name="Transparency">0.5</float>
+					<Vector3 name="Velocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="size">
+						<X>2</X>
+						<Y>2</Y>
+						<Z>2</Z>
+					</Vector3>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">Spawn3</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00000783</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX8b8f27f5c40547eaade8a47487825f93">
+				<Properties>
+					<token name="shape">0</token>
+					<token name="formFactorRaw">1</token>
+					<bool name="Anchored">true</bool>
+					<bool name="AudioCanCollide">true</bool>
+					<float name="BackParamA">-0.5</float>
+					<float name="BackParamB">0.5</float>
+					<token name="BackSurface">0</token>
+					<token name="BackSurfaceInput">0</token>
+					<float name="BottomParamA">-0.5</float>
+					<float name="BottomParamB">0.5</float>
+					<token name="BottomSurface">4</token>
+					<token name="BottomSurfaceInput">0</token>
+					<CoordinateFrame name="CFrame">
+						<X>0</X>
+						<Y>5</Y>
+						<Z>30</Z>
+						<R00>1</R00>
+						<R01>0</R01>
+						<R02>0</R02>
+						<R10>0</R10>
+						<R11>1</R11>
+						<R12>0</R12>
+						<R20>0</R20>
+						<R21>0</R21>
+						<R22>1</R22>
+					</CoordinateFrame>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanQuery">true</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="CastShadow">true</bool>
+					<string name="CollisionGroup">Default</string>
+					<int name="CollisionGroupId">0</int>
+					<Color3uint8 name="Color3uint8">4294901760</Color3uint8>
+					<PhysicalProperties name="CustomPhysicalProperties">
+						<CustomPhysics>false</CustomPhysics>
+					</PhysicalProperties>
+					<bool name="EnableFluidForces">true</bool>
+					<float name="FrontParamA">-0.5</float>
+					<float name="FrontParamB">0.5</float>
+					<token name="FrontSurface">0</token>
+					<token name="FrontSurfaceInput">0</token>
+					<float name="LeftParamA">-0.5</float>
+					<float name="LeftParamB">0.5</float>
+					<token name="LeftSurface">0</token>
+					<token name="LeftSurfaceInput">0</token>
+					<bool name="Locked">false</bool>
+					<bool name="Massless">false</bool>
+					<token name="Material">256</token>
+					<string name="MaterialVariantSerialized"></string>
+					<CoordinateFrame name="PivotOffset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+						<R00>1</R00>
+						<R01>0</R01>
+						<R02>0</R02>
+						<R10>0</R10>
+						<R11>1</R11>
+						<R12>0</R12>
+						<R20>0</R20>
+						<R21>0</R21>
+						<R22>1</R22>
+					</CoordinateFrame>
+					<float name="Reflectance">0</float>
+					<float name="RightParamA">-0.5</float>
+					<float name="RightParamB">0.5</float>
+					<token name="RightSurface">0</token>
+					<token name="RightSurfaceInput">0</token>
+					<int name="RootPriority">0</int>
+					<Vector3 name="RotVelocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<float name="TopParamA">-0.5</float>
+					<float name="TopParamB">0.5</float>
+					<token name="TopSurface">3</token>
+					<token name="TopSurfaceInput">0</token>
+					<float name="Transparency">0.5</float>
+					<Vector3 name="Velocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="size">
+						<X>2</X>
+						<Y>2</Y>
+						<Z>2</Z>
+					</Vector3>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">Spawn4</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00000784</UniqueId>
+				</Properties>
+			</Item>
+		</Item>
+	</Item>
+	<Item class="TimerService" referent="RBX3e3dcdcac8064c61b44f772b67af01dd">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Instance</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000338</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="CollectionService" referent="RBXcece74206235448e8dfbfa4082c16ca0">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">CollectionService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000339</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="SoundService" referent="RBX26b2cfe5d3554b219eca8593edd36f9b">
+		<Properties>
+			<bool name="AcousticSimulationEnabled">false</bool>
+			<token name="AmbientReverb">0</token>
+			<token name="AudioApiByDefault">0</token>
+			<token name="CharacterSoundsUseNewApi">0</token>
+			<token name="DefaultListenerLocation">3</token>
+			<bool name="DiffractionEnabled">true</bool>
+			<float name="DistanceFactor">3.32999992</float>
+			<float name="DopplerScale">1</float>
+			<bool name="IsNewExpForAudioApiByDefault">false</bool>
+			<CoordinateFrame name="ListenerCFrame">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+				<R00>1</R00>
+				<R01>0</R01>
+				<R02>0</R02>
+				<R10>0</R10>
+				<R11>1</R11>
+				<R12>0</R12>
+				<R20>0</R20>
+				<R21>0</R21>
+				<R22>1</R22>
+			</CoordinateFrame>
+			<Ref name="ListenerObject">null</Ref>
+			<token name="ListenerType">0</token>
+			<bool name="OcclusionEnabled">true</bool>
+			<bool name="RespectFilteringEnabled">true</bool>
+			<bool name="ReverbEnabled">true</bool>
+			<float name="RolloffScale">1</float>
+			<token name="VolumetricAudio">1</token>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">SoundService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a5089690000033a</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VideoCaptureService" referent="RBX09fe5ab5319f4780805fef80be84c502">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VideoCaptureService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000346</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="NonReplicatedCSGDictionaryService" referent="RBX551e8f1d1d854b55872d67fd2f114c96">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">NonReplicatedCSGDictionaryService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000347</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="CSGDictionaryService" referent="RBXa887157873b541bab99a6ab7aa45fa03">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">CSGDictionaryService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000348</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Chat" referent="RBX6554e2994b5f4cdc9935d869224395ed">
+		<Properties>
+			<bool name="BubbleChatEnabled">true</bool>
+			<bool name="IsAutoMigrated">false</bool>
+			<bool name="LoadDefaultChat">true</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Chat</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a5089690000034e</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Players" referent="RBXd68da2f4c43e49b482606c19cd99c070">
+		<Properties>
+			<bool name="BanningEnabled">true</bool>
+			<bool name="CharacterAutoLoads">true</bool>
+			<int name="MaxPlayersInternal">30</int>
+			<int name="PreferredPlayersInternal">30</int>
+			<float name="RespawnTime">3</float>
+			<bool name="UseStrafingAnimations">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Players</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000350</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ReplicatedFirst" referent="RBX103dd3c11f4a43edaf69d651e8409d87">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ReplicatedFirst</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000353</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TweenService" referent="RBXbb7650ddc7c14836a8bfd671424a3010">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TweenService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000355</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="MaterialService" referent="RBX05fdb3ad68f84c3faf4a2252a7ef4269">
+		<Properties>
+			<string name="AsphaltName">Asphalt</string>
+			<string name="BasaltName">Basalt</string>
+			<string name="BrickName">Brick</string>
+			<string name="CardboardName">Cardboard</string>
+			<string name="CarpetName">Carpet</string>
+			<string name="CeramicTilesName">CeramicTiles</string>
+			<string name="ClayRoofTilesName">ClayRoofTiles</string>
+			<string name="CobblestoneName">Cobblestone</string>
+			<string name="ConcreteName">Concrete</string>
+			<string name="CorrodedMetalName">CorrodedMetal</string>
+			<string name="CrackedLavaName">CrackedLava</string>
+			<string name="DiamondPlateName">DiamondPlate</string>
+			<string name="FabricName">Fabric</string>
+			<string name="FoilName">Foil</string>
+			<string name="GlacierName">Glacier</string>
+			<string name="GraniteName">Granite</string>
+			<string name="GrassName">Grass</string>
+			<string name="GroundName">Ground</string>
+			<string name="IceName">Ice</string>
+			<string name="LeafyGrassName">LeafyGrass</string>
+			<string name="LeatherName">Leather</string>
+			<string name="LimestoneName">Limestone</string>
+			<string name="MarbleName">Marble</string>
+			<string name="MetalName">Metal</string>
+			<string name="MudName">Mud</string>
+			<string name="PavementName">Pavement</string>
+			<string name="PebbleName">Pebble</string>
+			<string name="PlasterName">Plaster</string>
+			<string name="PlasticName">Plastic</string>
+			<string name="RockName">Rock</string>
+			<string name="RoofShinglesName">RoofShingles</string>
+			<string name="RubberName">Rubber</string>
+			<string name="SaltName">Salt</string>
+			<string name="SandName">Sand</string>
+			<string name="SandstoneName">Sandstone</string>
+			<string name="SlateName">Slate</string>
+			<string name="SmoothPlasticName">SmoothPlastic</string>
+			<string name="SnowName">Snow</string>
+			<bool name="Use2022MaterialsXml">true</bool>
+			<string name="WoodName">Wood</string>
+			<string name="WoodPlanksName">WoodPlanks</string>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">MaterialService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000356</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TextChatService" referent="RBX23159287030342c0bc5989ad743d531d">
+		<Properties>
+			<bool name="ChatTranslationFTUXShown">true</bool>
+			<bool name="ChatTranslationToggleEnabled">false</bool>
+			<token name="ChatVersion">1</token>
+			<bool name="CreateDefaultCommands">true</bool>
+			<bool name="CreateDefaultTextChannels">true</bool>
+			<token name="EnableProtectedChat">0</token>
+			<bool name="HasSeenDeprecationDialog">false</bool>
+			<bool name="IsLegacyChatDisabled">true</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TextChatService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000357</UniqueId>
+		</Properties>
+		<Item class="ChatWindowConfiguration" referent="RBXde71f83ca009493ba5d2ff50a3ffa642">
+			<Properties>
+				<Color3 name="BackgroundColor3">
+					<R>0.0980392173</R>
+					<G>0.105882354</G>
+					<B>0.113725491</B>
+				</Color3>
+				<double name="BackgroundTransparency">0.2999999999999999889</double>
+				<bool name="Enabled">true</bool>
+				<Font name="FontFace">
+					<Family><url>rbxasset://fonts/families/BuilderSans.json</url></Family>
+					<Weight>500</Weight>
+					<Style>Normal</Style>
+					<CachedFaceId><url>rbxasset://fonts/BuilderSans-Medium.otf</url></CachedFaceId>
+				</Font>
+				<float name="HeightScale">1</float>
+				<token name="HorizontalAlignment">1</token>
+				<Color3 name="TextColor3">
+					<R>1</R>
+					<G>1</G>
+					<B>1</B>
+				</Color3>
+				<int64 name="TextSize">18</int64>
+				<Color3 name="TextStrokeColor3">
+					<R>0</R>
+					<G>0</G>
+					<B>0</B>
+				</Color3>
+				<double name="TextStrokeTransparency">0.5</double>
+				<token name="VerticalAlignment">1</token>
+				<float name="WidthScale">1</float>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">ChatWindowConfiguration</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">626f531afbc2158b0a508969000003c7</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="ChatInputBarConfiguration" referent="RBX09673ad142da4adca4b9924fcb0fe20f">
+			<Properties>
+				<bool name="AutocompleteEnabled">true</bool>
+				<Color3 name="BackgroundColor3">
+					<R>0.0980392173</R>
+					<G>0.105882354</G>
+					<B>0.113725491</B>
+				</Color3>
+				<double name="BackgroundTransparency">0.2000000000000000111</double>
+				<bool name="Enabled">true</bool>
+				<Font name="FontFace">
+					<Family><url>rbxasset://fonts/families/BuilderSans.json</url></Family>
+					<Weight>500</Weight>
+					<Style>Normal</Style>
+					<CachedFaceId><url>rbxasset://fonts/BuilderSans-Medium.otf</url></CachedFaceId>
+				</Font>
+				<token name="KeyboardKeyCode">47</token>
+				<Color3 name="PlaceholderColor3">
+					<R>0.698039234</R>
+					<G>0.698039234</G>
+					<B>0.698039234</B>
+				</Color3>
+				<Ref name="TargetTextChannel">null</Ref>
+				<Color3 name="TextColor3">
+					<R>1</R>
+					<G>1</G>
+					<B>1</B>
+				</Color3>
+				<int64 name="TextSize">18</int64>
+				<Color3 name="TextStrokeColor3">
+					<R>0</R>
+					<G>0</G>
+					<B>0</B>
+				</Color3>
+				<double name="TextStrokeTransparency">0.5</double>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">ChatInputBarConfiguration</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">626f531afbc2158b0a508969000003c8</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="BubbleChatConfiguration" referent="RBXc43e0a023a2f4faca0de8a73cbc27f1d">
+			<Properties>
+				<string name="AdorneeName">HumanoidRootPart</string>
+				<Color3 name="BackgroundColor3">
+					<R>0.980392158</R>
+					<G>0.980392158</G>
+					<B>0.980392158</B>
+				</Color3>
+				<double name="BackgroundTransparency">0.10000000000000000555</double>
+				<float name="BubbleDuration">15</float>
+				<float name="BubblesSpacing">6</float>
+				<bool name="Enabled">true</bool>
+				<token name="Font">47</token>
+				<Font name="FontFace">
+					<Family><url>rbxasset://fonts/families/BuilderSans.json</url></Family>
+					<Weight>500</Weight>
+					<Style>Normal</Style>
+					<CachedFaceId><url>rbxasset://fonts/BuilderSans-Medium.otf</url></CachedFaceId>
+				</Font>
+				<Vector3 name="LocalPlayerStudsOffset">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="MaxBubbles">3</float>
+				<float name="MaxDistance">100</float>
+				<float name="MinimizeDistance">40</float>
+				<bool name="TailVisible">true</bool>
+				<Color3 name="TextColor3">
+					<R>0.223529413</R>
+					<G>0.23137255</G>
+					<B>0.239215687</B>
+				</Color3>
+				<int64 name="TextSize">20</int64>
+				<float name="VerticalStudsOffset">0</float>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">BubbleChatConfiguration</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">626f531afbc2158b0a508969000003c9</UniqueId>
+			</Properties>
+			<Item class="UIGradient" referent="RBX2543dd39e1df44a1a3cfee92addf9564">
+				<Properties>
+					<ColorSequence name="Color">0 1 1 1 0 1 1 1 1 0 </ColorSequence>
+					<bool name="Enabled">false</bool>
+					<Vector2 name="Offset">
+						<X>0</X>
+						<Y>0</Y>
+					</Vector2>
+					<float name="Rotation">0</float>
+					<float name="Scale">1</float>
+					<token name="TileMode">0</token>
+					<NumberSequence name="Transparency">0 0 0 1 0 0 </NumberSequence>
+					<token name="Type">0</token>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">UIGradient</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">626f531afbc2158b0a508969000003ca</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="ImageLabel" referent="RBX5ad4a323ad48475bb6b860d7df9b34c0">
+				<Properties>
+					<Content name="Image"><null></null></Content>
+					<Color3 name="ImageColor3">
+						<R>1</R>
+						<G>1</G>
+						<B>1</B>
+					</Color3>
+					<Vector2 name="ImageRectOffset">
+						<X>0</X>
+						<Y>0</Y>
+					</Vector2>
+					<Vector2 name="ImageRectSize">
+						<X>0</X>
+						<Y>0</Y>
+					</Vector2>
+					<float name="ImageTransparency">0</float>
+					<token name="ResampleMode">0</token>
+					<token name="ScaleType">0</token>
+					<Rect2D name="SliceCenter">
+						<min>
+							<X>0</X>
+							<Y>0</Y>
+						</min>
+						<max>
+							<X>0</X>
+							<Y>0</Y>
+						</max>
+					</Rect2D>
+					<float name="SliceScale">1</float>
+					<UDim2 name="TileSize">
+						<XS>1</XS>
+						<XO>0</XO>
+						<YS>1</YS>
+						<YO>0</YO>
+					</UDim2>
+					<bool name="Active">false</bool>
+					<Vector2 name="AnchorPoint">
+						<X>0</X>
+						<Y>0</Y>
+					</Vector2>
+					<token name="AutomaticSize">0</token>
+					<Color3 name="BackgroundColor3">
+						<R>1</R>
+						<G>1</G>
+						<B>1</B>
+					</Color3>
+					<float name="BackgroundTransparency">0</float>
+					<Color3 name="BorderColor3">
+						<R>0.105882362</R>
+						<G>0.164705887</G>
+						<B>0.207843155</B>
+					</Color3>
+					<token name="BorderMode">0</token>
+					<int name="BorderSizePixel">1</int>
+					<bool name="ClipsDescendants">false</bool>
+					<bool name="Draggable">false</bool>
+					<token name="InputSink">0</token>
+					<bool name="Interactable">true</bool>
+					<int name="LayoutOrder">0</int>
+					<Ref name="NextSelectionDown">null</Ref>
+					<Ref name="NextSelectionLeft">null</Ref>
+					<Ref name="NextSelectionRight">null</Ref>
+					<Ref name="NextSelectionUp">null</Ref>
+					<UDim2 name="Position">
+						<XS>0</XS>
+						<XO>0</XO>
+						<YS>0</YS>
+						<YO>0</YO>
+					</UDim2>
+					<float name="Rotation">0</float>
+					<bool name="Selectable">false</bool>
+					<Ref name="SelectionImageObject">null</Ref>
+					<int name="SelectionOrder">0</int>
+					<UDim2 name="Size">
+						<XS>0</XS>
+						<XO>100</XO>
+						<YS>0</YS>
+						<YO>100</YO>
+					</UDim2>
+					<token name="SizeConstraint">0</token>
+					<bool name="Visible">true</bool>
+					<int name="ZIndex">1</int>
+					<bool name="AutoLocalize">true</bool>
+					<Ref name="RootLocalizationTable">null</Ref>
+					<token name="SelectionBehaviorDown">0</token>
+					<token name="SelectionBehaviorLeft">0</token>
+					<token name="SelectionBehaviorRight">0</token>
+					<token name="SelectionBehaviorUp">0</token>
+					<bool name="SelectionGroup">false</bool>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">ImageLabel</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">626f531afbc2158b0a508969000003cb</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="UICorner" referent="RBXb0a0626ae2c94c2fab0807236acfec00">
+				<Properties>
+					<UDim name="BottomLeftRadius">
+						<S>0</S>
+						<O>12</O>
+					</UDim>
+					<UDim name="BottomRightRadius">
+						<S>0</S>
+						<O>12</O>
+					</UDim>
+					<UDim name="TopLeftRadius">
+						<S>0</S>
+						<O>12</O>
+					</UDim>
+					<UDim name="TopRightRadius">
+						<S>0</S>
+						<O>12</O>
+					</UDim>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">UICorner</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">626f531afbc2158b0a508969000003cc</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="UIPadding" referent="RBX5c8f84896b764a99b4434fd28a5c661b">
+				<Properties>
+					<UDim name="PaddingBottom">
+						<S>0</S>
+						<O>8</O>
+					</UDim>
+					<UDim name="PaddingLeft">
+						<S>0</S>
+						<O>8</O>
+					</UDim>
+					<UDim name="PaddingRight">
+						<S>0</S>
+						<O>8</O>
+					</UDim>
+					<UDim name="PaddingTop">
+						<S>0</S>
+						<O>8</O>
+					</UDim>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">UIPadding</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">626f531afbc2158b0a508969000003cd</UniqueId>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="ChannelTabsConfiguration" referent="RBXe484f8537db04701b997c1f4545db2cd">
+			<Properties>
+				<Color3 name="BackgroundColor3">
+					<R>0.0980392173</R>
+					<G>0.105882354</G>
+					<B>0.113725491</B>
+				</Color3>
+				<double name="BackgroundTransparency">0</double>
+				<bool name="Enabled">false</bool>
+				<Font name="FontFace">
+					<Family><url>rbxasset://fonts/families/BuilderSans.json</url></Family>
+					<Weight>700</Weight>
+					<Style>Normal</Style>
+					<CachedFaceId><url>rbxasset://fonts/BuilderSans-Bold.otf</url></CachedFaceId>
+				</Font>
+				<Color3 name="HoverBackgroundColor3">
+					<R>0.490196079</R>
+					<G>0.490196079</G>
+					<B>0.490196079</B>
+				</Color3>
+				<Color3 name="SelectedTabTextColor3">
+					<R>1</R>
+					<G>1</G>
+					<B>1</B>
+				</Color3>
+				<Color3 name="TextColor3">
+					<R>0.686274529</R>
+					<G>0.686274529</G>
+					<B>0.686274529</B>
+				</Color3>
+				<int64 name="TextSize">18</int64>
+				<Color3 name="TextStrokeColor3">
+					<R>0</R>
+					<G>0</G>
+					<B>0</B>
+				</Color3>
+				<double name="TextStrokeTransparency">1</double>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">ChannelTabsConfiguration</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">626f531afbc2158b0a508969000003ce</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="PermissionsService" referent="RBX9eb77ff79e24485aa8ee8a92cf6c6472">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">PermissionsService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000359</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="PlayerEmulatorService" referent="RBX3f101780bea14de1b999d348709704bb">
+		<Properties>
+			<bool name="CustomPoliciesEnabled">false</bool>
+			<string name="EmulatedCountryCode"></string>
+			<string name="EmulatedGameLocale"></string>
+			<bool name="PlayerEmulationEnabled">false</bool>
+			<bool name="PseudolocalizationEnabled">false</bool>
+			<BinaryString name="SerializedEmulatedPolicyInfo"></BinaryString>
+			<int name="TextElongationFactor">0</int>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">PlayerEmulatorService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a5089690000035a</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="StudioData" referent="RBX3d9b375c3c6b4b0481d568cbbcf5a8ff">
+		<Properties>
+			<bool name="EnableScriptCollabByDefaultOnLoad">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">StudioData</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a5089690000035d</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="StarterPlayer" referent="RBX4f614644580a4f12923d206a283d0c52">
+		<Properties>
+			<bool name="AllowCustomAnimations">true</bool>
+			<bool name="AutoJumpEnabled">true</bool>
+			<token name="AvatarJointUpgrade_SerializedRollout">2</token>
+			<float name="CameraMaxZoomDistance">128</float>
+			<float name="CameraMinZoomDistance">0.5</float>
+			<token name="CameraMode">0</token>
+			<bool name="CharacterBreakJointsOnDeath">false</bool>
+			<float name="CharacterJumpHeight">7.19999981</float>
+			<float name="CharacterJumpPower">50</float>
+			<float name="CharacterMaxSlopeAngle">89</float>
+			<bool name="CharacterUseJumpPower">false</bool>
+			<float name="CharacterWalkSpeed">16</float>
+			<bool name="ClassicDeath">true</bool>
+			<bool name="CreateDefaultPlayerModule">true</bool>
+			<token name="DevCameraOcclusionMode">0</token>
+			<token name="DevComputerCameraMovementMode">0</token>
+			<token name="DevComputerMovementMode">0</token>
+			<token name="DevTouchCameraMovementMode">0</token>
+			<token name="DevTouchMovementMode">0</token>
+			<token name="EnableDynamicHeads">0</token>
+			<bool name="EnableMouseLockOption">true</bool>
+			<int64 name="GameSettingsAssetIDFace">0</int64>
+			<int64 name="GameSettingsAssetIDHead">0</int64>
+			<int64 name="GameSettingsAssetIDLeftArm">0</int64>
+			<int64 name="GameSettingsAssetIDLeftLeg">0</int64>
+			<int64 name="GameSettingsAssetIDPants">0</int64>
+			<int64 name="GameSettingsAssetIDRightArm">0</int64>
+			<int64 name="GameSettingsAssetIDRightLeg">0</int64>
+			<int64 name="GameSettingsAssetIDShirt">0</int64>
+			<int64 name="GameSettingsAssetIDTeeShirt">0</int64>
+			<int64 name="GameSettingsAssetIDTorso">0</int64>
+			<token name="GameSettingsAvatar">1</token>
+			<token name="GameSettingsR15Collision">0</token>
+			<NumberRange name="GameSettingsScaleRangeBodyType">0 1 </NumberRange>
+			<NumberRange name="GameSettingsScaleRangeHead">0.95 1 </NumberRange>
+			<NumberRange name="GameSettingsScaleRangeHeight">0.9 1.05 </NumberRange>
+			<NumberRange name="GameSettingsScaleRangeProportion">0 1 </NumberRange>
+			<NumberRange name="GameSettingsScaleRangeWidth">0.7 1 </NumberRange>
+			<float name="HealthDisplayDistance">100</float>
+			<bool name="LoadCharacterAppearance">true</bool>
+			<token name="LoadCharacterLayeredClothing">0</token>
+			<token name="LuaCharacterController">0</token>
+			<float name="NameDisplayDistance">100</float>
+			<int name="PlayerModuleStatus">0</int>
+			<bool name="UserEmotesEnabled">true</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">StarterPlayer</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a5089690000035f</UniqueId>
+		</Properties>
+		<Item class="StarterPlayerScripts" referent="RBX3e499a5dac99426fa5ce44ff91e07223">
+			<Properties>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">StarterPlayerScripts</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">626f531afbc2158b0a508969000003bf</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="StarterCharacterScripts" referent="RBX2029ce0da52b47a7bcc04124bcc7ebca">
+			<Properties>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">StarterCharacterScripts</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">626f531afbc2158b0a508969000003c0</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="StarterPack" referent="RBX7bdce5ecd383489ba0cd32d21d50b5df">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">StarterPack</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000360</UniqueId>
+		</Properties>
+		<Item class="Tool" referent="RBX6ddcab70bfa54310969231df66e3ad7a">
+			<Properties>
+				<bool name="CanBeDropped">true</bool>
+				<bool name="Enabled">true</bool>
+				<CoordinateFrame name="Grip">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="ManualActivationOnly">false</bool>
+				<bool name="RequiresHandle">true</bool>
+				<string name="ToolTip"></string>
+				<Content name="TextureId"><null></null></Content>
+				<token name="LevelOfDetail">0</token>
+				<CoordinateFrame name="ModelMeshCFrame">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<SharedString name="ModelMeshData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<Vector3 name="ModelMeshSize">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<token name="ModelStreamingMode">0</token>
+				<bool name="NeedsPivotMigration">false</bool>
+				<Ref name="PrimaryPart">null</Ref>
+				<float name="ScaleFactor">1</float>
+				<SharedString name="SlimHash">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<OptionalCoordinateFrame name="WorldPivotData"></OptionalCoordinateFrame>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">CureBlaster</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00000785</UniqueId>
+			</Properties>
+			<Item class="Part" referent="RBX34a6bd02802e441fb92663f65fe9a054">
+				<Properties>
+					<token name="shape">1</token>
+					<token name="formFactorRaw">1</token>
+					<bool name="Anchored">false</bool>
+					<bool name="AudioCanCollide">true</bool>
+					<float name="BackParamA">-0.5</float>
+					<float name="BackParamB">0.5</float>
+					<token name="BackSurface">0</token>
+					<token name="BackSurfaceInput">0</token>
+					<float name="BottomParamA">-0.5</float>
+					<float name="BottomParamB">0.5</float>
+					<token name="BottomSurface">4</token>
+					<token name="BottomSurfaceInput">0</token>
+					<CoordinateFrame name="CFrame">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+						<R00>1</R00>
+						<R01>0</R01>
+						<R02>0</R02>
+						<R10>0</R10>
+						<R11>1</R11>
+						<R12>0</R12>
+						<R20>0</R20>
+						<R21>0</R21>
+						<R22>1</R22>
+					</CoordinateFrame>
+					<bool name="CanCollide">false</bool>
+					<bool name="CanQuery">true</bool>
+					<bool name="CanTouch">true</bool>
+					<bool name="CastShadow">true</bool>
+					<string name="CollisionGroup">Default</string>
+					<int name="CollisionGroupId">0</int>
+					<Color3uint8 name="Color3uint8">4278215935</Color3uint8>
+					<PhysicalProperties name="CustomPhysicalProperties">
+						<CustomPhysics>false</CustomPhysics>
+					</PhysicalProperties>
+					<bool name="EnableFluidForces">true</bool>
+					<float name="FrontParamA">-0.5</float>
+					<float name="FrontParamB">0.5</float>
+					<token name="FrontSurface">0</token>
+					<token name="FrontSurfaceInput">0</token>
+					<float name="LeftParamA">-0.5</float>
+					<float name="LeftParamB">0.5</float>
+					<token name="LeftSurface">0</token>
+					<token name="LeftSurfaceInput">0</token>
+					<bool name="Locked">false</bool>
+					<bool name="Massless">false</bool>
+					<token name="Material">288</token>
+					<string name="MaterialVariantSerialized"></string>
+					<CoordinateFrame name="PivotOffset">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+						<R00>1</R00>
+						<R01>0</R01>
+						<R02>0</R02>
+						<R10>0</R10>
+						<R11>1</R11>
+						<R12>0</R12>
+						<R20>0</R20>
+						<R21>0</R21>
+						<R22>1</R22>
+					</CoordinateFrame>
+					<float name="Reflectance">0</float>
+					<float name="RightParamA">-0.5</float>
+					<float name="RightParamB">0.5</float>
+					<token name="RightSurface">0</token>
+					<token name="RightSurfaceInput">0</token>
+					<int name="RootPriority">0</int>
+					<Vector3 name="RotVelocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<float name="TopParamA">-0.5</float>
+					<float name="TopParamB">0.5</float>
+					<token name="TopSurface">3</token>
+					<token name="TopSurfaceInput">0</token>
+					<float name="Transparency">0</float>
+					<Vector3 name="Velocity">
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Vector3>
+					<Vector3 name="size">
+						<X>1</X>
+						<Y>1</Y>
+						<Z>3</Z>
+					</Vector3>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">Handle</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00000786</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="LocalScript" referent="RBX174cc4b84eb2444fbb33ab71eb6017b2">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[local tool = script.Parent
+local handle = tool:WaitForChild("Handle")
+local player = tool.Parent.Parent
+local mouse = player:GetMouse()
+local camera = workspace.CurrentCamera
+local damage = 25
+
+local debris = game:GetService("Debris")
+local damageEvent = game:GetService("ReplicatedStorage"):WaitForChild("Remotes"):WaitForChild("DamageZombie")
+
+local lastShotTime = 0
+local SHOT_COOLDOWN = 0.2
+
+local function createBullet(startPos, endPos)
+	local bullet = Instance.new("Part")
+	bullet.Name = "CureBullet"
+	bullet.Shape = Enum.PartType.Ball
+	bullet.Size = Vector3.new(0.3, 0.3, 0.3)
+	bullet.Color = Color3.fromRGB(0, 255, 255)
+	bullet.Material = Enum.Material.Neon
+	bullet.CanCollide = false
+	bullet.CanQuery = false
+	bullet.Position = startPos
+	bullet.Parent = workspace
+	
+	local direction = (endPos - startPos).Unit
+	local distance = (endPos - startPos).Magnitude
+	
+	for i = 0, 1, 0.1 do
+		bullet.Position = startPos + direction * (distance * i)
+		task.wait(0.02)
+	end
+	
+	debris:AddItem(bullet, 0)
+end
+
+local function createMuzzleFlash()
+	local flash = Instance.new("Part")
+	flash.Name = "MuzzleFlash"
+	flash.Shape = Enum.PartType.Ball
+	flash.Size = Vector3.new(0.6, 0.6, 0.6)
+	flash.Color = Color3.fromRGB(255, 200, 0)
+	flash.Material = Enum.Material.Neon
+	flash.CanCollide = false
+	flash.CanQuery = false
+	flash.Position = (handle.Position + handle.CFrame.LookVector * 3)
+	flash.Parent = workspace
+	debris:AddItem(flash, 0.1)
+end
+
+local function fireShot()
+	local now = tick()
+	if now - lastShotTime < SHOT_COOLDOWN then return end
+	lastShotTime = now
+	
+	local rayOrigin = camera.CFrame.Position
+	local rayDirection = (mouse.Hit.Position - rayOrigin).Unit * 300
+	
+	local raycastParams = RaycastParams.new()
+	raycastParams.FilterType = Enum.RaycastFilterType.Blacklist
+	raycastParams.FilterDescendantsInstances = {player.Character}
+	
+	local result = workspace:Raycast(rayOrigin, rayDirection, raycastParams)
+	
+	createMuzzleFlash()
+	
+	if result then
+		local hit = result.Instance
+		local zombieHit = nil
+		
+		local current = hit
+		while current do
+			if current.Parent == workspace.Zombies or current.Parent == workspace.Allies then
+				zombieHit = current
+				break
+			end
+			current = current.Parent
+		end
+		
+		if zombieHit and zombieHit.Parent == workspace.Zombies then
+			print("💥 HIT " .. zombieHit.Name .. " at " .. hit.Name)
+			damageEvent:FireServer(zombieHit, damage)
+			createBullet(handle.Position, result.Position)
+		else
+			createBullet(handle.Position, result.Position)
+		end
+	else
+		createBullet(handle.Position, rayOrigin + rayDirection)
+	end
+end
+
+tool.Activated:Connect(fireShot)
+
+print("✓ CureBlaster Ready")
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{acb78f9e-ebd9-448f-b877-a508804a1515}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">CureBlasterScript</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00002485</UniqueId>
+				</Properties>
+			</Item>
+		</Item>
+	</Item>
+	<Item class="StarterGui" referent="RBXff9aa3be85f94242871bb32ed2aeb204">
+		<Properties>
+			<token name="ClipsDescendantsSupportsRotation">0</token>
+			<bool name="ResetPlayerGuiOnSpawn">true</bool>
+			<token name="RtlTextSupport">0</token>
+			<token name="ScreenOrientation">4</token>
+			<bool name="ShowDevelopmentGui">true</bool>
+			<Ref name="StudioDefaultStyleSheet">null</Ref>
+			<Ref name="StudioInsertWidgetLayerCollectorAutoLinkStyleSheet">null</Ref>
+			<token name="VirtualCursorMode">0</token>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">StarterGui</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000361</UniqueId>
+		</Properties>
+		<Item class="ScreenGui" referent="RBX42ac5daaa2834be79e441bbbb7a48542">
+			<Properties>
+				<bool name="ClipToDeviceSafeArea">true</bool>
+				<int name="DisplayOrder">0</int>
+				<token name="SafeAreaCompatibility">1</token>
+				<token name="ScreenInsets">2</token>
+				<bool name="Enabled">true</bool>
+				<bool name="ResetOnSpawn">false</bool>
+				<token name="ZIndexBehavior">0</token>
+				<bool name="AutoLocalize">true</bool>
+				<Ref name="RootLocalizationTable">null</Ref>
+				<token name="SelectionBehaviorDown">0</token>
+				<token name="SelectionBehaviorLeft">0</token>
+				<token name="SelectionBehaviorRight">0</token>
+				<token name="SelectionBehaviorUp">0</token>
+				<bool name="SelectionGroup">false</bool>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">ShopUI</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00001470</UniqueId>
+			</Properties>
+			<Item class="TextButton" referent="RBXeacc52b92da943daabc379ca4c8e4e7e">
+				<Properties>
+					<Font name="FontFace">
+						<Family><url>rbxasset://fonts/families/GothamSSm.json</url></Family>
+						<Weight>700</Weight>
+						<Style>Normal</Style>
+						<CachedFaceId><url>rbxasset://fonts/Montserrat-Bold.ttf</url></CachedFaceId>
+					</Font>
+					<float name="LineHeight">1</float>
+					<string name="LocalizationMatchIdentifier"></string>
+					<string name="LocalizationMatchedSourceText"></string>
+					<int name="MaxVisibleGraphemes">-1</int>
+					<string name="OpenTypeFeatures"></string>
+					<bool name="RichText">false</bool>
+					<string name="Text">SHOP</string>
+					<Color3 name="TextColor3">
+						<R>1</R>
+						<G>1</G>
+						<B>0</B>
+					</Color3>
+					<token name="TextDirection">0</token>
+					<bool name="TextScaled">false</bool>
+					<float name="TextSize">18</float>
+					<Color3 name="TextStrokeColor3">
+						<R>0</R>
+						<G>0</G>
+						<B>0</B>
+					</Color3>
+					<float name="TextStrokeTransparency">1</float>
+					<float name="TextTransparency">0</float>
+					<token name="TextTruncate">0</token>
+					<bool name="TextWrapped">false</bool>
+					<token name="TextXAlignment">2</token>
+					<token name="TextYAlignment">1</token>
+					<bool name="AutoButtonColor">true</bool>
+					<Ref name="HoverHapticEffect">null</Ref>
+					<bool name="Modal">false</bool>
+					<Ref name="PressHapticEffect">null</Ref>
+					<bool name="Selected">false</bool>
+					<token name="Style">0</token>
+					<bool name="Active">true</bool>
+					<Vector2 name="AnchorPoint">
+						<X>0</X>
+						<Y>0</Y>
+					</Vector2>
+					<token name="AutomaticSize">0</token>
+					<Color3 name="BackgroundColor3">
+						<R>0.196078435</R>
+						<G>0.196078435</G>
+						<B>0.196078435</B>
+					</Color3>
+					<float name="BackgroundTransparency">0</float>
+					<Color3 name="BorderColor3">
+						<R>0.105882354</R>
+						<G>0.164705887</G>
+						<B>0.20784314</B>
+					</Color3>
+					<token name="BorderMode">0</token>
+					<int name="BorderSizePixel">1</int>
+					<bool name="ClipsDescendants">false</bool>
+					<bool name="Draggable">false</bool>
+					<token name="InputSink">0</token>
+					<bool name="Interactable">true</bool>
+					<int name="LayoutOrder">0</int>
+					<Ref name="NextSelectionDown">null</Ref>
+					<Ref name="NextSelectionLeft">null</Ref>
+					<Ref name="NextSelectionRight">null</Ref>
+					<Ref name="NextSelectionUp">null</Ref>
+					<UDim2 name="Position">
+						<XS>0</XS>
+						<XO>10</XO>
+						<YS>0</YS>
+						<YO>230</YO>
+					</UDim2>
+					<float name="Rotation">0</float>
+					<bool name="Selectable">true</bool>
+					<Ref name="SelectionImageObject">null</Ref>
+					<int name="SelectionOrder">0</int>
+					<UDim2 name="Size">
+						<XS>0</XS>
+						<XO>100</XO>
+						<YS>0</YS>
+						<YO>40</YO>
+					</UDim2>
+					<token name="SizeConstraint">0</token>
+					<bool name="Visible">true</bool>
+					<int name="ZIndex">1</int>
+					<bool name="AutoLocalize">true</bool>
+					<Ref name="RootLocalizationTable">null</Ref>
+					<token name="SelectionBehaviorDown">0</token>
+					<token name="SelectionBehaviorLeft">0</token>
+					<token name="SelectionBehaviorRight">0</token>
+					<token name="SelectionBehaviorUp">0</token>
+					<bool name="SelectionGroup">false</bool>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">ShopToggle</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00001471</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Frame" referent="RBXdb604c23ffa3458dac4a6f6c3b1d6cd9">
+				<Properties>
+					<token name="Style">0</token>
+					<bool name="Active">false</bool>
+					<Vector2 name="AnchorPoint">
+						<X>0</X>
+						<Y>0</Y>
+					</Vector2>
+					<token name="AutomaticSize">0</token>
+					<Color3 name="BackgroundColor3">
+						<R>0.117647059</R>
+						<G>0.117647059</G>
+						<B>0.117647059</B>
+					</Color3>
+					<float name="BackgroundTransparency">0</float>
+					<Color3 name="BorderColor3">
+						<R>0.105882354</R>
+						<G>0.164705887</G>
+						<B>0.20784314</B>
+					</Color3>
+					<token name="BorderMode">0</token>
+					<int name="BorderSizePixel">0</int>
+					<bool name="ClipsDescendants">false</bool>
+					<bool name="Draggable">false</bool>
+					<token name="InputSink">0</token>
+					<bool name="Interactable">true</bool>
+					<int name="LayoutOrder">0</int>
+					<Ref name="NextSelectionDown">null</Ref>
+					<Ref name="NextSelectionLeft">null</Ref>
+					<Ref name="NextSelectionRight">null</Ref>
+					<Ref name="NextSelectionUp">null</Ref>
+					<UDim2 name="Position">
+						<XS>0.5</XS>
+						<XO>-200</XO>
+						<YS>0.5</YS>
+						<YO>-250</YO>
+					</UDim2>
+					<float name="Rotation">0</float>
+					<bool name="Selectable">false</bool>
+					<Ref name="SelectionImageObject">null</Ref>
+					<int name="SelectionOrder">0</int>
+					<UDim2 name="Size">
+						<XS>0</XS>
+						<XO>400</XO>
+						<YS>0</YS>
+						<YO>500</YO>
+					</UDim2>
+					<token name="SizeConstraint">0</token>
+					<bool name="Visible">false</bool>
+					<int name="ZIndex">1</int>
+					<bool name="AutoLocalize">true</bool>
+					<Ref name="RootLocalizationTable">null</Ref>
+					<token name="SelectionBehaviorDown">0</token>
+					<token name="SelectionBehaviorLeft">0</token>
+					<token name="SelectionBehaviorRight">0</token>
+					<token name="SelectionBehaviorUp">0</token>
+					<bool name="SelectionGroup">false</bool>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">ShopPanel</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00001472</UniqueId>
+				</Properties>
+				<Item class="TextLabel" referent="RBX9c79be832731474ab233593eb3237034">
+					<Properties>
+						<Font name="FontFace">
+							<Family><url>rbxasset://fonts/families/GothamSSm.json</url></Family>
+							<Weight>700</Weight>
+							<Style>Normal</Style>
+							<CachedFaceId><url>rbxasset://fonts/Montserrat-Bold.ttf</url></CachedFaceId>
+						</Font>
+						<float name="LineHeight">1</float>
+						<string name="LocalizationMatchIdentifier"></string>
+						<string name="LocalizationMatchedSourceText"></string>
+						<int name="MaxVisibleGraphemes">-1</int>
+						<string name="OpenTypeFeatures"></string>
+						<bool name="RichText">false</bool>
+						<string name="Text">WEAPONS SHOP</string>
+						<Color3 name="TextColor3">
+							<R>1</R>
+							<G>1</G>
+							<B>0</B>
+						</Color3>
+						<token name="TextDirection">0</token>
+						<bool name="TextScaled">false</bool>
+						<float name="TextSize">24</float>
+						<Color3 name="TextStrokeColor3">
+							<R>0</R>
+							<G>0</G>
+							<B>0</B>
+						</Color3>
+						<float name="TextStrokeTransparency">1</float>
+						<float name="TextTransparency">0</float>
+						<token name="TextTruncate">0</token>
+						<bool name="TextWrapped">false</bool>
+						<token name="TextXAlignment">2</token>
+						<token name="TextYAlignment">1</token>
+						<bool name="Active">false</bool>
+						<Vector2 name="AnchorPoint">
+							<X>0</X>
+							<Y>0</Y>
+						</Vector2>
+						<token name="AutomaticSize">0</token>
+						<Color3 name="BackgroundColor3">
+							<R>0.196078435</R>
+							<G>0.196078435</G>
+							<B>0.196078435</B>
+						</Color3>
+						<float name="BackgroundTransparency">0</float>
+						<Color3 name="BorderColor3">
+							<R>0.105882354</R>
+							<G>0.164705887</G>
+							<B>0.20784314</B>
+						</Color3>
+						<token name="BorderMode">0</token>
+						<int name="BorderSizePixel">1</int>
+						<bool name="ClipsDescendants">false</bool>
+						<bool name="Draggable">false</bool>
+						<token name="InputSink">0</token>
+						<bool name="Interactable">true</bool>
+						<int name="LayoutOrder">0</int>
+						<Ref name="NextSelectionDown">null</Ref>
+						<Ref name="NextSelectionLeft">null</Ref>
+						<Ref name="NextSelectionRight">null</Ref>
+						<Ref name="NextSelectionUp">null</Ref>
+						<UDim2 name="Position">
+							<XS>0</XS>
+							<XO>0</XO>
+							<YS>0</YS>
+							<YO>0</YO>
+						</UDim2>
+						<float name="Rotation">0</float>
+						<bool name="Selectable">false</bool>
+						<Ref name="SelectionImageObject">null</Ref>
+						<int name="SelectionOrder">0</int>
+						<UDim2 name="Size">
+							<XS>1</XS>
+							<XO>0</XO>
+							<YS>0</YS>
+							<YO>50</YO>
+						</UDim2>
+						<token name="SizeConstraint">0</token>
+						<bool name="Visible">true</bool>
+						<int name="ZIndex">1</int>
+						<bool name="AutoLocalize">true</bool>
+						<Ref name="RootLocalizationTable">null</Ref>
+						<token name="SelectionBehaviorDown">0</token>
+						<token name="SelectionBehaviorLeft">0</token>
+						<token name="SelectionBehaviorRight">0</token>
+						<token name="SelectionBehaviorUp">0</token>
+						<bool name="SelectionGroup">false</bool>
+						<BinaryString name="AttributesSerialize"></BinaryString>
+						<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+						<bool name="DefinesCapabilities">false</bool>
+						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+						<string name="Name">Title</string>
+						<int64 name="SourceAssetId">-1</int64>
+						<BinaryString name="Tags"></BinaryString>
+						<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00001473</UniqueId>
+					</Properties>
+				</Item>
+				<Item class="TextButton" referent="RBXb9e6eef8761241dbb8bb3b951423a210">
+					<Properties>
+						<Font name="FontFace">
+							<Family><url>rbxasset://fonts/families/GothamSSm.json</url></Family>
+							<Weight>700</Weight>
+							<Style>Normal</Style>
+							<CachedFaceId><url>rbxasset://fonts/Montserrat-Bold.ttf</url></CachedFaceId>
+						</Font>
+						<float name="LineHeight">1</float>
+						<string name="LocalizationMatchIdentifier"></string>
+						<string name="LocalizationMatchedSourceText"></string>
+						<int name="MaxVisibleGraphemes">-1</int>
+						<string name="OpenTypeFeatures"></string>
+						<bool name="RichText">false</bool>
+						<string name="Text">X</string>
+						<Color3 name="TextColor3">
+							<R>1</R>
+							<G>1</G>
+							<B>1</B>
+						</Color3>
+						<token name="TextDirection">0</token>
+						<bool name="TextScaled">false</bool>
+						<float name="TextSize">20</float>
+						<Color3 name="TextStrokeColor3">
+							<R>0</R>
+							<G>0</G>
+							<B>0</B>
+						</Color3>
+						<float name="TextStrokeTransparency">1</float>
+						<float name="TextTransparency">0</float>
+						<token name="TextTruncate">0</token>
+						<bool name="TextWrapped">false</bool>
+						<token name="TextXAlignment">2</token>
+						<token name="TextYAlignment">1</token>
+						<bool name="AutoButtonColor">true</bool>
+						<Ref name="HoverHapticEffect">null</Ref>
+						<bool name="Modal">false</bool>
+						<Ref name="PressHapticEffect">null</Ref>
+						<bool name="Selected">false</bool>
+						<token name="Style">0</token>
+						<bool name="Active">true</bool>
+						<Vector2 name="AnchorPoint">
+							<X>0</X>
+							<Y>0</Y>
+						</Vector2>
+						<token name="AutomaticSize">0</token>
+						<Color3 name="BackgroundColor3">
+							<R>1</R>
+							<G>0</G>
+							<B>0</B>
+						</Color3>
+						<float name="BackgroundTransparency">0</float>
+						<Color3 name="BorderColor3">
+							<R>0.105882354</R>
+							<G>0.164705887</G>
+							<B>0.20784314</B>
+						</Color3>
+						<token name="BorderMode">0</token>
+						<int name="BorderSizePixel">1</int>
+						<bool name="ClipsDescendants">false</bool>
+						<bool name="Draggable">false</bool>
+						<token name="InputSink">0</token>
+						<bool name="Interactable">true</bool>
+						<int name="LayoutOrder">0</int>
+						<Ref name="NextSelectionDown">null</Ref>
+						<Ref name="NextSelectionLeft">null</Ref>
+						<Ref name="NextSelectionRight">null</Ref>
+						<Ref name="NextSelectionUp">null</Ref>
+						<UDim2 name="Position">
+							<XS>1</XS>
+							<XO>-50</XO>
+							<YS>0</YS>
+							<YO>5</YO>
+						</UDim2>
+						<float name="Rotation">0</float>
+						<bool name="Selectable">true</bool>
+						<Ref name="SelectionImageObject">null</Ref>
+						<int name="SelectionOrder">0</int>
+						<UDim2 name="Size">
+							<XS>0</XS>
+							<XO>40</XO>
+							<YS>0</YS>
+							<YO>40</YO>
+						</UDim2>
+						<token name="SizeConstraint">0</token>
+						<bool name="Visible">true</bool>
+						<int name="ZIndex">1</int>
+						<bool name="AutoLocalize">true</bool>
+						<Ref name="RootLocalizationTable">null</Ref>
+						<token name="SelectionBehaviorDown">0</token>
+						<token name="SelectionBehaviorLeft">0</token>
+						<token name="SelectionBehaviorRight">0</token>
+						<token name="SelectionBehaviorUp">0</token>
+						<bool name="SelectionGroup">false</bool>
+						<BinaryString name="AttributesSerialize"></BinaryString>
+						<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+						<bool name="DefinesCapabilities">false</bool>
+						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+						<string name="Name">CloseButton</string>
+						<int64 name="SourceAssetId">-1</int64>
+						<BinaryString name="Tags"></BinaryString>
+						<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00001474</UniqueId>
+					</Properties>
+				</Item>
+				<Item class="ScrollingFrame" referent="RBX7080b26e9e4b402b8890b9d06ec595ff">
+					<Properties>
+						<token name="AutomaticCanvasSize">0</token>
+						<Content name="BottomImage"><url>rbxasset://textures/ui/Scroll/scroll-bottom.png</url></Content>
+						<Vector2 name="CanvasPosition">
+							<X>0</X>
+							<Y>0</Y>
+						</Vector2>
+						<UDim2 name="CanvasSize">
+							<XS>0</XS>
+							<XO>0</XO>
+							<YS>0</YS>
+							<YO>400</YO>
+						</UDim2>
+						<token name="ElasticBehavior">0</token>
+						<token name="HorizontalScrollBarInset">0</token>
+						<Content name="MidImage"><url>rbxasset://textures/ui/Scroll/scroll-middle.png</url></Content>
+						<Color3 name="ScrollBarImageColor3">
+							<R>1</R>
+							<G>1</G>
+							<B>1</B>
+						</Color3>
+						<float name="ScrollBarImageTransparency">0</float>
+						<int name="ScrollBarThickness">10</int>
+						<token name="ScrollingDirection">4</token>
+						<bool name="ScrollingEnabled">true</bool>
+						<Content name="TopImage"><url>rbxasset://textures/ui/Scroll/scroll-top.png</url></Content>
+						<token name="VerticalScrollBarInset">0</token>
+						<token name="VerticalScrollBarPosition">0</token>
+						<bool name="Active">false</bool>
+						<Vector2 name="AnchorPoint">
+							<X>0</X>
+							<Y>0</Y>
+						</Vector2>
+						<token name="AutomaticSize">0</token>
+						<Color3 name="BackgroundColor3">
+							<R>0.0784313753</R>
+							<G>0.0784313753</G>
+							<B>0.0784313753</B>
+						</Color3>
+						<float name="BackgroundTransparency">0</float>
+						<Color3 name="BorderColor3">
+							<R>0.105882354</R>
+							<G>0.164705887</G>
+							<B>0.20784314</B>
+						</Color3>
+						<token name="BorderMode">0</token>
+						<int name="BorderSizePixel">0</int>
+						<bool name="ClipsDescendants">true</bool>
+						<bool name="Draggable">false</bool>
+						<token name="InputSink">0</token>
+						<bool name="Interactable">true</bool>
+						<int name="LayoutOrder">0</int>
+						<Ref name="NextSelectionDown">null</Ref>
+						<Ref name="NextSelectionLeft">null</Ref>
+						<Ref name="NextSelectionRight">null</Ref>
+						<Ref name="NextSelectionUp">null</Ref>
+						<UDim2 name="Position">
+							<XS>0</XS>
+							<XO>0</XO>
+							<YS>0</YS>
+							<YO>50</YO>
+						</UDim2>
+						<float name="Rotation">0</float>
+						<bool name="Selectable">true</bool>
+						<Ref name="SelectionImageObject">null</Ref>
+						<int name="SelectionOrder">0</int>
+						<UDim2 name="Size">
+							<XS>1</XS>
+							<XO>0</XO>
+							<YS>1</YS>
+							<YO>-100</YO>
+						</UDim2>
+						<token name="SizeConstraint">0</token>
+						<bool name="Visible">true</bool>
+						<int name="ZIndex">1</int>
+						<bool name="AutoLocalize">true</bool>
+						<Ref name="RootLocalizationTable">null</Ref>
+						<token name="SelectionBehaviorDown">0</token>
+						<token name="SelectionBehaviorLeft">0</token>
+						<token name="SelectionBehaviorRight">0</token>
+						<token name="SelectionBehaviorUp">0</token>
+						<bool name="SelectionGroup">true</bool>
+						<BinaryString name="AttributesSerialize"></BinaryString>
+						<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+						<bool name="DefinesCapabilities">false</bool>
+						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+						<string name="Name">WeaponsList</string>
+						<int64 name="SourceAssetId">-1</int64>
+						<BinaryString name="Tags"></BinaryString>
+						<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00001475</UniqueId>
+					</Properties>
+				</Item>
+			</Item>
+		</Item>
+		<Item class="ScreenGui" referent="RBXddc8b67c68fa4daba7f20afc0e6220bf">
+			<Properties>
+				<bool name="ClipToDeviceSafeArea">true</bool>
+				<int name="DisplayOrder">0</int>
+				<token name="SafeAreaCompatibility">1</token>
+				<token name="ScreenInsets">2</token>
+				<bool name="Enabled">true</bool>
+				<bool name="ResetOnSpawn">false</bool>
+				<token name="ZIndexBehavior">0</token>
+				<bool name="AutoLocalize">true</bool>
+				<Ref name="RootLocalizationTable">null</Ref>
+				<token name="SelectionBehaviorDown">0</token>
+				<token name="SelectionBehaviorLeft">0</token>
+				<token name="SelectionBehaviorRight">0</token>
+				<token name="SelectionBehaviorUp">0</token>
+				<bool name="SelectionGroup">false</bool>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">StatsUI</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">11c2ccf9454919480a5098bc0000169f</UniqueId>
+			</Properties>
+			<Item class="LocalScript" referent="RBX77ec0a47c49e40b8b43133de93bd287e">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+local playerGui = player:WaitForChild("PlayerGui")
+local statsUI = playerGui:WaitForChild("StatsUI")
+
+task.wait(0.2)
+
+local coinsLabel = Instance.new("TextLabel")
+coinsLabel.Name = "CoinsLabel"
+coinsLabel.Size = UDim2.new(0, 180, 0, 50)
+coinsLabel.Position = UDim2.new(0, 10, 0, 65)
+coinsLabel.BackgroundColor3 = Color3.fromRGB(50, 50, 50)
+coinsLabel.TextColor3 = Color3.fromRGB(255, 255, 0)
+coinsLabel.TextSize = 18
+coinsLabel.Font = Enum.Font.GothamBold
+coinsLabel.BorderSizePixel = 2
+coinsLabel.BorderColor3 = Color3.fromRGB(100, 100, 0)
+coinsLabel.Text = "Coins: 0"
+coinsLabel.Parent = statsUI
+
+local savedLabel = Instance.new("TextLabel")
+savedLabel.Name = "SavedLabel"
+savedLabel.Size = UDim2.new(0, 180, 0, 50)
+savedLabel.Position = UDim2.new(0, 10, 0, 120)
+savedLabel.BackgroundColor3 = Color3.fromRGB(50, 50, 50)
+savedLabel.TextColor3 = Color3.fromRGB(0, 255, 0)
+savedLabel.TextSize = 18
+savedLabel.Font = Enum.Font.GothamBold
+savedLabel.BorderSizePixel = 2
+savedLabel.BorderColor3 = Color3.fromRGB(0, 100, 0)
+savedLabel.Text = "Saved: 0"
+savedLabel.Parent = statsUI
+
+local leaderstats = player:WaitForChild("leaderstats")
+local coins = leaderstats:WaitForChild("Coins")
+local populationSaved = leaderstats:WaitForChild("PopulationSaved")
+
+local function updateCoins()
+	coinsLabel.Text = "Coins: " .. coins.Value
+end
+
+local function updateSaved()
+	savedLabel.Text = "Saved: " .. populationSaved.Value
+end
+
+coins.Changed:Connect(updateCoins)
+populationSaved.Changed:Connect(updateSaved)
+
+updateCoins()
+updateSaved()
+
+print("✓ StatsUIScript initialized and listening to leaderstats")
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{629f765c-17d1-4af2-b409-2b755011ccc2}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">StatsScript</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00001f11</UniqueId>
+				</Properties>
+			</Item>
+		</Item>
+	</Item>
+	<Item class="LocalizationService" referent="RBX7244500ad09046cea9607681377612a5">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">LocalizationService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000363</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TeleportService" referent="RBX0f0ddbc4b39344eab6efae65defaa787">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Teleport Service</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000367</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="PhysicsService" referent="RBXbc6f7ff17e5a4b3d9f55d4581a1b9552">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">PhysicsService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000369</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="InsertService" referent="RBX2017f3ab2ba8464f8c10b11804f07f94">
+		<Properties>
+			<bool name="AllowInsertFreeModels">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">InsertService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a5089690000036c</UniqueId>
+		</Properties>
+		<Item class="StringValue" referent="RBXf47b9b3cea224f508f0daf98fb3bc656">
+			<Properties>
+				<string name="Value">{78f4fbb3-a6d9-457c-a031-8df1842fdf8e}</string>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">InsertionHash</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">626f531afbc2158b0a508969000003c1</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="GamePassService" referent="RBXf0f93ef1d38341cdbc1134657b80ebad">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">GamePassService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a5089690000036d</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Debris" referent="RBX81737f5ff31e4269b3b19b85b7b36e74">
+		<Properties>
+			<int name="MaxItems">1000</int>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Debris</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a5089690000036e</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="CookiesService" referent="RBX0c8bb15dca534e95ad3d7a1fb20dad39">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">CookiesService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a5089690000036f</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Selection" referent="RBX7013a911ea3f48659ca87d48e4dd3e05">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Selection</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000370</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VRService" referent="RBXfb136b4055d14f46989b52d48f64d4d2">
+		<Properties>
+			<token name="AutomaticScaling">0</token>
+			<bool name="AvatarGestures">false</bool>
+			<token name="ControllerModels">1</token>
+			<bool name="FadeOutViewOnCollision">true</bool>
+			<token name="LaserPointer">1</token>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VRService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000374</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ContextActionService" referent="RBXc3b42481b11a45a586b5f3645b8b81be">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ContextActionService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000375</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ScriptService" referent="RBX2b306923bfcf440391b064a6d1b7e77a">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Instance</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000376</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="AssetService" referent="RBX7931a4f9043f4865bc6acb22643b6595">
+		<Properties>
+			<bool name="AllowInsertFreeAssets">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">AssetService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000377</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TouchInputService" referent="RBXc403fe1312cb45568bf78b58e592e444">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TouchInputService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000379</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="AvatarSettings" referent="RBXfad114c3db804913a1024151eb70fcbe">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">AvatarSettings</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a5089690000037f</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Packages" referent="RBX64552fe7732f4f1f910ea366d71ba205">
+		<Properties>
+			<bool name="IsDehydrated">false</bool>
+			<int name="ShellPackagesCount">0</int>
+			<int name="SkippedInstancesCount">0</int>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Packages</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000383</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="GuidRegistryService" referent="RBX2536c99c6a6243ceabf4a1bb973dcada">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">GuidRegistryService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a50896900000384</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="LuaWebService" referent="RBX29b0e3d8e63242eea0455009a8b0fc84">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">LuaWebService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a5089690000038b</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ProcessInstancePhysicsService" referent="RBX52979bca639849c989fa5a28a69a7619">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ProcessInstancePhysicsService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a5089690000038c</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ReplicatedStorage" referent="RBX3e41f8e6db2343ff81f8e236075a9fd0">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ReplicatedStorage</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a5089690000038d</UniqueId>
+		</Properties>
+		<Item class="Folder" referent="RBXf1d3f752823c40b599cd2a0ec90eb9dd">
+			<Properties>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Remotes</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00000774</UniqueId>
+			</Properties>
+			<Item class="RemoteEvent" referent="RBX7f5c6cd7f27a445fa2af94a99e8e0d7c">
+				<Properties>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">CureZombie</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc0000077a</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="RemoteEvent" referent="RBX3763f73203fc41328f319c42eb984459">
+				<Properties>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">DamageZombie</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00004c8c</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="RemoteEvent" referent="RBXfcc0d3ae9b8d4c0ba5f2ad85015cac72">
+				<Properties>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">UpdateStats</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00006e7f</UniqueId>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Folder" referent="RBXc064804fae2c463bb37bda2ce7b469fe">
+			<Properties>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Modules</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00000775</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="ServerScriptService" referent="RBX7b878a4e40734ee4889f79b01527f93c">
+		<Properties>
+			<bool name="LoadStringEnabled">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ServerScriptService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a5089690000038e</UniqueId>
+		</Properties>
+		<Item class="Folder" referent="RBXca03fc8509824885b8366228efd1076c">
+			<Properties>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Systems</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00000776</UniqueId>
+			</Properties>
+			<Item class="Script" referent="RBX1b6f84ce5d794cb0b9e81b2a68ea8d94">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[-- PlayerStatsSystem
+-- Manages player statistics: Coins and PopulationSaved
+-- Location: ServerScriptService/Systems/PlayerStatsSystem
+
+local Players = game:GetService("Players")
+
+local function initializePlayerStats(player)
+	local leaderstats = Instance.new("Folder")
+	leaderstats.Name = "leaderstats"
+	leaderstats.Parent = player
+
+	local coins = Instance.new("IntValue")
+	coins.Name = "Coins"
+	coins.Value = 0
+	coins.Parent = leaderstats
+
+	local populationSaved = Instance.new("IntValue")
+	populationSaved.Name = "PopulationSaved"
+	populationSaved.Value = 0
+	populationSaved.Parent = leaderstats
+
+	print("✓ Stats initialized for player: " .. player.Name)
+end
+
+local function onPlayerAdded(player)
+	initializePlayerStats(player)
+end
+
+local function onPlayerRemoving(player)
+	local leaderstats = player:FindFirstChild("leaderstats")
+	if leaderstats then
+		leaderstats:Destroy()
+	end
+end
+
+-- Initialize for existing players
+for _, player in pairs(Players:GetPlayers()) do
+	onPlayerAdded(player)
+end
+
+Players.PlayerAdded:Connect(onPlayerAdded)
+Players.PlayerRemoving:Connect(onPlayerRemoving)
+
+print("✓ PlayerStatsSystem loaded")
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{b1089b11-40a0-46ef-84eb-d78257b6bc7d}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">PlayerStatsSystem</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc0000077b</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Script" referent="RBX174fa50e8ccb401ca2b955cc4c503c65">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[-- WaveSystem
+-- Manages game waves, difficulty, and progression
+-- Location: ServerScriptService/Systems/WaveSystem
+
+local Players = game:GetService("Players")
+local Workspace = game:GetService("Workspace")
+local RunService = game:GetService("RunService")
+
+local zombiesFolder = Workspace:WaitForChild("Zombies")
+local spawnsFolder = Workspace:WaitForChild("ZombieSpawns")
+local alliesFolder = Workspace:WaitForChild("Allies")
+
+-- Wave configuration
+local currentWave = 0
+local waveActive = false
+local zombiesInWave = 0
+local zombiesDefeated = 0
+
+-- Wave progression
+local WAVE_CONFIG = {
+	{wave = 1, zombieCount = 3, normalZombies = 3, bossZombies = 0, timeBetweenSpawns = 2},
+	{wave = 2, zombieCount = 5, normalZombies = 5, bossZombies = 0, timeBetweenSpawns = 1.5},
+	{wave = 3, zombieCount = 7, normalZombies = 6, bossZombies = 1, timeBetweenSpawns = 1.5},
+	{wave = 4, zombieCount = 10, normalZombies = 9, bossZombies = 1, timeBetweenSpawns = 1},
+	{wave = 5, zombieCount = 12, normalZombies = 10, bossZombies = 2, timeBetweenSpawns = 1},
+	{wave = 6, zombieCount = 15, normalZombies = 12, bossZombies = 3, timeBetweenSpawns = 0.8},
+}
+
+-- Create a value to track wave for UI
+local waveValue = Instance.new("IntValue")
+waveValue.Name = "CurrentWave"
+waveValue.Value = 0
+waveValue.Parent = Workspace
+
+local defeatedValue = Instance.new("IntValue")
+defeatedValue.Name = "ZombiesDefeated"
+defeatedValue.Value = 0
+defeatedValue.Parent = Workspace
+
+local function createNormalZombie(spawnPoint)
+	local zombie = Instance.new("Model")
+	zombie.Name = "Zombie"
+	zombie.Parent = zombiesFolder
+
+	local head = Instance.new("Part")
+	head.Name = "Head"
+	head.Shape = Enum.PartType.Ball
+	head.Size = Vector3.new(4, 4, 4)
+	head.Color = Color3.fromRGB(200, 0, 0)
+	head.CanCollide = true
+	head.CFrame = spawnPoint.CFrame + Vector3.new(0, 6, 0)
+	head.Parent = zombie
+
+	local body = Instance.new("Part")
+	body.Name = "Body"
+	body.Shape = Enum.PartType.Block
+	body.Size = Vector3.new(3, 5, 3)
+	body.Color = Color3.fromRGB(0, 150, 0)
+	body.CanCollide = true
+	body.CFrame = spawnPoint.CFrame + Vector3.new(0, 1.5, 0)
+	body.Parent = zombie
+
+	local humanoid = Instance.new("Humanoid")
+	humanoid.Parent = zombie
+	humanoid.MaxHealth = 100
+	humanoid.Health = 100
+
+	local infection = Instance.new("IntValue")
+	infection.Name = "Infection"
+	infection.Value = 100
+	infection.Parent = zombie
+
+	local zombieType = Instance.new("StringValue")
+	zombieType.Name = "ZombieType"
+	zombieType.Value = "Normal"
+	zombieType.Parent = zombie
+
+	-- Add invisible hitbox for easier aiming
+	local hitbox = Instance.new("Part")
+	hitbox.Name = "Hitbox"
+	hitbox.Shape = Enum.PartType.Ball
+	hitbox.Size = Vector3.new(6, 6, 6)
+	hitbox.Transparency = 1
+	hitbox.CanCollide = false
+	hitbox.CFrame = spawnPoint.CFrame + Vector3.new(0, 4, 0)
+	hitbox.Parent = zombie
+
+	return zombie
+end
+
+local function createBossZombie(spawnPoint)
+	local zombie = Instance.new("Model")
+	zombie.Name = "BossZombie"
+	zombie.Parent = zombiesFolder
+
+	local head = Instance.new("Part")
+	head.Name = "Head"
+	head.Shape = Enum.PartType.Ball
+	head.Size = Vector3.new(6, 6, 6)
+	head.Color = Color3.fromRGB(255, 100, 0) -- Orange boss color
+	head.CanCollide = true
+	head.CFrame = spawnPoint.CFrame + Vector3.new(0, 8, 0)
+	head.Parent = zombie
+
+	local body = Instance.new("Part")
+	body.Name = "Body"
+	body.Shape = Enum.PartType.Block
+	body.Size = Vector3.new(5, 8, 5)
+	body.Color = Color3.fromRGB(100, 100, 0)
+	body.CanCollide = true
+	body.CFrame = spawnPoint.CFrame + Vector3.new(0, 2, 0)
+	body.Parent = zombie
+
+	local humanoid = Instance.new("Humanoid")
+	humanoid.Parent = zombie
+	humanoid.MaxHealth = 200
+	humanoid.Health = 200
+
+	local infection = Instance.new("IntValue")
+	infection.Name = "Infection"
+	infection.Value = 200 -- Boss has more infection
+	infection.Parent = zombie
+
+	local zombieType = Instance.new("StringValue")
+	zombieType.Name = "ZombieType"
+	zombieType.Value = "Boss"
+	zombieType.Parent = zombie
+
+	-- Add invisible hitbox for easier aiming
+	local hitbox = Instance.new("Part")
+	hitbox.Name = "Hitbox"
+	hitbox.Shape = Enum.PartType.Ball
+	hitbox.Size = Vector3.new(8, 8, 8)
+	hitbox.Transparency = 1
+	hitbox.CanCollide = false
+	hitbox.CFrame = spawnPoint.CFrame + Vector3.new(0, 5, 0)
+	hitbox.Parent = zombie
+
+	return zombie
+end
+
+local function getClosestPlayer(zombiePosition)
+	local closestPlayer = nil
+	local closestDistance = 100
+
+	for _, player in pairs(Players:GetPlayers()) do
+		if player.Character and player.Character:FindFirstChild("HumanoidRootPart") then
+			local playerPos = player.Character.HumanoidRootPart.Position
+			local distance = (zombiePosition - playerPos).Magnitude
+
+			if distance < closestDistance then
+				closestDistance = distance
+				closestPlayer = player
+			end
+		end
+	end
+
+	return closestPlayer
+end
+
+local function updateZombieAI(zombie)
+	local head = zombie:FindFirstChild("Head")
+	local humanoid = zombie:FindFirstChild("Humanoid")
+
+	if not head or not humanoid or humanoid.Health <= 0 then
+		return false
+	end
+
+	-- Stop AI if zombie is cured
+	local isCured = zombie:FindFirstChild("IsCured")
+	if isCured and isCured.Value then
+		return true -- Keep zombie alive but don't chase
+	end
+
+	local closestPlayer = getClosestPlayer(head.Position)
+
+	if closestPlayer and closestPlayer.Character then
+		local targetPos = closestPlayer.Character:FindFirstChild("HumanoidRootPart")
+		if targetPos then
+			local direction = (targetPos.Position - head.Position).Unit
+			local newCFrame = head.CFrame + direction * 16 * 0.016
+			head.CFrame = newCFrame
+		end
+	end
+
+	return true
+end
+
+local function startWave(waveNumber)
+	if waveNumber > #WAVE_CONFIG then
+		waveNumber = #WAVE_CONFIG -- Cap at highest wave
+	end
+
+	currentWave = waveNumber
+	waveValue.Value = currentWave
+	zombiesInWave = WAVE_CONFIG[waveNumber].zombieCount
+	zombiesDefeated = 0
+	waveActive = true
+
+	print("========================================")
+	print("✓ WAVE " .. currentWave .. " STARTED!")
+	print("Zombies to defeat: " .. zombiesInWave)
+	print("========================================")
+
+	local normalZombieCount = WAVE_CONFIG[waveNumber].normalZombies
+	local bossZombieCount = WAVE_CONFIG[waveNumber].bossZombies
+	local timeBetweenSpawns = WAVE_CONFIG[waveNumber].timeBetweenSpawns
+
+	local spawns = spawnsFolder:GetChildren()
+	if #spawns == 0 then return end
+
+	local lastSpawnTime = 0
+	local spawnedCount = 0
+
+	local spawnConnection
+	spawnConnection = RunService.Heartbeat:Connect(function()
+		if not waveActive then
+			spawnConnection:Disconnect()
+			return
+		end
+
+		local currentTime = tick()
+		if currentTime - lastSpawnTime >= timeBetweenSpawns and spawnedCount < zombiesInWave then
+			local randomSpawn = spawns[math.random(1, #spawns)]
+
+			if spawnedCount < normalZombieCount then
+				createNormalZombie(randomSpawn)
+			else
+				createBossZombie(randomSpawn)
+			end
+
+			spawnedCount = spawnedCount + 1
+			lastSpawnTime = currentTime
+		end
+
+		if spawnedCount >= zombiesInWave then
+			spawnConnection:Disconnect()
+		end
+	end)
+end
+
+local function completeWave()
+	waveActive = false
+	print("✓ Wave " .. currentWave .. " COMPLETED!")
+	wait(3)
+	startWave(currentWave + 1)
+end
+
+-- Monitor zombie defeats through cleanup
+local function onZombieDestroyed()
+	if waveActive then
+		zombiesDefeated = zombiesDefeated + 1
+		defeatedValue.Value = defeatedValue.Value + 1
+		
+		if zombiesDefeated >= zombiesInWave then
+			completeWave()
+		end
+	end
+end
+
+-- Listen to zombie folder changes
+zombiesFolder.ChildRemoved:Connect(function(child)
+	if waveActive then
+		zombiesDefeated = zombiesDefeated + 1
+	end
+end)
+
+-- Main AI update loop
+RunService.Heartbeat:Connect(function()
+	for _, zombie in pairs(zombiesFolder:GetChildren()) do
+		if zombie:IsA("Model") then
+			updateZombieAI(zombie)
+		end
+	end
+end)
+
+-- Start the first wave when ready
+wait(1)
+startWave(1)
+
+print("✓ WaveSystem loaded")
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{ab78f423-746c-4187-ad42-a39f9a516561}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">WaveSystem</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00001468</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Script" referent="RBX083fd71c03c34edb9730224a588fbf4b">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[-- WeaponSystem
+-- Manages different weapon types and their properties
+-- Location: ServerScriptService/Systems/WeaponSystem
+
+local WEAPON_CONFIGS = {
+	CureBlaster = {
+		name = "Cure Blaster",
+		damage = 10,
+		range = 100,
+		fireRate = 0.3,
+		cost = 0,
+		description = "Starting weapon",
+		color = Color3.fromRGB(0, 100, 255),
+	},
+	CureLaser = {
+		name = "Cure Laser",
+		damage = 15,
+		range = 150,
+		fireRate = 0.2,
+		cost = 100,
+		description = "Fast and precise",
+		color = Color3.fromRGB(255, 200, 0),
+	},
+	CureBlast = {
+		name = "Cure Blast",
+		damage = 25,
+		range = 80,
+		fireRate = 0.5,
+		cost = 200,
+		description = "Area damage",
+		color = Color3.fromRGB(0, 200, 255),
+	},
+	CureGrenade = {
+		name = "Cure Grenade",
+		damage = 30,
+		range = 60,
+		fireRate = 1.0,
+		cost = 300,
+		description = "Delayed explosion",
+		color = Color3.fromRGB(200, 0, 200),
+	},
+}
+
+-- Store weapon configs globally
+local weaponConfigs = Instance.new("Folder")
+weaponConfigs.Name = "WeaponConfigs"
+weaponConfigs.Parent = game.ReplicatedStorage
+
+for weaponName, config in pairs(WEAPON_CONFIGS) do
+	local configValue = Instance.new("StringValue")
+	configValue.Name = weaponName
+	configValue.Value = game:GetService("HttpService"):JSONEncode(config)
+	configValue.Parent = weaponConfigs
+end
+
+print("✓ WeaponSystem loaded with " .. #WEAPON_CONFIGS .. " weapons")
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{dccc11e0-91f3-4b89-8516-9e529d658215}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">WeaponSystem</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc0000146a</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Script" referent="RBX16f718b405d04801b1b68cb295eeec39">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[local Workspace = game:GetService("Workspace")
+local zombiesFolder = Workspace:WaitForChild("Zombies")
+local alliesFolder = Workspace:WaitForChild("Allies")
+local players = game:GetService("Players")
+
+local function onZombieCreated(zombie)
+	local infection = zombie:FindFirstChild("Infection")
+	if not infection then return end
+
+	local isCured = Instance.new("BoolValue")
+	isCured.Name = "IsCured"
+	isCured.Value = false
+	isCured.Parent = zombie
+
+	local ownerUserId = Instance.new("IntValue")
+	ownerUserId.Name = "OwnerUserId"
+	ownerUserId.Value = 0
+	ownerUserId.Parent = zombie
+
+	infection.Changed:Connect(function()
+		if infection.Value <= 0 and not isCured.Value then
+			isCured.Value = true
+			
+			-- Find which player cured this zombie and set ownership
+			for _, player in pairs(players:GetPlayers()) do
+				ownerUserId.Value = player.UserId
+				break
+			end
+			
+			local humanoidRootPart = zombie:FindFirstChild("HumanoidRootPart") or zombie:FindFirstChild("Torso")
+			if humanoidRootPart then
+				humanoidRootPart.Color = Color3.fromRGB(0, 100, 255)
+				humanoidRootPart.Material = Enum.Material.Neon
+			end
+			
+			for _, part in pairs(zombie:GetDescendants()) do
+				if part:IsA("BasePart") then
+					part.Color = Color3.fromRGB(0, 100, 255)
+					part.Material = Enum.Material.Neon
+				end
+			end
+			
+			zombie.Parent = alliesFolder
+			
+			for _, player in pairs(players:GetPlayers()) do
+				local leaderstats = player:FindFirstChild("leaderstats")
+				if leaderstats then
+					local coins = leaderstats:FindFirstChild("Coins")
+					local populationSaved = leaderstats:FindFirstChild("PopulationSaved")
+					
+					if coins then coins.Value = coins.Value + 100 end
+					if populationSaved then populationSaved.Value = populationSaved.Value + 1 end
+				end
+			end
+			
+			print("✓ Zombie CURED! +100 Coins, +1 PopulationSaved")
+		end
+	end)
+end
+
+zombiesFolder.ChildAdded:Connect(function(child)
+	if child:IsA("Model") then
+		task.wait(0.1)
+		onZombieCreated(child)
+	end
+end)
+
+for _, zombie in pairs(zombiesFolder:GetChildren()) do
+	if zombie:IsA("Model") then
+		onZombieCreated(zombie)
+	end
+end
+
+print("✓ CureSystem loaded")
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{09e1ebb4-081b-4dbf-9e96-ea3aa4958b1c}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">CureSystem</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc0000146c</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Script" referent="RBX43f270effac84e148d5db1293c1300e8">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[-- ShopSystem
+-- Manages weapon purchases and upgrades
+-- Location: ServerScriptService/Systems/ShopSystem
+
+local Players = game:GetService("Players")
+
+local function initializePlayerShop(player)
+	local playerData = Instance.new("Folder")
+	playerData.Name = "ShopData"
+	playerData.Parent = player
+
+	local ownedWeapons = Instance.new("Folder")
+	ownedWeapons.Name = "OwnedWeapons"
+	ownedWeapons.Parent = playerData
+
+	-- Start with basic weapon
+	local basicWeapon = Instance.new("StringValue")
+	basicWeapon.Name = "CureBlaster"
+	basicWeapon.Value = "true"
+	basicWeapon.Parent = ownedWeapons
+
+	local currentWeapon = Instance.new("StringValue")
+	currentWeapon.Name = "CurrentWeapon"
+	currentWeapon.Value = "CureBlaster"
+	currentWeapon.Parent = playerData
+
+	print("✓ Shop data initialized for " .. player.Name)
+end
+
+Players.PlayerAdded:Connect(function(player)
+	wait(0.5) -- Wait for stats to be created
+	initializePlayerShop(player)
+end)
+
+print("✓ ShopSystem loaded")
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{33b16862-6821-4c2d-988b-28b0a5ed94c9}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">ShopSystem</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc0000146e</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Script" referent="RBX24bd2f8477834eb2b49da36ba621e17a">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[-- LeaderboardSystem
+-- Tracks player scores and stats
+-- Location: ServerScriptService/Systems/LeaderboardSystem
+
+local Players = game:GetService("Players")
+
+local leaderboard = Instance.new("Folder")
+leaderboard.Name = "Leaderboard"
+leaderboard.Parent = game.ServerStorage
+
+local function updateLeaderboard(player)
+	local stats = player:FindFirstChild("Stats")
+	if not stats then return end
+
+	local coins = stats:FindFirstChild("Coins")
+	local population = stats:FindFirstChild("PopulationSaved")
+	
+	if not coins or not population then return end
+
+	-- Calculate score
+	local score = coins.Value + (population.Value * 10)
+
+	-- Find or create player entry
+	local playerEntry = leaderboard:FindFirstChild(player.Name)
+	if not playerEntry then
+		playerEntry = Instance.new("Folder")
+		playerEntry.Name = player.Name
+		playerEntry.Parent = leaderboard
+	end
+
+	local scoreValue = playerEntry:FindFirstChild("Score")
+	if not scoreValue then
+		scoreValue = Instance.new("IntValue")
+		scoreValue.Name = "Score"
+		scoreValue.Parent = playerEntry
+	end
+	scoreValue.Value = score
+
+	local coinsValue = playerEntry:FindFirstChild("Coins")
+	if not coinsValue then
+		coinsValue = Instance.new("IntValue")
+		coinsValue.Name = "Coins"
+		coinsValue.Parent = playerEntry
+	end
+	coinsValue.Value = coins.Value
+
+	local populationValue = playerEntry:FindFirstChild("Population")
+	if not populationValue then
+		populationValue = Instance.new("IntValue")
+		populationValue.Name = "Population"
+		populationValue.Parent = playerEntry
+	end
+	populationValue.Value = population.Value
+end
+
+Players.PlayerAdded:Connect(function(player)
+	wait(1)
+	local stats = player:FindFirstChild("Stats")
+	if stats then
+		local coins = stats:FindFirstChild("Coins")
+		local population = stats:FindFirstChild("PopulationSaved")
+		
+		if coins then
+			coins.Changed:Connect(function()
+				updateLeaderboard(player)
+			end)
+		end
+		
+		if population then
+			population.Changed:Connect(function()
+				updateLeaderboard(player)
+			end)
+		end
+	end
+end)
+
+print("✓ LeaderboardSystem loaded")
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{78b08dce-9226-4e26-82e0-d4a2405a5e45}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">LeaderboardSystem</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00001476</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Script" referent="RBXeb3d7c9da7964c6d83431260e411e44f">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[-- SoundSystem
+-- Manages game sounds and music
+-- Location: ServerScriptService/Systems/SoundSystem
+
+-- Create sound folder in ReplicatedStorage
+local soundFolder = Instance.new("Folder")
+soundFolder.Name = "Sounds"
+soundFolder.Parent = game.ReplicatedStorage
+
+-- Sound configurations (IDs would be real Roblox asset IDs in production)
+local SOUND_CONFIGS = {
+	CureBlast = {
+		id = "rbxassetid://12221967", -- Placeholder
+		volume = 0.5,
+		pitch = 1.0,
+	},
+	CureSuccess = {
+		id = "rbxassetid://12221967",
+		volume = 0.7,
+		pitch = 1.2,
+	},
+	ZombieHit = {
+		id = "rbxassetid://12221967",
+		volume = 0.4,
+		pitch = 0.8,
+	},
+	WaveStart = {
+		id = "rbxassetid://12221967",
+		volume = 0.8,
+		pitch = 1.0,
+	},
+	BGM = {
+		id = "rbxassetid://12221967",
+		volume = 0.3,
+		pitch = 1.0,
+		looped = true,
+	},
+}
+
+for soundName, config in pairs(SOUND_CONFIGS) do
+	local soundValue = Instance.new("StringValue")
+	soundValue.Name = soundName
+	soundValue.Value = game:GetService("HttpService"):JSONEncode(config)
+	soundValue.Parent = soundFolder
+end
+
+print("✓ SoundSystem loaded with " .. #SOUND_CONFIGS .. " sound effects")
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{c9b8429b-4d1b-48bd-bf20-24fad5ece839}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">SoundSystem</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00001478</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Script" referent="RBX9602797f24fa4d6594de093b8a4d3ef1">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[-- EffectsSystem - Simple visual feedback
+-- Location: ServerScriptService/Systems/EffectsSystem
+
+local Workspace = game:GetService("Workspace")
+
+local function createCureEffect(position)
+	local effect = Instance.new("Model")
+	effect.Name = "CureEffect"
+	effect.Parent = Workspace
+
+	for i = 1, 8 do
+		local particle = Instance.new("Part")
+		particle.Name = "Particle"
+		particle.Shape = Enum.PartType.Ball
+		particle.Size = Vector3.new(0.6, 0.6, 0.6)
+		particle.Color = Color3.fromRGB(0, 200, 255)
+		particle.CanCollide = false
+		particle.CFrame = CFrame.new(position)
+		particle.Parent = effect
+
+		local direction = (particle.Position - position).Unit
+		task.spawn(function()
+			for t = 1, 0, -0.1 do
+				if particle.Parent then
+					particle.Position = particle.Position + direction * 1
+					particle.Transparency = 1 - t
+				end
+				task.wait(0.05)
+			end
+			if particle.Parent then particle:Destroy() end
+		end)
+	end
+
+	game:GetService("Debris"):AddItem(effect, 2)
+end
+
+print("✓ EffectsSystem loaded")
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{bd641f2f-1492-458c-bdb2-c1aca6723b1b}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">EffectsSystem</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc0000147a</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Script" referent="RBXc8c06f0b3a214b6083fcddb36c5bc498">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[-- AllySystem
+-- Manages cured zombies following players
+-- Location: ServerScriptService/Systems/AllySystem
+
+local Players = game:GetService("Players")
+local Workspace = game:GetService("Workspace")
+local RunService = game:GetService("RunService")
+
+local alliesFolder = Workspace:WaitForChild("Allies")
+local MAX_ALLIES_PER_PLAYER = 3
+
+-- Track player allies
+local playerAllies = {}
+
+local function initializePlayerAllies(player)
+	if not playerAllies[player.UserId] then
+		playerAllies[player.UserId] = {}
+	end
+end
+
+local function addAllyToPlayer(player, zombie)
+	initializePlayerAllies(player)
+	local allies = playerAllies[player.UserId]
+	
+	-- Check if already in list
+	for _, ally in ipairs(allies) do
+		if ally == zombie then
+			return -- Already following
+		end
+	end
+	
+	-- Add to allies list
+	table.insert(allies, zombie)
+	
+	-- If over limit, remove oldest ally
+	if #allies > MAX_ALLIES_PER_PLAYER then
+		local oldestAlly = table.remove(allies, 1)
+		print("✓ Ally limit reached for " .. player.Name .. ", oldest ally stopped following")
+		
+		-- Mark overflow ally to stop following
+		local isFollowing = oldestAlly:FindFirstChild("IsFollowing")
+		if isFollowing then
+			isFollowing.Value = false
+		else
+			local followValue = Instance.new("BoolValue")
+			followValue.Name = "IsFollowing"
+			followValue.Value = false
+			followValue.Parent = oldestAlly
+		end
+	end
+end
+
+local function makeAllyFollow(zombie, player)
+	-- Add IsFollowing flag
+	local isFollowing = Instance.new("BoolValue")
+	isFollowing.Name = "IsFollowing"
+	isFollowing.Value = true
+	isFollowing.Parent = zombie
+	
+	-- Register with player
+	addAllyToPlayer(player, zombie)
+	print("✓ Ally is now following " .. player.Name .. " (Total: " .. #playerAllies[player.UserId] .. "/3)")
+end
+
+-- Watch for new allies
+alliesFolder.ChildAdded:Connect(function(zombie)
+	if zombie:IsA("Model") then
+		task.wait(0.1)
+		local owner = zombie:FindFirstChild("Owner")
+		if owner and owner.Value then
+			makeAllyFollow(zombie, owner.Value)
+		end
+	end
+end)
+
+-- Update ally following positions
+RunService.Heartbeat:Connect(function()
+	for _, zombie in pairs(alliesFolder:GetChildren()) do
+		if zombie:IsA("Model") then
+			local head = zombie:FindFirstChild("Head")
+			local owner = zombie:FindFirstChild("Owner")
+			local isFollowing = zombie:FindFirstChild("IsFollowing")
+			
+			if head and owner and owner.Value and isFollowing and isFollowing.Value then
+				local player = owner.Value
+				if player.Character and player.Character:FindFirstChild("HumanoidRootPart") then
+					-- Follow player at distance of 5 studs
+					local targetPos = player.Character.HumanoidRootPart.Position
+					local direction = (targetPos - head.Position).Unit
+					local followDistance = 5
+					local targetDistance = targetPos - direction * followDistance
+					
+					local distanceToTarget = (head.Position - targetPos).Magnitude
+					if distanceToTarget > followDistance + 1 then
+						local moveDirection = (targetDistance - head.Position).Unit
+						head.CFrame = head.CFrame + moveDirection * 12 * 0.016
+					end
+				end
+			end
+		end
+	end
+end)
+
+print("✓ AllySystem loaded")
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{4f74271d-fb64-43a1-abd9-21b04d829275}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">AllySystem</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00001ac9</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Script" referent="RBXeb9ca8ca48a641619b099ee061b9256b">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[local Workspace = game:GetService("Workspace")
+local zombiesFolder = Workspace:WaitForChild("Zombies")
+
+local ZOMBIE_DAMAGE = 10
+local ZOMBIE_COOLDOWN = 1.5
+local BOSS_DAMAGE = 25
+local BOSS_COOLDOWN = 2
+
+local lastDamageTime = {}
+
+local function onPlayerTouched(player, zombie)
+	if not zombie:FindFirstChild("Humanoid") then return end
+	
+	local isCured = zombie:FindFirstChild("IsCured")
+	if isCured and isCured.Value then
+		return -- Don't damage from cured allies
+	end
+	
+	local key = player.UserId .. ":" .. zombie:GetFullName()
+	local now = tick()
+	
+	if lastDamageTime[key] and (now - lastDamageTime[key]) < ZOMBIE_COOLDOWN then
+		return
+	end
+	
+	lastDamageTime[key] = now
+	
+	local humanoid = player.Character:FindFirstChild("Humanoid")
+	if humanoid then
+		humanoid:TakeDamage(ZOMBIE_DAMAGE)
+		print("⚠ Zombie damaged " .. player.Name .. " for " .. ZOMBIE_DAMAGE .. " HP (Health: " .. humanoid.Health .. ")")
+	end
+end
+
+local function setupZombie(zombie)
+	local humanoidRootPart = zombie:FindFirstChild("HumanoidRootPart")
+	if not humanoidRootPart then return end
+	
+	humanoidRootPart.Touched:Connect(function(hit)
+		if hit.Parent:FindFirstChild("Humanoid") and not hit.Parent:FindFirstChild("leaderstats") then
+			return
+		end
+		
+		local player = game:GetService("Players"):FindFirstChild(hit.Parent.Name)
+		if player then
+			onPlayerTouched(player, zombie)
+		end
+	end)
+end
+
+zombiesFolder.ChildAdded:Connect(function(child)
+	if child:IsA("Model") then
+		task.wait(0.1)
+		setupZombie(child)
+	end
+end)
+
+for _, zombie in pairs(zombiesFolder:GetChildren()) do
+	if zombie:IsA("Model") then
+		setupZombie(zombie)
+	end
+end
+
+print("✓ DamageSystem loaded")
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{800005fa-1043-433d-9d73-508aeefa1dea}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">DamageSystem</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00001ceb</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Script" referent="RBX9c60c45229194eea8880c820a38a1104">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[local Workspace = game:GetService("Workspace")
+local zombiesFolder = Workspace:WaitForChild("Zombies")
+local alliesFolder = Workspace:WaitForChild("Allies")
+
+local function createHealthBar(zombie)
+	local head = zombie:FindFirstChild("Head")
+	if not head then return end
+
+	local infection = zombie:FindFirstChild("Infection")
+	if not infection then return end
+
+	local zombieType = zombie:FindFirstChild("ZombieType")
+	local isBoss = zombieType and zombieType.Value == "Boss"
+	local maxInfection = isBoss and 200 or 100
+
+	local billboardGui = Instance.new("BillboardGui")
+	billboardGui.Name = "HealthBar"
+	billboardGui.Size = UDim2.new(8, 0, 2, 0)
+	billboardGui.MaxDistance = 300
+	billboardGui.StudsOffset = Vector3.new(0, 3, 0)
+	billboardGui.Parent = head
+
+	local bgBar = Instance.new("Frame")
+	bgBar.Name = "Background"
+	bgBar.Size = UDim2.new(1, 0, 0.5, 0)
+	bgBar.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+	bgBar.BorderSizePixel = 2
+	bgBar.BorderColor3 = Color3.fromRGB(0, 0, 0)
+	bgBar.Parent = billboardGui
+
+	local healthBar = Instance.new("Frame")
+	healthBar.Name = "Bar"
+	healthBar.Size = UDim2.new(1, 0, 1, 0)
+	healthBar.BackgroundColor3 = Color3.fromRGB(200, 0, 0)
+	healthBar.BorderSizePixel = 0
+	healthBar.Parent = bgBar
+
+	local textLabel = Instance.new("TextLabel")
+	textLabel.Name = "Text"
+	textLabel.Size = UDim2.new(1, 0, 0.5, 0)
+	textLabel.Position = UDim2.new(0, 0, 0.5, 0)
+	textLabel.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+	textLabel.BorderSizePixel = 0
+	textLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+	textLabel.TextSize = 24
+	textLabel.Font = Enum.Font.GothamBold
+	textLabel.Text = "Infection: " .. infection.Value .. "/" .. maxInfection
+	textLabel.Parent = billboardGui
+
+	local function updateBar()
+		local current = infection.Value
+		local percent = current / maxInfection
+		local isCured = zombie:FindFirstChild("IsCured")
+
+		healthBar.Size = UDim2.new(percent, 0, 1, 0)
+
+		local r, g, b
+		if isCured and isCured.Value then
+			r, g, b = 0, 100, 255
+		elseif percent > 0.66 then
+			r, g, b = 255, 100, 0
+		elseif percent > 0.33 then
+			r, g, b = 255, 200, 0
+		else
+			r, g, b = 0, 200, 100
+		end
+		healthBar.BackgroundColor3 = Color3.fromRGB(r, g, b)
+
+		textLabel.Text = "Infection: " .. current .. "/" .. maxInfection
+
+		if current <= 0 then
+			billboardGui.Enabled = false
+		end
+	end
+
+	infection.Changed:Connect(updateBar)
+	updateBar()
+end
+
+local function createAllyLabel(ally)
+	local head = ally:FindFirstChild("Head")
+	if not head then return end
+	
+	local existingLabel = head:FindFirstChild("AllyLabel")
+	if existingLabel then return end
+
+	local billboardGui = Instance.new("BillboardGui")
+	billboardGui.Name = "AllyLabel"
+	billboardGui.Size = UDim2.new(4, 0, 1, 0)
+	billboardGui.MaxDistance = 200
+	billboardGui.StudsOffset = Vector3.new(0, 4, 0)
+	billboardGui.Parent = head
+
+	local textLabel = Instance.new("TextLabel")
+	textLabel.Name = "Text"
+	textLabel.Size = UDim2.new(1, 0, 1, 0)
+	textLabel.BackgroundColor3 = Color3.fromRGB(0, 100, 255)
+	textLabel.BorderSizePixel = 0
+	textLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+	textLabel.TextSize = 18
+	textLabel.Font = Enum.Font.GothamBold
+	textLabel.Text = "ALLY"
+	textLabel.Parent = billboardGui
+end
+
+local function onZombieCreated(zombie)
+	local head = zombie:FindFirstChild("Head")
+	if not head then return end
+
+	local infection = zombie:FindFirstChild("Infection")
+	if not infection then return end
+
+	createHealthBar(zombie)
+	
+	local isCured = zombie:FindFirstChild("IsCured")
+	if isCured then
+		isCured.Changed:Connect(function()
+			if isCured.Value then
+				createAllyLabel(zombie)
+			end
+		end)
+	end
+end
+
+zombiesFolder.ChildAdded:Connect(function(child)
+	if child:IsA("Model") then
+		task.wait(0.1)
+		onZombieCreated(child)
+	end
+end)
+
+alliesFolder.ChildAdded:Connect(function(child)
+	if child:IsA("Model") then
+		task.wait(0.1)
+		createAllyLabel(child)
+	end
+end)
+
+for _, zombie in pairs(zombiesFolder:GetChildren()) do
+	if zombie:IsA("Model") then
+		onZombieCreated(zombie)
+	end
+end
+
+for _, ally in pairs(alliesFolder:GetChildren()) do
+	if ally:IsA("Model") then
+		createAllyLabel(ally)
+	end
+end
+
+print("✓ HealthBarSystem loaded")
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{2025752a-a5a1-4c48-8bc9-6d2fae18fa34}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">HealthBarSystem</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00002483</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Script" referent="RBXaebbb46b0aae4731a2bc32de9a9225e6">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[local remotes = game:GetService("ReplicatedStorage"):WaitForChild("Remotes")
+local damageEvent = remotes:WaitForChild("DamageZombie")
+
+damageEvent.OnServerEvent:Connect(function(player, zombie, damage)
+	if zombie and zombie.Parent == workspace.Zombies then
+		local infection = zombie:FindFirstChild("Infection")
+		if infection then
+			infection.Value = math.max(0, infection.Value - damage)
+		end
+	end
+end)
+
+print("✓ DamageHandler Ready")
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{809c8f9f-fdf7-4d71-b17a-18f19196c7e6}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">DamageHandler</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00004c8d</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Script" referent="RBX335265fbac2e4cd892cd09aa00e80050">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[local Workspace = game:GetService("Workspace")
+local alliesFolder = Workspace:WaitForChild("Allies")
+local zombiesFolder = Workspace:WaitForChild("Zombies")
+local RunService = game:GetService("RunService")
+
+local function getClosestEnemy(blueZombie)
+	local bluePos = blueZombie:FindFirstChild("HumanoidRootPart") or blueZombie:FindFirstChild("Torso")
+	if not bluePos then return nil end
+	
+	local closest = nil
+	local closestDist = math.huge
+	
+	for _, zombie in pairs(zombiesFolder:GetChildren()) do
+		local isCured = zombie:FindFirstChild("IsCured")
+		if not isCured or not isCured.Value then
+			local redPos = zombie:FindFirstChild("HumanoidRootPart") or zombie:FindFirstChild("Torso")
+			if redPos then
+				local dist = (redPos.Position - bluePos.Position).Magnitude
+				if dist < closestDist then
+					closestDist = dist
+					closest = zombie
+				end
+			end
+		end
+	end
+	
+	return closest
+end
+
+alliesFolder.ChildAdded:Connect(function(blueZombie)
+	if blueZombie:IsA("Model") then
+		task.wait(0.1)
+		
+		RunService.Heartbeat:Connect(function()
+			if not blueZombie.Parent then return end
+			
+			local humanoid = blueZombie:FindFirstChild("Humanoid")
+			local humanoidRootPart = blueZombie:FindFirstChild("HumanoidRootPart") or blueZombie:FindFirstChild("Torso")
+			
+			if not humanoid or not humanoidRootPart then return end
+			
+			local enemy = getClosestEnemy(blueZombie)
+			if enemy then
+				local enemyPos = enemy:FindFirstChild("HumanoidRootPart") or enemy:FindFirstChild("Torso")
+				if enemyPos then
+					local dist = (enemyPos.Position - humanoidRootPart.Position).Magnitude
+					
+					if dist > 5 then
+						humanoid:MoveTo(enemyPos.Position)
+					else
+						local enemyHumanoid = enemy:FindFirstChild("Humanoid")
+						if enemyHumanoid then
+							enemyHumanoid:TakeDamage(5)
+							print("⚔ BLUE " .. blueZombie.Name .. " attacked RED " .. enemy.Name)
+						end
+					end
+				end
+			end
+		end)
+	end
+end)
+
+print("✓ AllyAI loaded")
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{66819270-d890-4da5-90c5-d80fa3ced1ee}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">AllyAI</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00005b57</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Script" referent="RBX8b8477a2071943988d77f95872ef7a87">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[local Workspace = game:GetService("Workspace")
+local Players = game:GetService("Players")
+local alliesFolder = Workspace:WaitForChild("Allies")
+
+local MAX_ALLIES_PER_PLAYER = 3
+local FOLLOW_DISTANCE = 5
+local playerAllies = {} -- { userId = {allyModel1, allyModel2, ...} }
+
+local function getPlayerById(userId)
+	for _, player in pairs(Players:GetPlayers()) do
+		if player.UserId == userId then
+			return player
+		end
+	end
+	return nil
+end
+
+local function setupAllyFollowing(ally)
+	local ownerUserId = ally:FindFirstChild("OwnerUserId")
+	if not ownerUserId or ownerUserId.Value == 0 then
+		return
+	end
+	
+	local owner = getPlayerById(ownerUserId.Value)
+	if not owner or not owner.Character then
+		return
+	end
+	
+	-- Initialize player allies list
+	if not playerAllies[ownerUserId.Value] then
+		playerAllies[ownerUserId.Value] = {}
+	end
+	
+	-- Add to player's ally list
+	table.insert(playerAllies[ownerUserId.Value], ally)
+	
+	-- Check if we exceed max allies
+	if #playerAllies[ownerUserId.Value] > MAX_ALLIES_PER_PLAYER then
+		local oldestAlly = table.remove(playerAllies[ownerUserId.Value], 1)
+		print("✓ Ally limit reached, oldest ally now idles: " .. oldestAlly.Name)
+		return
+	end
+	
+	-- Start following behavior
+	local humanoid = ally:FindFirstChild("Humanoid")
+	local humanoidRootPart = ally:FindFirstChild("HumanoidRootPart")
+	
+	if not humanoid or not humanoidRootPart then
+		return
+	end
+	
+	-- Follow loop
+	local followConnection
+	followConnection = game:GetService("RunService").Heartbeat:Connect(function()
+		if not ally.Parent or ally.Parent ~= alliesFolder then
+			followConnection:Disconnect()
+			return
+		end
+		
+		if not owner or not owner.Character or not owner.Character:FindFirstChild("HumanoidRootPart") then
+			followConnection:Disconnect()
+			return
+		end
+		
+		-- Check if this ally is still in the active list
+		local stillActive = false
+		for _, activeAlly in pairs(playerAllies[ownerUserId.Value] or {}) do
+			if activeAlly == ally then
+				stillActive = true
+				break
+			end
+		end
+		
+		if not stillActive then
+			followConnection:Disconnect()
+			return
+		end
+		
+		local ownerPos = owner.Character.HumanoidRootPart.Position
+		local allyPos = humanoidRootPart.Position
+		local distance = (allyPos - ownerPos).Magnitude
+		
+		-- Only move if more than FOLLOW_DISTANCE away
+		if distance > FOLLOW_DISTANCE then
+			local direction = (ownerPos - allyPos).Unit
+			local targetPos = ownerPos - direction * FOLLOW_DISTANCE
+			humanoid:MoveTo(targetPos)
+		end
+	end)
+end
+
+alliesFolder.ChildAdded:Connect(function(child)
+	if child:IsA("Model") then
+		-- Wait for OwnerUserId to be set
+		local ownerUserId = child:WaitForChild("OwnerUserId", 2)
+		if ownerUserId then
+			setupAllyFollowing(child)
+		else
+			print("✗ OwnerUserId not set for ally: " .. child.Name)
+		end
+	end
+end)
+
+-- Initialize existing allies
+for _, ally in pairs(alliesFolder:GetChildren()) do
+	if ally:IsA("Model") then
+		setupAllyFollowing(ally)
+	end
+end
+
+print("✓ AllyFollowSystem loaded")
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{73302fc3-e6dc-414d-9140-335be8a18dfd}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">AllyFollowSystem</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<BinaryString name="Tags"></BinaryString>
+					<UniqueId name="UniqueId">11c2ccf9454919480a5098bc00007d4b</UniqueId>
+				</Properties>
+			</Item>
+		</Item>
+	</Item>
+	<Item class="ServerStorage" referent="RBXe72e5bfe16ea415d973ca48f046cdaf1">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ServerStorage</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a5089690000038f</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ServiceVisibilityService" referent="RBXb3bb0665e4ad4452ab8c9ed991c2f1be">
+		<Properties>
+			<BinaryString name="HiddenServices">AAAAAA==</BinaryString>
+			<BinaryString name="VisibleServices">AAAAAA==</BinaryString>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ServiceVisibilityService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a508969000003a0</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="HttpService" referent="RBXaf746954d6274895865d115b791de4ed">
+		<Properties>
+			<bool name="HttpEnabled">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">HttpService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a508969000003a3</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="DataStoreService" referent="RBX9013169de52044769ca1fb5cadde1d4f">
+		<Properties>
+			<bool name="AutomaticRetry">true</bool>
+			<bool name="LegacyNamingScheme">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">DataStoreService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a508969000003af</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Lighting" referent="RBX9d4167eea4a343cf8f9015fc716c05ce">
+		<Properties>
+			<Color3 name="Ambient">
+				<R>0.274509817</R>
+				<G>0.274509817</G>
+				<B>0.274509817</B>
+			</Color3>
+			<float name="Brightness">3</float>
+			<Color3 name="ColorShift_Bottom">
+				<R>0</R>
+				<G>0</G>
+				<B>0</B>
+			</Color3>
+			<Color3 name="ColorShift_Top">
+				<R>0</R>
+				<G>0</G>
+				<B>0</B>
+			</Color3>
+			<float name="EnvironmentDiffuseScale">1</float>
+			<float name="EnvironmentSpecularScale">1</float>
+			<float name="ExposureCompensation">0</float>
+			<token name="ExtendLightRangeTo120">0</token>
+			<Color3 name="FogColor">
+				<R>0.752941251</R>
+				<G>0.752941251</G>
+				<B>0.752941251</B>
+			</Color3>
+			<float name="FogEnd">100000</float>
+			<float name="FogStart">0</float>
+			<float name="GeographicLatitude">0</float>
+			<bool name="GlobalShadows">true</bool>
+			<token name="LightingStyle">1</token>
+			<Color3 name="OutdoorAmbient">
+				<R>0.274509817</R>
+				<G>0.274509817</G>
+				<B>0.274509817</B>
+			</Color3>
+			<bool name="Outlines">false</bool>
+			<bool name="PrioritizeLightingQuality">true</bool>
+			<float name="ShadowSoftness">0.200000003</float>
+			<token name="Technology">3</token>
+			<string name="TimeOfDay">14:30:00</string>
+			<BinaryString name="AttributesSerialize"><![CDATA[AgAAACYAAABSQlhfTGlnaHRpbmdUZWNobm9sb2d5VW5pZmllZE1pZ3JhdGlvbgMBIAAAAFJC
+WF9PcmlnaW5hbFRlY2hub2xvZ3lPbkZpbGVMb2FkBAMAAAA=]]></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Lighting</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a508969000003b0</UniqueId>
+		</Properties>
+		<Item class="Sky" referent="RBXfb985cba502d4dbaba0b04fbcc8cc2c8">
+			<Properties>
+				<bool name="CelestialBodiesShown">true</bool>
+				<float name="MoonAngularSize">11</float>
+				<Content name="MoonTextureId"><url>rbxassetid://6444320592</url></Content>
+				<Content name="SkyboxBk"><url>rbxassetid://6444884337</url></Content>
+				<Content name="SkyboxDn"><url>rbxassetid://6444884785</url></Content>
+				<Content name="SkyboxFt"><url>rbxassetid://6444884337</url></Content>
+				<Content name="SkyboxLf"><url>rbxassetid://6444884337</url></Content>
+				<Vector3 name="SkyboxOrientation">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<Content name="SkyboxRt"><url>rbxassetid://6444884337</url></Content>
+				<Content name="SkyboxUp"><url>rbxassetid://6412503613</url></Content>
+				<int name="StarCount">3000</int>
+				<float name="SunAngularSize">11</float>
+				<Content name="SunTextureId"><url>rbxassetid://6196665106</url></Content>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Sky</string>
+				<int64 name="SourceAssetId">332039975</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">626f531afbc2158b0a508969000003c2</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="SunRaysEffect" referent="RBX9dff27a0bae34871aba91b7ce1193a2f">
+			<Properties>
+				<float name="Intensity">0.00999999978</float>
+				<float name="Spread">0.100000001</float>
+				<bool name="Enabled">true</bool>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">SunRays</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">626f531afbc2158b0a508969000003c3</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="Atmosphere" referent="RBX4942f12ba8bf47829cd18a519eb8489e">
+			<Properties>
+				<Color3 name="Color">
+					<R>0.78039217</R>
+					<G>0.78039217</G>
+					<B>0.78039217</B>
+				</Color3>
+				<Color3 name="Decay">
+					<R>0.41568628</R>
+					<G>0.43921569</G>
+					<B>0.490196079</B>
+				</Color3>
+				<float name="Density">0.300000012</float>
+				<float name="Glare">0</float>
+				<float name="Haze">0</float>
+				<float name="Offset">0.25</float>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Atmosphere</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">626f531afbc2158b0a508969000003c4</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="BloomEffect" referent="RBX60e36ca1d8f14ece8ade65e7ce6e4363">
+			<Properties>
+				<float name="Intensity">1</float>
+				<float name="Size">24</float>
+				<float name="Threshold">2</float>
+				<bool name="Enabled">true</bool>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Bloom</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">626f531afbc2158b0a508969000003c5</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="DepthOfFieldEffect" referent="RBX17ac18fdb7c94b3280f40c4204bc3a56">
+			<Properties>
+				<float name="FarIntensity">0.100000001</float>
+				<float name="FocusDistance">0.0500000007</float>
+				<float name="InFocusRadius">30</float>
+				<float name="NearIntensity">0.75</float>
+				<bool name="Enabled">false</bool>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">DepthOfField</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<BinaryString name="Tags"></BinaryString>
+				<UniqueId name="UniqueId">626f531afbc2158b0a508969000003c6</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="LodDataService" referent="RBX851bbc49f3464ce79ff86bab06b8fe74">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Instance</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a508969000003b1</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ProximityPromptService" referent="RBXd1853e49820c4f3da3656439ba40473e">
+		<Properties>
+			<bool name="Enabled">true</bool>
+			<int name="MaxIndicatorsVisible">16</int>
+			<int name="MaxPromptsVisible">16</int>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ProximityPromptService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a508969000003b2</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Teams" referent="RBX2a95d2b47fca4f19a246e0b9314c507a">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Teams</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a508969000003b3</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TestService" referent="RBX5ef80b8836ca4dfda1e60e329b673fac">
+		<Properties>
+			<bool name="AutoRuns">true</bool>
+			<string name="Description"></string>
+			<bool name="ExecuteWithStudioRun">false</bool>
+			<bool name="IsPhysicsEnvironmentalThrottled">true</bool>
+			<bool name="IsSleepAllowed">true</bool>
+			<int name="NumberOfPlayers">0</int>
+			<double name="SimulateSecondsLag">0</double>
+			<bool name="ThrottlePhysicsToRealtime">true</bool>
+			<double name="Timeout">10</double>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TestService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a508969000003b4</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="UGCAvatarService" referent="RBXcd07b1f99b76421da2988b6c3a937566">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">UGCAvatarService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a508969000003b5</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VirtualInputManager" referent="RBXe3854fcc472446848c47bbaf5ca7769d">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VirtualInputManager</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a508969000003b6</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VoiceChatService" referent="RBX5058de3349494baaa1ae3e5dc1210947">
+		<Properties>
+			<token name="DefaultDistanceAttenuation">0</token>
+			<bool name="EnableDefaultVoice">true</bool>
+			<token name="UseAudioApi">2</token>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VoiceChatService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a508969000003b7</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VideoService" referent="RBX992729e820d6447e806498beb6925c69">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VideoService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<BinaryString name="Tags"></BinaryString>
+			<UniqueId name="UniqueId">626f531afbc2158b0a508969000003da</UniqueId>
+		</Properties>
+	</Item>
+	<SharedStrings>
+		<SharedString md5="yuZpQdnvvUBOTYh1jqZ2cA=="></SharedString>
+	</SharedStrings>
+</roblox>
