@@ -135,64 +135,37 @@ local function getSafeSpawnCFrame(spawnPoint)
 end
 
 local function createNormalZombie(spawnPoint)
-	local zombie = Instance.new("Model")
+	local template = game:GetService("ReplicatedStorage"):WaitForChild("NPCs"):WaitForChild("InfectedNPC")
+	local zombie = template:Clone()
 	zombie.Name = "Zombie"
 	zombie.Parent = zombiesFolder
 
 	local spawnCFrame = getSafeSpawnCFrame(spawnPoint)
+	zombie:PivotTo(spawnCFrame)
 
-	-- Add HumanoidRootPart FIRST
-	local humanoidRootPart = Instance.new("Part")
-	humanoidRootPart.Name = "HumanoidRootPart"
-	humanoidRootPart.Shape = Enum.PartType.Block
-	humanoidRootPart.Size = Vector3.new(2, 2, 2)
-	humanoidRootPart.Transparency = 1
-	humanoidRootPart.CanCollide = false
-	humanoidRootPart.CanTouch = false
-	humanoidRootPart.Anchored = true
-	humanoidRootPart.CFrame = spawnCFrame
-	humanoidRootPart.Parent = zombie
+	for _, part in ipairs(zombie:GetDescendants()) do
+		if part:IsA("BasePart") then
+			part.Anchored = true
+			part.CanCollide = false
+			part.CanTouch = false
+			part.CanQuery = part.Name ~= "HumanoidRootPart"
+		end
+	end
 
-	-- Body above root
-	local body = Instance.new("Part")
-	body.Name = "Body"
-	body.Shape = Enum.PartType.Block
-	body.Size = Vector3.new(3, 5, 3)
-	body.Color = Color3.fromRGB(0, 150, 0)
-	body.CanCollide = false
-	body.CanTouch = false
-	body.CanQuery = true
-	body.Anchored = true
-	body.CFrame = spawnCFrame * CFrame.new(0, 2.5, 0)
-	body.Parent = zombie
+	local humanoidRootPart = zombie:FindFirstChild("HumanoidRootPart")
+	if humanoidRootPart then
+		humanoidRootPart.Transparency = 1
+		humanoidRootPart.CanQuery = false
+		zombie.PrimaryPart = humanoidRootPart
+	end
 
-	-- Head above body
-	local head = Instance.new("Part")
-	head.Name = "Head"
-	head.Shape = Enum.PartType.Ball
-	head.Size = Vector3.new(4, 4, 4)
-	head.Color = Color3.fromRGB(200, 0, 0)
-	head.CanCollide = false
-	head.CanTouch = false
-	head.CanQuery = true
-	head.Anchored = true
-	head.CFrame = spawnCFrame * CFrame.new(0, 6, 0)
-	head.Parent = zombie
+	local hitbox = zombie:FindFirstChild("Hitbox")
+	if hitbox and hitbox:IsA("BasePart") then
+		hitbox.Transparency = 1
+		hitbox.CanQuery = true
+	end
 
-	-- Hitbox surrounds head
-	local hitbox = Instance.new("Part")
-	hitbox.Name = "Hitbox"
-	hitbox.Shape = Enum.PartType.Ball
-	hitbox.Size = Vector3.new(6, 6, 6)
-	hitbox.Transparency = 1
-	hitbox.CanCollide = false
-	hitbox.CanTouch = false
-	hitbox.CanQuery = true
-	hitbox.Anchored = true
-	hitbox.CFrame = spawnCFrame * CFrame.new(0, 4, 0)
-	hitbox.Parent = zombie
-
-	local humanoid = Instance.new("Humanoid")
+	local humanoid = zombie:FindFirstChildOfClass("Humanoid") or Instance.new("Humanoid")
 	humanoid.Parent = zombie
 	humanoid.MaxHealth = 100
 	humanoid.Health = 100
@@ -213,71 +186,44 @@ local function createNormalZombie(spawnPoint)
 	zombieType.Value = "Normal"
 	zombieType.Parent = zombie
 
-	-- Set HumanoidRootPart as the primary part for model movement
-	zombie.PrimaryPart = humanoidRootPart
-
 	return zombie
 end
 
 local function createBossZombie(spawnPoint)
-	local zombie = Instance.new("Model")
+	local template = game:GetService("ReplicatedStorage"):WaitForChild("NPCs"):WaitForChild("InfectedNPC")
+	local zombie = template:Clone()
 	zombie.Name = "BossZombie"
 	zombie.Parent = zombiesFolder
 
 	local spawnCFrame = getSafeSpawnCFrame(spawnPoint)
+	zombie:ScaleTo(1.35)
+	zombie:PivotTo(spawnCFrame)
 
-	-- Add HumanoidRootPart FIRST (at base)
-	local humanoidRootPart = Instance.new("Part")
-	humanoidRootPart.Name = "HumanoidRootPart"
-	humanoidRootPart.Shape = Enum.PartType.Block
-	humanoidRootPart.Size = Vector3.new(3, 3, 3)
-	humanoidRootPart.Transparency = 1
-	humanoidRootPart.CanCollide = false
-	humanoidRootPart.CanTouch = false
-	humanoidRootPart.Anchored = true
-	humanoidRootPart.CFrame = spawnCFrame
-	humanoidRootPart.Parent = zombie
+	for _, part in ipairs(zombie:GetDescendants()) do
+		if part:IsA("BasePart") then
+			part.Anchored = true
+			part.CanCollide = false
+			part.CanTouch = false
+			part.CanQuery = part.Name ~= "HumanoidRootPart"
+			if part.Name == "Torso" then part.Color = Color3.fromRGB(120, 125, 45) end
+			if part.Name == "Head" then part.Color = Color3.fromRGB(230, 120, 45) end
+		end
+	end
 
-	-- Larger body for boss
-	local body = Instance.new("Part")
-	body.Name = "Body"
-	body.Shape = Enum.PartType.Block
-	body.Size = Vector3.new(5, 8, 5)
-	body.Color = Color3.fromRGB(100, 100, 0)
-	body.CanCollide = false
-	body.CanTouch = false
-	body.CanQuery = true
-	body.Anchored = true
-	body.CFrame = spawnCFrame * CFrame.new(0, 3, 0)
-	body.Parent = zombie
+	local humanoidRootPart = zombie:FindFirstChild("HumanoidRootPart")
+	if humanoidRootPart then
+		humanoidRootPart.Transparency = 1
+		humanoidRootPart.CanQuery = false
+		zombie.PrimaryPart = humanoidRootPart
+	end
 
-	-- Larger head for boss
-	local head = Instance.new("Part")
-	head.Name = "Head"
-	head.Shape = Enum.PartType.Ball
-	head.Size = Vector3.new(6, 6, 6)
-	head.Color = Color3.fromRGB(255, 100, 0) -- Orange boss color
-	head.CanCollide = false
-	head.CanTouch = false
-	head.CanQuery = true
-	head.Anchored = true
-	head.CFrame = spawnCFrame * CFrame.new(0, 8, 0)
-	head.Parent = zombie
+	local hitbox = zombie:FindFirstChild("Hitbox")
+	if hitbox and hitbox:IsA("BasePart") then
+		hitbox.Transparency = 1
+		hitbox.CanQuery = true
+	end
 
-	-- Larger hitbox for boss
-	local hitbox = Instance.new("Part")
-	hitbox.Name = "Hitbox"
-	hitbox.Shape = Enum.PartType.Ball
-	hitbox.Size = Vector3.new(8, 8, 8)
-	hitbox.Transparency = 1
-	hitbox.CanCollide = false
-	hitbox.CanTouch = false
-	hitbox.CanQuery = true
-	hitbox.Anchored = true
-	hitbox.CFrame = spawnCFrame * CFrame.new(0, 5, 0)
-	hitbox.Parent = zombie
-
-	local humanoid = Instance.new("Humanoid")
+	local humanoid = zombie:FindFirstChildOfClass("Humanoid") or Instance.new("Humanoid")
 	humanoid.Parent = zombie
 	humanoid.MaxHealth = 200
 	humanoid.Health = 200
@@ -289,7 +235,7 @@ local function createBossZombie(spawnPoint)
 
 	local infection = Instance.new("IntValue")
 	infection.Name = "Infection"
-	infection.Value = 200 -- Boss has more infection
+	infection.Value = 200
 	infection.Parent = zombie
 	zombie:SetAttribute("MaxInfection", 200)
 
@@ -297,9 +243,6 @@ local function createBossZombie(spawnPoint)
 	zombieType.Name = "ZombieType"
 	zombieType.Value = "Boss"
 	zombieType.Parent = zombie
-
-	-- Set HumanoidRootPart as the primary part for model movement
-	zombie.PrimaryPart = humanoidRootPart
 
 	return zombie
 end
@@ -364,6 +307,21 @@ local function damagePlayer(player, zombie)
 	print("💥 Zombie attacked " .. player.Name .. " for " .. DAMAGE_AMOUNT .. " HP (Health: " .. playerHumanoid.Health .. ")")
 end
 
+local function respawnZombieIfBelowMap(zombie, currentPosition)
+	if currentPosition.Y > -50 then
+		return false
+	end
+
+	local spawns = spawnsFolder:GetChildren()
+	if #spawns == 0 then
+		return false
+	end
+
+	local spawnPoint = spawns[math.random(1, #spawns)]
+	zombie:PivotTo(getSafeSpawnCFrame(spawnPoint))
+	return true
+end
+
 local function updateZombieAI(zombie, deltaTime)
 	local humanoid = zombie:FindFirstChild("Humanoid")
 	local zombieRoot = zombie:FindFirstChild("HumanoidRootPart")
@@ -390,6 +348,9 @@ local function updateZombieAI(zombie, deltaTime)
 		if playerRoot and playerHumanoid and playerHumanoid.Health > 0 then
 			local currentPivot = zombie:GetPivot()
 			local currentPosition = currentPivot.Position
+			if respawnZombieIfBelowMap(zombie, currentPosition) then
+				return true
+			end
 
 			-- Flat distance only (X/Z, ignore Y)
 			local targetFlat = Vector3.new(playerRoot.Position.X, currentPosition.Y, playerRoot.Position.Z)
