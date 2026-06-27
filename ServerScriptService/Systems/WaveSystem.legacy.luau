@@ -298,6 +298,38 @@ local function updateZombieAI(zombie, deltaTime)
 	return true
 end
 
+local function updateWaveUI()
+	-- Update wave number display for all players
+	for _, player in pairs(Players:GetPlayers()) do
+		if player.Character then
+			local playerGui = player:FindFirstChild("PlayerGui")
+			if playerGui then
+				local statsGui = playerGui:FindFirstChild("StatsGui")
+				if statsGui then
+					-- Remove old wave label if exists
+					local oldLabel = statsGui:FindFirstChild("WaveLabel")
+					if oldLabel then
+						oldLabel:Destroy()
+					end
+
+					-- Create new wave label
+					local waveLabel = Instance.new("TextLabel")
+					waveLabel.Name = "WaveLabel"
+					waveLabel.Size = UDim2.new(0, 150, 0, 30)
+					waveLabel.Position = UDim2.new(0, 10, 0, 10)
+					waveLabel.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+					waveLabel.BackgroundTransparency = 0.3
+					waveLabel.TextColor3 = Color3.fromRGB(255, 200, 0)
+					waveLabel.TextSize = 18
+					waveLabel.Font = Enum.Font.GothamBold
+					waveLabel.Text = "Wave: " .. currentWave
+					waveLabel.Parent = statsGui
+				end
+			end
+		end
+	end
+end
+
 local function startWave(waveNumber)
 	if waveNumber > #WAVE_CONFIG then
 		waveNumber = #WAVE_CONFIG -- Cap at highest wave
@@ -308,6 +340,9 @@ local function startWave(waveNumber)
 	zombiesInWave = WAVE_CONFIG[waveNumber].zombieCount
 	zombiesDefeated = 0
 	waveActive = true
+
+	-- Update wave UI
+	updateWaveUI()
 
 	print("========================================")
 	print("✓ WAVE " .. currentWave .. " STARTED!")
@@ -354,7 +389,50 @@ end
 local function completeWave()
 	waveActive = false
 	print("✓ Wave " .. currentWave .. " COMPLETED!")
-	wait(3)
+
+	-- Show completion message to all players
+	for _, player in pairs(Players:GetPlayers()) do
+		if player.Character then
+			local playerGui = player:FindFirstChild("PlayerGui")
+			if playerGui then
+				local statsGui = playerGui:FindFirstChild("StatsGui")
+				if not statsGui then
+					statsGui = Instance.new("ScreenGui")
+					statsGui.Name = "StatsGui"
+					statsGui.ResetOnSpawn = false
+					statsGui.Parent = playerGui
+				end
+
+				-- Remove old wave complete message if exists
+				local oldMessage = statsGui:FindFirstChild("WaveCompleteMessage")
+				if oldMessage then
+					oldMessage:Destroy()
+				end
+
+				-- Create wave complete message
+				local waveCompleteLabel = Instance.new("TextLabel")
+				waveCompleteLabel.Name = "WaveCompleteMessage"
+				waveCompleteLabel.Size = UDim2.new(0, 400, 0, 80)
+				waveCompleteLabel.Position = UDim2.new(0.5, -200, 0.5, -100)
+				waveCompleteLabel.BackgroundColor3 = Color3.fromRGB(0, 100, 50)
+				waveCompleteLabel.BackgroundTransparency = 0.3
+				waveCompleteLabel.TextColor3 = Color3.fromRGB(0, 255, 100)
+				waveCompleteLabel.TextSize = 32
+				waveCompleteLabel.Font = Enum.Font.GothamBold
+				waveCompleteLabel.Text = "WAVE " .. currentWave .. " COMPLETE"
+				waveCompleteLabel.Parent = statsGui
+
+				-- Countdown
+				for countdown = 5, 1, -1 do
+					wait(1)
+					waveCompleteLabel.Text = "NEXT WAVE IN " .. countdown
+				end
+
+				waveCompleteLabel:Destroy()
+			end
+		end
+	end
+
 	startWave(currentWave + 1)
 end
 
@@ -370,10 +448,13 @@ local function onZombieDestroyed()
 	end
 end
 
--- Listen to zombie folder changes
+-- Listen to zombie folder changes (cured zombies removed from active zombie list)
 zombiesFolder.ChildRemoved:Connect(function(child)
 	if waveActive then
 		zombiesDefeated = zombiesDefeated + 1
+		if zombiesDefeated >= zombiesInWave then
+			completeWave()
+		end
 	end
 end)
 
