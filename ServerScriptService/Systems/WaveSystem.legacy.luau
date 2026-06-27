@@ -127,10 +127,10 @@ local function getSafeSpawnCFrame(spawnPoint)
 
 	if success and result then
 		local groundPosition = result.Position
-		return CFrame.new(groundPosition + Vector3.new(0, 3, 0))
+		return CFrame.new(groundPosition + Vector3.new(0, 1, 0))
 	else
 		-- Fallback: use spawn point position
-		return CFrame.new(spawnPoint.Position + Vector3.new(0, 3, 0))
+		return CFrame.new(spawnPoint.Position + Vector3.new(0, 1, 0))
 	end
 end
 
