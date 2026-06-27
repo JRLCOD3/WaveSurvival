@@ -47,7 +47,8 @@ local function createNormalZombie(spawnPoint)
 	head.Shape = Enum.PartType.Ball
 	head.Size = Vector3.new(4, 4, 4)
 	head.Color = Color3.fromRGB(200, 0, 0)
-	head.CanCollide = true
+	head.CanCollide = false
+	head.Anchored = true
 	head.CFrame = spawnPoint.CFrame + Vector3.new(0, 6, 0)
 	head.Parent = zombie
 
@@ -56,7 +57,8 @@ local function createNormalZombie(spawnPoint)
 	body.Shape = Enum.PartType.Block
 	body.Size = Vector3.new(3, 5, 3)
 	body.Color = Color3.fromRGB(0, 150, 0)
-	body.CanCollide = true
+	body.CanCollide = false
+	body.Anchored = true
 	body.CFrame = spawnPoint.CFrame + Vector3.new(0, 1.5, 0)
 	body.Parent = zombie
 
@@ -77,6 +79,7 @@ local function createNormalZombie(spawnPoint)
 	humanoidRootPart.Size = Vector3.new(2, 2, 2)
 	humanoidRootPart.Transparency = 1
 	humanoidRootPart.CanCollide = false
+	humanoidRootPart.Anchored = true
 	humanoidRootPart.CFrame = spawnPoint.CFrame + Vector3.new(0, 1.5, 0)
 	humanoidRootPart.Parent = zombie
 
@@ -98,8 +101,12 @@ local function createNormalZombie(spawnPoint)
 	hitbox.Size = Vector3.new(6, 6, 6)
 	hitbox.Transparency = 1
 	hitbox.CanCollide = false
+	hitbox.Anchored = true
 	hitbox.CFrame = spawnPoint.CFrame + Vector3.new(0, 4, 0)
 	hitbox.Parent = zombie
+
+	-- Set HumanoidRootPart as the primary part for model movement
+	zombie.PrimaryPart = humanoidRootPart
 
 	return zombie
 end
@@ -114,7 +121,8 @@ local function createBossZombie(spawnPoint)
 	head.Shape = Enum.PartType.Ball
 	head.Size = Vector3.new(6, 6, 6)
 	head.Color = Color3.fromRGB(255, 100, 0) -- Orange boss color
-	head.CanCollide = true
+	head.CanCollide = false
+	head.Anchored = true
 	head.CFrame = spawnPoint.CFrame + Vector3.new(0, 8, 0)
 	head.Parent = zombie
 
@@ -123,7 +131,8 @@ local function createBossZombie(spawnPoint)
 	body.Shape = Enum.PartType.Block
 	body.Size = Vector3.new(5, 8, 5)
 	body.Color = Color3.fromRGB(100, 100, 0)
-	body.CanCollide = true
+	body.CanCollide = false
+	body.Anchored = true
 	body.CFrame = spawnPoint.CFrame + Vector3.new(0, 2, 0)
 	body.Parent = zombie
 
@@ -144,6 +153,7 @@ local function createBossZombie(spawnPoint)
 	humanoidRootPart.Size = Vector3.new(3, 3, 3)
 	humanoidRootPart.Transparency = 1
 	humanoidRootPart.CanCollide = false
+	humanoidRootPart.Anchored = true
 	humanoidRootPart.CFrame = spawnPoint.CFrame + Vector3.new(0, 2, 0)
 	humanoidRootPart.Parent = zombie
 
@@ -165,8 +175,12 @@ local function createBossZombie(spawnPoint)
 	hitbox.Size = Vector3.new(8, 8, 8)
 	hitbox.Transparency = 1
 	hitbox.CanCollide = false
+	hitbox.Anchored = true
 	hitbox.CFrame = spawnPoint.CFrame + Vector3.new(0, 5, 0)
 	hitbox.Parent = zombie
+
+	-- Set HumanoidRootPart as the primary part for model movement
+	zombie.PrimaryPart = humanoidRootPart
 
 	return zombie
 end
@@ -190,28 +204,94 @@ local function getClosestPlayer(zombiePosition)
 	return closestPlayer
 end
 
-local function updateZombieAI(zombie)
-	local head = zombie:FindFirstChild("Head")
-	local humanoid = zombie:FindFirstChild("Humanoid")
+-- ===== INFECTED ZOMBIE CONTROLLER =====
+-- SINGLE OWNER of infected zombie behavior: chase, attack, damage
+local DETECTION_RANGE = 100
+local DAMAGE_RANGE = 6
+local DAMAGE_AMOUNT = 20
+local DAMAGE_COOLDOWN = 1.5
+local CHASE_SPEED = 16
+local ATTACK_SPEED = 8
 
-	if not head or not humanoid or humanoid.Health <= 0 then
+local lastDamageTime = {}
+
+local function damagePlayer(player, zombie)
+	if not player or not player.Character then
+		return
+	end
+
+	local playerHumanoid = player.Character:FindFirstChild("Humanoid")
+	if not playerHumanoid then return end
+
+	-- Skip cured allies
+	if zombie.Parent == alliesFolder or zombie.Parent == Workspace:FindFirstChild("Allies") then
+		return
+	end
+
+	local isCured = zombie:FindFirstChild("IsCured")
+	if isCured and isCured.Value then
+		return
+	end
+
+	-- Check cooldown
+	local key = zombie:GetFullName() .. "_" .. player.UserId
+	local now = tick()
+	if lastDamageTime[key] and (now - lastDamageTime[key]) < DAMAGE_COOLDOWN then
+		return
+	end
+
+	lastDamageTime[key] = now
+	playerHumanoid:TakeDamage(DAMAGE_AMOUNT)
+	print("💥 Zombie attacked " .. player.Name .. " for " .. DAMAGE_AMOUNT .. " HP (Health: " .. playerHumanoid.Health .. ")")
+end
+
+local function updateZombieAI(zombie, deltaTime)
+	local humanoid = zombie:FindFirstChild("Humanoid")
+	local zombieRoot = zombie:FindFirstChild("HumanoidRootPart")
+
+	if not humanoid or not zombieRoot or humanoid.Health <= 0 then
 		return false
 	end
 
-	-- Stop AI if zombie is cured
-	local isCured = zombie:FindFirstChild("IsCured")
-	if isCured and isCured.Value then
-		return true -- Keep zombie alive but don't chase
+	-- Skip cured allies
+	if zombie.Parent == alliesFolder or zombie.Parent == Workspace:FindFirstChild("Allies") then
+		return true
 	end
 
-	local closestPlayer = getClosestPlayer(head.Position)
+	if zombie:GetAttribute("IsCured") == true then
+		return true
+	end
+
+	local closestPlayer = getClosestPlayer(zombieRoot.Position)
 
 	if closestPlayer and closestPlayer.Character then
-		local targetPos = closestPlayer.Character:FindFirstChild("HumanoidRootPart")
-		if targetPos then
-			local direction = (targetPos.Position - head.Position).Unit
-			local newCFrame = head.CFrame + direction * 16 * 0.016
-			head.CFrame = newCFrame
+		local playerRoot = closestPlayer.Character:FindFirstChild("HumanoidRootPart")
+		local playerHumanoid = closestPlayer.Character:FindFirstChild("Humanoid")
+
+		if playerRoot and playerHumanoid and playerHumanoid.Health > 0 then
+			local currentPivot = zombie:GetPivot()
+			local currentPosition = currentPivot.Position
+
+			-- Flat distance only (X/Z, ignore Y)
+			local targetFlat = Vector3.new(playerRoot.Position.X, currentPosition.Y, playerRoot.Position.Z)
+			local flatDistance = (targetFlat - currentPosition).Magnitude
+
+			if flatDistance > DAMAGE_RANGE then
+				-- CHASE state: move entire zombie model toward player
+				local direction = (targetFlat - currentPosition)
+
+				if direction.Magnitude > 0.1 then
+					local moveStep = math.min(CHASE_SPEED * deltaTime, direction.Magnitude)
+					local newPosition = currentPosition + direction.Unit * moveStep
+					local newCFrame = CFrame.lookAt(newPosition, targetFlat)
+					zombie:PivotTo(newCFrame)
+				end
+			else
+				-- ATTACK state: stay near player and damage
+				local lookAt = CFrame.lookAt(currentPosition, targetFlat)
+				zombie:PivotTo(lookAt)
+				damagePlayer(closestPlayer, zombie)
+			end
 		end
 	end
 
@@ -298,16 +378,32 @@ zombiesFolder.ChildRemoved:Connect(function(child)
 end)
 
 -- Main AI update loop
-RunService.Heartbeat:Connect(function()
+RunService.Heartbeat:Connect(function(deltaTime)
 	for _, zombie in pairs(zombiesFolder:GetChildren()) do
 		if zombie:IsA("Model") then
-			updateZombieAI(zombie)
+			updateZombieAI(zombie, deltaTime)
 		end
 	end
 end)
 
 -- Start the first wave when ready
 wait(1)
+
+-- Wait for at least one player with a character to load
+local function waitForPlayerReady()
+	while #Players:GetPlayers() == 0 do
+		wait(0.1)
+	end
+
+	local player = Players:GetPlayers()[1]
+	while not player.Character or not player.Character:FindFirstChild("HumanoidRootPart") do
+		wait(0.1)
+	end
+
+	print("✓ Player loaded with character. Starting wave...")
+end
+
+waitForPlayerReady()
 startWave(1)
 
 print("✓ WaveSystem loaded")

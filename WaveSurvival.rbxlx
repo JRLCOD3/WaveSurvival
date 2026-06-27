@@ -3060,11 +3060,27 @@ local function createNormalZombie(spawnPoint)
 	humanoid.Parent = zombie
 	humanoid.MaxHealth = 100
 	humanoid.Health = 100
+	humanoid.HealthDisplayDistance = 0
+	humanoid.HealthDisplayType = Enum.HumanoidHealthDisplayType.AlwaysOff
+	humanoid.NameDisplayDistance = 0
+	humanoid.DisplayDistanceType = Enum.HumanoidDisplayDistanceType.None
+	humanoid.DisplayName = ""
+
+	-- Add HumanoidRootPart for proper humanoid movement
+	local humanoidRootPart = Instance.new("Part")
+	humanoidRootPart.Name = "HumanoidRootPart"
+	humanoidRootPart.Shape = Enum.PartType.Block
+	humanoidRootPart.Size = Vector3.new(2, 2, 2)
+	humanoidRootPart.Transparency = 1
+	humanoidRootPart.CanCollide = false
+	humanoidRootPart.CFrame = spawnPoint.CFrame + Vector3.new(0, 1.5, 0)
+	humanoidRootPart.Parent = zombie
 
 	local infection = Instance.new("IntValue")
 	infection.Name = "Infection"
 	infection.Value = 100
 	infection.Parent = zombie
+	zombie:SetAttribute("MaxInfection", 100)
 
 	local zombieType = Instance.new("StringValue")
 	zombieType.Name = "ZombieType"
@@ -3111,11 +3127,27 @@ local function createBossZombie(spawnPoint)
 	humanoid.Parent = zombie
 	humanoid.MaxHealth = 200
 	humanoid.Health = 200
+	humanoid.HealthDisplayDistance = 0
+	humanoid.HealthDisplayType = Enum.HumanoidHealthDisplayType.AlwaysOff
+	humanoid.NameDisplayDistance = 0
+	humanoid.DisplayDistanceType = Enum.HumanoidDisplayDistanceType.None
+	humanoid.DisplayName = ""
+
+	-- Add HumanoidRootPart for proper humanoid movement
+	local humanoidRootPart = Instance.new("Part")
+	humanoidRootPart.Name = "HumanoidRootPart"
+	humanoidRootPart.Shape = Enum.PartType.Block
+	humanoidRootPart.Size = Vector3.new(3, 3, 3)
+	humanoidRootPart.Transparency = 1
+	humanoidRootPart.CanCollide = false
+	humanoidRootPart.CFrame = spawnPoint.CFrame + Vector3.new(0, 2, 0)
+	humanoidRootPart.Parent = zombie
 
 	local infection = Instance.new("IntValue")
 	infection.Name = "Infection"
 	infection.Value = 200 -- Boss has more infection
 	infection.Parent = zombie
+	zombie:SetAttribute("MaxInfection", 200)
 
 	local zombieType = Instance.new("StringValue")
 	zombieType.Name = "ZombieType"
@@ -3394,6 +3426,15 @@ local function onZombieCreated(zombie)
 				break
 			end
 			
+			-- Restore health to full
+			local humanoid = zombie:FindFirstChild("Humanoid")
+			if humanoid then
+				humanoid.Health = humanoid.MaxHealth
+			end
+			
+			-- Change zombie name to "Cured"
+			zombie.Name = "Cured"
+			
 			local humanoidRootPart = zombie:FindFirstChild("HumanoidRootPart") or zombie:FindFirstChild("Torso")
 			if humanoidRootPart then
 				humanoidRootPart.Color = Color3.fromRGB(0, 100, 255)
@@ -3408,6 +3449,12 @@ local function onZombieCreated(zombie)
 			end
 			
 			zombie.Parent = alliesFolder
+			
+			-- Remove infection bar from cured ally
+			local billboard = zombie:FindFirstChildOfClass("BillboardGui")
+			if billboard then
+				billboard:Destroy()
+			end
 			
 			for _, player in pairs(players:GetPlayers()) do
 				local leaderstats = player:FindFirstChild("leaderstats")
@@ -3842,67 +3889,98 @@ print("✓ AllySystem loaded")
 			<Item class="Script" referent="RBXeb9ca8ca48a641619b099ee061b9256b">
 				<Properties>
 					<ProtectedString name="Source"><![CDATA[local Workspace = game:GetService("Workspace")
+local PlayersService = game:GetService("Players")
+local RunService = game:GetService("RunService")
+
 local zombiesFolder = Workspace:WaitForChild("Zombies")
 
-local ZOMBIE_DAMAGE = 10
-local ZOMBIE_COOLDOWN = 1.5
-local BOSS_DAMAGE = 25
-local BOSS_COOLDOWN = 2
+local DAMAGE_RANGE = 6  -- Distance in studs for proximity damage
+local DAMAGE_AMOUNT = 20  -- Increased for testing (5 hits to kill)
+local DAMAGE_COOLDOWN = 1.5  -- Seconds between hits per zombie
 
-local lastDamageTime = {}
+-- Track last damage time per zombie per player
+-- Key format: zombie:GetDebugId() .. "_" .. player.UserId
+local lastDamageTimes = {}
 
-local function onPlayerTouched(player, zombie)
+local function damagePlayer(player, zombie)
 	if not zombie:FindFirstChild("Humanoid") then return end
-	
-	local isCured = zombie:FindFirstChild("IsCured")
-	if isCured and isCured.Value then
-		return -- Don't damage from cured allies
-	end
-	
-	local key = player.UserId .. ":" .. zombie:GetFullName()
-	local now = tick()
-	
-	if lastDamageTime[key] and (now - lastDamageTime[key]) < ZOMBIE_COOLDOWN then
+
+	-- Skip if zombie is an ally (in Workspace.Allies)
+	if zombie.Parent == Workspace:FindFirstChild("Allies") then
 		return
 	end
-	
-	lastDamageTime[key] = now
-	
-	local humanoid = player.Character:FindFirstChild("Humanoid")
-	if humanoid then
-		humanoid:TakeDamage(ZOMBIE_DAMAGE)
-		print("⚠ Zombie damaged " .. player.Name .. " for " .. ZOMBIE_DAMAGE .. " HP (Health: " .. humanoid.Health .. ")")
+
+	-- Skip cured allies (just in case)
+	local isCured = zombie:FindFirstChild("IsCured")
+	if isCured and isCured.Value then
+		return
+	end
+
+	-- Get player humanoid
+	local playerChar = player.Character
+	if not playerChar then return end
+
+	local humanoid = playerChar:FindFirstChild("Humanoid")
+	if not humanoid then return end
+
+	-- Check cooldown
+	local key = zombie:GetFullName() .. "_" .. player.UserId
+	local currentTime = os.clock()
+
+	if lastDamageTimes[key] and (currentTime - lastDamageTimes[key]) < DAMAGE_COOLDOWN then
+		return
+	end
+
+	-- Apply damage
+	lastDamageTimes[key] = currentTime
+	humanoid:TakeDamage(DAMAGE_AMOUNT)
+	print("💥 Damaged player: " .. player.Name .. " for " .. DAMAGE_AMOUNT .. " HP (Health: " .. humanoid.Health .. ")")
+
+	-- Check if player died
+	if humanoid.Health <= 0 then
+		print("☠ Player was overwhelmed by infected.")
 	end
 end
 
-local function setupZombie(zombie)
-	local humanoidRootPart = zombie:FindFirstChild("HumanoidRootPart")
-	if not humanoidRootPart then return end
-	
-	humanoidRootPart.Touched:Connect(function(hit)
-		if hit.Parent:FindFirstChild("Humanoid") and not hit.Parent:FindFirstChild("leaderstats") then
-			return
-		end
-		
-		local player = game:GetService("Players"):FindFirstChild(hit.Parent.Name)
-		if player then
-			onPlayerTouched(player, zombie)
-		end
-	end)
-end
+-- Distance-based proximity damage system
+RunService.Heartbeat:Connect(function()
+	local players = PlayersService:GetPlayers()
+	local zombies = zombiesFolder:GetChildren()
 
-zombiesFolder.ChildAdded:Connect(function(child)
-	if child:IsA("Model") then
-		task.wait(0.1)
-		setupZombie(child)
+	for _, player in pairs(players) do
+		if not player.Character then continue end
+
+		local playerRoot = player.Character:FindFirstChild("HumanoidRootPart")
+		if not playerRoot then continue end
+
+		for _, zombie in pairs(zombies) do
+			if not zombie:IsA("Model") then continue end
+
+			-- Find zombie root part (try HumanoidRootPart, then PrimaryPart, then Head, then Body)
+			local zombieRoot = zombie:FindFirstChild("HumanoidRootPart")
+			if not zombieRoot then
+				zombieRoot = zombie:FindFirstChild("Head")
+			end
+			if not zombieRoot then
+				zombieRoot = zombie:FindFirstChild("Body")
+			end
+			if not zombieRoot then
+				zombieRoot = zombie.PrimaryPart
+			end
+
+			if not zombieRoot then continue end
+
+			-- Calculate distance
+			local distance = (playerRoot.Position - zombieRoot.Position).Magnitude
+
+			-- Apply damage if in range
+			if distance <= DAMAGE_RANGE then
+				print("🧟 Zombie near player: " .. player.Name .. " distance: " .. math.floor(distance) .. " studs")
+				damagePlayer(player, zombie)
+			end
+		end
 	end
 end)
-
-for _, zombie in pairs(zombiesFolder:GetChildren()) do
-	if zombie:IsA("Model") then
-		setupZombie(zombie)
-	end
-end
 
 print("✓ DamageSystem loaded")
 ]]></ProtectedString>
@@ -3930,15 +4008,33 @@ local function createHealthBar(zombie)
 	local head = zombie:FindFirstChild("Head")
 	if not head then return end
 
+	-- FIRST CHECK: If bar already exists on this head, don't create another
+	if head:FindFirstChild("InfectionBar") then return end
+	
+	-- Skip if already cured
+	local isCured = zombie:FindFirstChild("IsCured")
+	if isCured and isCured.Value then return end
+	
+	-- Skip if not in Zombies folder
+	if zombie.Parent ~= zombiesFolder then return end
+
 	local infection = zombie:FindFirstChild("Infection")
 	if not infection then return end
 
-	local zombieType = zombie:FindFirstChild("ZombieType")
-	local isBoss = zombieType and zombieType.Value == "Boss"
-	local maxInfection = isBoss and 200 or 100
+	-- Ensure MaxInfection attribute exists
+	if not zombie:GetAttribute("MaxInfection") then
+		local zombieType = zombie:FindFirstChild("ZombieType")
+		if zombieType and zombieType.Value == "Boss" then
+			zombie:SetAttribute("MaxInfection", 200)
+		else
+			zombie:SetAttribute("MaxInfection", 100)
+		end
+	end
+
+	local maxInfection = zombie:GetAttribute("MaxInfection") or 100
 
 	local billboardGui = Instance.new("BillboardGui")
-	billboardGui.Name = "HealthBar"
+	billboardGui.Name = "InfectionBar"
 	billboardGui.Size = UDim2.new(8, 0, 2, 0)
 	billboardGui.MaxDistance = 300
 	billboardGui.StudsOffset = Vector3.new(0, 3, 0)
@@ -3952,12 +4048,12 @@ local function createHealthBar(zombie)
 	bgBar.BorderColor3 = Color3.fromRGB(0, 0, 0)
 	bgBar.Parent = billboardGui
 
-	local healthBar = Instance.new("Frame")
-	healthBar.Name = "Bar"
-	healthBar.Size = UDim2.new(1, 0, 1, 0)
-	healthBar.BackgroundColor3 = Color3.fromRGB(200, 0, 0)
-	healthBar.BorderSizePixel = 0
-	healthBar.Parent = bgBar
+	local infectionBar = Instance.new("Frame")
+	infectionBar.Name = "Bar"
+	infectionBar.Size = UDim2.new(1, 0, 1, 0)
+	infectionBar.BackgroundColor3 = Color3.fromRGB(255, 100, 0)
+	infectionBar.BorderSizePixel = 0
+	infectionBar.Parent = bgBar
 
 	local textLabel = Instance.new("TextLabel")
 	textLabel.Name = "Text"
@@ -3968,33 +4064,43 @@ local function createHealthBar(zombie)
 	textLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
 	textLabel.TextSize = 24
 	textLabel.Font = Enum.Font.GothamBold
-	textLabel.Text = "Infection: " .. infection.Value .. "/" .. maxInfection
 	textLabel.Parent = billboardGui
 
 	local function updateBar()
-		local current = infection.Value
-		local percent = current / maxInfection
-		local isCured = zombie:FindFirstChild("IsCured")
+		if not billboardGui or not billboardGui.Parent then return end
 
-		healthBar.Size = UDim2.new(percent, 0, 1, 0)
+		local isCuredCheck = zombie:FindFirstChild("IsCured")
+		if isCuredCheck and isCuredCheck.Value then
+			billboardGui:Destroy()
+			return
+		end
+		
+		if zombie.Parent ~= zombiesFolder then
+			billboardGui:Destroy()
+			return
+		end
+
+		local current = infection.Value
+		local maxVal = zombie:GetAttribute("MaxInfection") or 100
+		local percent = math.clamp(current / maxVal, 0, 1)
+		
+		if current > 0 and percent == 0 then
+			percent = 0.01
+		end
+		
+		infectionBar.Size = UDim2.new(percent, 0, 1, 0)
 
 		local r, g, b
-		if isCured and isCured.Value then
-			r, g, b = 0, 100, 255
-		elseif percent > 0.66 then
+		if percent > 0.66 then
 			r, g, b = 255, 100, 0
 		elseif percent > 0.33 then
 			r, g, b = 255, 200, 0
 		else
 			r, g, b = 0, 200, 100
 		end
-		healthBar.BackgroundColor3 = Color3.fromRGB(r, g, b)
+		infectionBar.BackgroundColor3 = Color3.fromRGB(r, g, b)
 
-		textLabel.Text = "Infection: " .. current .. "/" .. maxInfection
-
-		if current <= 0 then
-			billboardGui.Enabled = false
-		end
+		textLabel.Text = "Infection: " .. current .. "/" .. maxVal
 	end
 
 	infection.Changed:Connect(updateBar)
@@ -4005,8 +4111,12 @@ local function createAllyLabel(ally)
 	local head = ally:FindFirstChild("Head")
 	if not head then return end
 	
-	local existingLabel = head:FindFirstChild("AllyLabel")
-	if existingLabel then return end
+	-- Destroy all existing GUIs immediately
+	for _, gui in ipairs(head:GetChildren()) do
+		if gui:IsA("BillboardGui") then
+			gui:Destroy()
+		end
+	end
 
 	local billboardGui = Instance.new("BillboardGui")
 	billboardGui.Name = "AllyLabel"
@@ -4027,52 +4137,47 @@ local function createAllyLabel(ally)
 	textLabel.Parent = billboardGui
 end
 
-local function onZombieCreated(zombie)
-	local head = zombie:FindFirstChild("Head")
-	if not head then return end
 
-	local infection = zombie:FindFirstChild("Infection")
-	if not infection then return end
-
-	createHealthBar(zombie)
-	
-	local isCured = zombie:FindFirstChild("IsCured")
-	if isCured then
-		isCured.Changed:Connect(function()
-			if isCured.Value then
-				createAllyLabel(zombie)
-			end
-		end)
+-- Cleanup: Disable default humanoid display on all existing zombies and allies
+local function disableDefaultDisplay(humanoid)
+	if humanoid then
+		humanoid.HealthDisplayType = Enum.HumanoidHealthDisplayType.AlwaysOff
+		humanoid.HealthDisplayDistance = 0
+		humanoid.NameDisplayDistance = 0
+		humanoid.DisplayDistanceType = Enum.HumanoidDisplayDistanceType.None
+		humanoid.DisplayName = ""
 	end
 end
 
-zombiesFolder.ChildAdded:Connect(function(child)
-	if child:IsA("Model") then
-		task.wait(0.1)
-		onZombieCreated(child)
-	end
-end)
-
-alliesFolder.ChildAdded:Connect(function(child)
-	if child:IsA("Model") then
-		task.wait(0.1)
-		createAllyLabel(child)
-	end
-end)
-
 for _, zombie in pairs(zombiesFolder:GetChildren()) do
 	if zombie:IsA("Model") then
-		onZombieCreated(zombie)
+		local humanoid = zombie:FindFirstChild("Humanoid")
+		disableDefaultDisplay(humanoid)
 	end
 end
 
 for _, ally in pairs(alliesFolder:GetChildren()) do
 	if ally:IsA("Model") then
-		createAllyLabel(ally)
+		local humanoid = ally:FindFirstChild("Humanoid")
+		disableDefaultDisplay(humanoid)
 	end
 end
 
-print("✓ HealthBarSystem loaded")
+-- Only use ChildAdded - no for loops to prevent race conditions
+zombiesFolder.ChildAdded:Connect(function(zombie)
+	if zombie:IsA("Model") then
+		task.wait(0.1)
+		createHealthBar(zombie)
+	end
+end)
+
+alliesFolder.ChildAdded:Connect(function(ally)
+	if ally:IsA("Model") then
+		createAllyLabel(ally)
+	end
+end)
+
+print("✓ HealthBarSystem loaded - using only Infection level")
 ]]></ProtectedString>
 					<bool name="Disabled">false</bool>
 					<Content name="LinkedSource"><null></null></Content>
@@ -4125,6 +4230,17 @@ local alliesFolder = Workspace:WaitForChild("Allies")
 local zombiesFolder = Workspace:WaitForChild("Zombies")
 local RunService = game:GetService("RunService")
 
+-- MASTER FLAG: Disable ally attack behavior for now
+local ENABLE_ALLY_ATTACK = false
+
+print("✗ AllyAI disabled for now")
+
+if not ENABLE_ALLY_ATTACK then
+	print("✓ AllyAI loaded (disabled) - AllyFollowSystem controls allies only")
+	return
+end
+
+-- Original AllyAI code (disabled by flag above)
 local function getClosestEnemy(blueZombie)
 	local bluePos = blueZombie:FindFirstChild("HumanoidRootPart") or blueZombie:FindFirstChild("Torso")
 	if not bluePos then return nil end
@@ -4205,8 +4321,15 @@ local Players = game:GetService("Players")
 local alliesFolder = Workspace:WaitForChild("Allies")
 
 local MAX_ALLIES_PER_PLAYER = 3
-local FOLLOW_DISTANCE = 5
-local playerAllies = {} -- { userId = {allyModel1, allyModel2, ...} }
+local MOVE_SPEED = 20
+local playerAllies = {}
+
+-- Formation slots for allies to follow in
+local FORMATION_SLOTS = {
+	Vector3.new(-5, 0, 10),
+	Vector3.new(0, 0, 13),
+	Vector3.new(5, 0, 10),
+}
 
 local function getPlayerById(userId)
 	for _, player in pairs(Players:GetPlayers()) do
@@ -4214,6 +4337,16 @@ local function getPlayerById(userId)
 			return player
 		end
 	end
+	return nil
+end
+
+local function getPrimaryPart(model)
+	local root = model:FindFirstChild("HumanoidRootPart")
+	if root then return root end
+	local head = model:FindFirstChild("Head")
+	if head then return head end
+	local torso = model:FindFirstChild("Torso")
+	if torso then return torso end
 	return nil
 end
 
@@ -4228,30 +4361,28 @@ local function setupAllyFollowing(ally)
 		return
 	end
 	
-	-- Initialize player allies list
+	print("✓ Owner found: " .. owner.Name)
+	
 	if not playerAllies[ownerUserId.Value] then
 		playerAllies[ownerUserId.Value] = {}
 	end
 	
-	-- Add to player's ally list
 	table.insert(playerAllies[ownerUserId.Value], ally)
 	
-	-- Check if we exceed max allies
 	if #playerAllies[ownerUserId.Value] > MAX_ALLIES_PER_PLAYER then
 		local oldestAlly = table.remove(playerAllies[ownerUserId.Value], 1)
 		print("✓ Ally limit reached, oldest ally now idles: " .. oldestAlly.Name)
 		return
 	end
 	
-	-- Start following behavior
-	local humanoid = ally:FindFirstChild("Humanoid")
-	local humanoidRootPart = ally:FindFirstChild("HumanoidRootPart")
+	local allyRoot = getPrimaryPart(ally)
 	
-	if not humanoid or not humanoidRootPart then
+	if not allyRoot then
 		return
 	end
 	
-	-- Follow loop
+	print("✓ AllyFollowSystem controlling ally: " .. ally.Name)
+	
 	local followConnection
 	followConnection = game:GetService("RunService").Heartbeat:Connect(function()
 		if not ally.Parent or ally.Parent ~= alliesFolder then
@@ -4259,16 +4390,23 @@ local function setupAllyFollowing(ally)
 			return
 		end
 		
-		if not owner or not owner.Character or not owner.Character:FindFirstChild("HumanoidRootPart") then
+		if not owner or not owner.Character then
 			followConnection:Disconnect()
 			return
 		end
 		
-		-- Check if this ally is still in the active list
+		local root = owner.Character:FindFirstChild("HumanoidRootPart")
+		if not root then
+			followConnection:Disconnect()
+			return
+		end
+		
 		local stillActive = false
-		for _, activeAlly in pairs(playerAllies[ownerUserId.Value] or {}) do
+		local slotIndex = 0
+		for i, activeAlly in pairs(playerAllies[ownerUserId.Value] or {}) do
 			if activeAlly == ally then
 				stillActive = true
+				slotIndex = i
 				break
 			end
 		end
@@ -4278,32 +4416,43 @@ local function setupAllyFollowing(ally)
 			return
 		end
 		
-		local ownerPos = owner.Character.HumanoidRootPart.Position
-		local allyPos = humanoidRootPart.Position
-		local distance = (allyPos - ownerPos).Magnitude
+		local currentAllyPart = getPrimaryPart(ally)
+		if not currentAllyPart then
+			followConnection:Disconnect()
+			return
+		end
 		
-		-- Only move if more than FOLLOW_DISTANCE away
-		if distance > FOLLOW_DISTANCE then
-			local direction = (ownerPos - allyPos).Unit
-			local targetPos = ownerPos - direction * FOLLOW_DISTANCE
-			humanoid:MoveTo(targetPos)
+		-- Formation positioning: behind player with side offsets
+		local slot = FORMATION_SLOTS[slotIndex] or FORMATION_SLOTS[1]
+		local behind = -root.CFrame.LookVector
+		local right = root.CFrame.RightVector
+		
+		local targetPosition = root.Position + (behind * slot.Z) + (right * slot.X)
+		local direction = (targetPosition - currentAllyPart.Position).Unit
+		local distance = (currentAllyPart.Position - targetPosition).Magnitude
+		
+		-- Directly move all parts of the ally towards target (not MoveTo)
+		if distance > 2 then
+			local moveAmount = direction * MOVE_SPEED * 0.016
+			
+			for _, part in pairs(ally:GetDescendants()) do
+				if part:IsA("BasePart") then
+					part.CFrame = part.CFrame + moveAmount
+				end
+			end
 		end
 	end)
 end
 
 alliesFolder.ChildAdded:Connect(function(child)
 	if child:IsA("Model") then
-		-- Wait for OwnerUserId to be set
 		local ownerUserId = child:WaitForChild("OwnerUserId", 2)
 		if ownerUserId then
 			setupAllyFollowing(child)
-		else
-			print("✗ OwnerUserId not set for ally: " .. child.Name)
 		end
 	end
 end)
 
--- Initialize existing allies
 for _, ally in pairs(alliesFolder:GetChildren()) do
 	if ally:IsA("Model") then
 		setupAllyFollowing(ally)

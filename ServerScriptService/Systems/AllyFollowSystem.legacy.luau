@@ -66,23 +66,23 @@ local function setupAllyFollowing(ally)
 	print("✓ AllyFollowSystem controlling ally: " .. ally.Name)
 	
 	local followConnection
-	followConnection = game:GetService("RunService").Heartbeat:Connect(function()
+	followConnection = game:GetService("RunService").Heartbeat:Connect(function(deltaTime)
 		if not ally.Parent or ally.Parent ~= alliesFolder then
 			followConnection:Disconnect()
 			return
 		end
-		
+
 		if not owner or not owner.Character then
 			followConnection:Disconnect()
 			return
 		end
-		
+
 		local root = owner.Character:FindFirstChild("HumanoidRootPart")
 		if not root then
 			followConnection:Disconnect()
 			return
 		end
-		
+
 		local stillActive = false
 		local slotIndex = 0
 		for i, activeAlly in pairs(playerAllies[ownerUserId.Value] or {}) do
@@ -92,36 +92,40 @@ local function setupAllyFollowing(ally)
 				break
 			end
 		end
-		
+
 		if not stillActive then
 			followConnection:Disconnect()
 			return
 		end
-		
-		local currentAllyPart = getPrimaryPart(ally)
-		if not currentAllyPart then
+
+		-- Move entire ally model with PivotTo
+		local allyPivot = ally:GetPivot()
+		local allyPosition = allyPivot.Position
+
+		if not allyPosition then
 			followConnection:Disconnect()
 			return
 		end
-		
+
 		-- Formation positioning: behind player with side offsets
 		local slot = FORMATION_SLOTS[slotIndex] or FORMATION_SLOTS[1]
 		local behind = -root.CFrame.LookVector
 		local right = root.CFrame.RightVector
-		
+
 		local targetPosition = root.Position + (behind * slot.Z) + (right * slot.X)
-		local direction = (targetPosition - currentAllyPart.Position).Unit
-		local distance = (currentAllyPart.Position - targetPosition).Magnitude
-		
-		-- Directly move all parts of the ally towards target (not MoveTo)
-		if distance > 2 then
-			local moveAmount = direction * MOVE_SPEED * 0.016
-			
-			for _, part in pairs(ally:GetDescendants()) do
-				if part:IsA("BasePart") then
-					part.CFrame = part.CFrame + moveAmount
-				end
-			end
+
+		-- Keep Y stable
+		targetPosition = Vector3.new(targetPosition.X, allyPosition.Y, targetPosition.Z)
+
+		local direction = (targetPosition - allyPosition)
+		local distance = direction.Magnitude
+
+		-- Move whole ally model toward formation target
+		if distance > 6 then
+			local moveStep = math.min(MOVE_SPEED * deltaTime, distance)
+			local newPosition = allyPosition + direction.Unit * moveStep
+			local newCFrame = CFrame.lookAt(newPosition, targetPosition)
+			ally:PivotTo(newCFrame)
 		end
 	end)
 end

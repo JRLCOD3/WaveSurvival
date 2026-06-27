@@ -1,7 +1,11 @@
--- AllySystem
--- Manages cured zombies following players
+-- AllySystem - DISABLED
+-- AllyFollowSystem now owns all ally movement.
 -- Location: ServerScriptService/Systems/AllySystem
 
+print("✗ AllySystem disabled - AllyFollowSystem controls all ally movement")
+return -- DISABLED: AllyFollowSystem handles all ally movement
+
+--[[
 local Players = game:GetService("Players")
 local Workspace = game:GetService("Workspace")
 local RunService = game:GetService("RunService")
@@ -102,3 +106,4 @@ RunService.Heartbeat:Connect(function()
 end)
 
 print("✓ AllySystem loaded")
+--]]

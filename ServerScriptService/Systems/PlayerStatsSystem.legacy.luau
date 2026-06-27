@@ -22,8 +22,29 @@ local function initializePlayerStats(player)
 	print("✓ Stats initialized for player: " .. player.Name)
 end
 
+local function setupCharacter(character)
+	local humanoid = character:WaitForChild("Humanoid")
+
+	-- Set health to max
+	humanoid.MaxHealth = 100
+	humanoid.Health = 100
+
+	-- Disable default health regeneration script
+	local healthScript = character:FindFirstChild("Health")
+	if healthScript and healthScript:IsA("Script") then
+		healthScript:Destroy()
+	end
+end
+
 local function onPlayerAdded(player)
 	initializePlayerStats(player)
+
+	-- Setup character on spawn
+	if player.Character then
+		setupCharacter(player.Character)
+	end
+
+	player.CharacterAdded:Connect(setupCharacter)
 end
 
 local function onPlayerRemoving(player)
