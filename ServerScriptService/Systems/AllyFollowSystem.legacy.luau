@@ -67,8 +67,18 @@ local function setupAllyFollowing(ally)
 	
 	local followConnection
 	followConnection = game:GetService("RunService").Heartbeat:Connect(function(deltaTime)
-		if not ally.Parent or ally.Parent ~= alliesFolder then
+		-- Check if ally still exists and hasn't been destroyed
+		if not ally or not ally.Parent or ally.Parent ~= alliesFolder then
 			followConnection:Disconnect()
+			-- Remove from tracking table
+			if playerAllies[ownerUserId.Value] then
+				for i, trackedAlly in ipairs(playerAllies[ownerUserId.Value]) do
+					if trackedAlly == ally then
+						table.remove(playerAllies[ownerUserId.Value], i)
+						break
+					end
+				end
+			end
 			return
 		end
 
